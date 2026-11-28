@@ -2584,7 +2584,7 @@
           "Bira Mayası",
           "Vitamin ve Takviye"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Calcium Citrate with Vitamin D3 Tablet 60 Tablet",
@@ -11144,7 +11144,7 @@
           "Diş Macunu",
           "Diş Eti Bakımı"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Opalescence Macun Hassas Beyaz Diş Macunu 133 gr",
@@ -33473,7 +33473,7 @@
           "Diş Macunu",
           "Diş Eti Bakımı"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "NBL Gynobiotic Kadın Probiyotik Lif ve Bitki Ekstresi 10 Kapsül",
@@ -33637,7 +33637,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 12
+        "stock": 10
       },
       {
         "name": "Ocean Ultimate Kapsül, Balık Yağı İçeren Takviye Edici Gıda 30 kapsül",
@@ -38528,7 +38528,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 12
+        "stock": 10
       },
       {
         "name": "Ocean Portakal Aromalı Balık Yağı, 150 ml",
@@ -39247,7 +39247,7 @@
           "Diş Macunu",
           "Diş Eti Bakımı"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Parodontax Diş Macunu Ferah Tam Koruma 75 ml",
@@ -51934,7 +51934,7 @@
           "Bira Mayası",
           "Vitamin ve Takviye"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "NR (Nikotinamid Ribozid)": [
@@ -53546,7 +53546,7 @@
   "stats": {
     "total_products": 3753,
     "total_categories": 541,
-    "generated": "2026-11-28 09:20",
+    "generated": "2026-11-28 16:01",
     "source": "ikas_api_live"
   }
 }
