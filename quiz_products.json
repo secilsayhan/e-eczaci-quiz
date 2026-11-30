@@ -5849,36 +5849,6 @@
         "stock": 1
       }
     ],
-    "Anal ve Rektal Sağlık": [
-      {
-        "name": "Anuflex Pomad 30 gr",
-        "slug": "anuflex-pomad-30-gr",
-        "brand": "Anuflex",
-        "price": 1070.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/efb4b7ff-cbe8-42c8-961d-66838ec17629/image_1950.webp",
-        "cats": [
-          "Anal ve Rektal Sağlık",
-          "Hemoroid Kremi"
-        ],
-        "stock": 1
-      }
-    ],
-    "Hemoroid Kremi": [
-      {
-        "name": "Anuflex Pomad 30 gr",
-        "slug": "anuflex-pomad-30-gr",
-        "brand": "Anuflex",
-        "price": 1070.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/efb4b7ff-cbe8-42c8-961d-66838ec17629/image_1950.webp",
-        "cats": [
-          "Anal ve Rektal Sağlık",
-          "Hemoroid Kremi"
-        ],
-        "stock": 1
-      }
-    ],
     "Anne ve Bebek": [
       {
         "name": "Aptamil Pronutra 1 Toz, Başlangıç Sütü Formülü, 350 g",
@@ -13479,34 +13449,6 @@
         "stock": 5
       },
       {
-        "name": "Med-Cover Bariyer Krem Cilt Koruyucu 120 gr",
-        "slug": "med-cover-bariyer-krem-cilt-koruyucu-120-gr",
-        "brand": "Med-Cover",
-        "price": 344.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/eecdaeac-a045-44f3-9ac5-9b82689f8c4e/image_1950.webp",
-        "cats": [
-          "Bariyer Krem",
-          "Koruyucu ve Bariyer Kremler",
-          "Bariyer Krem"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Med-Cover Bariyer Krem Cilt Koruyucu 120 gr",
-        "slug": "med-cover-bariyer-krem-cilt-koruyucu-120-gr",
-        "brand": "Med-Cover",
-        "price": 344.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/eecdaeac-a045-44f3-9ac5-9b82689f8c4e/image_1950.webp",
-        "cats": [
-          "Bariyer Krem",
-          "Koruyucu ve Bariyer Kremler",
-          "Bariyer Krem"
-        ],
-        "stock": 2
-      },
-      {
         "name": "Oksizinc Krem %40 Yoğun Çinko Oksit Krem 40 gr",
         "slug": "oksizinc-krem-40-yogun-cinko-oksit-krem-40-gr",
         "brand": "Oksizinc",
@@ -17818,7 +17760,7 @@
           "Bitkisel Takviyeler",
           "İnositol"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "HHS A1 Bitkisel 30 Kapsül",
@@ -33311,7 +33253,7 @@
           "Çok Satanlar",
           "Hatmi Çiçeği"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "GoodDay Magnesium Plus Duo Tablet Magnezyum Malat ve P5P 30+30 Tablet",
@@ -33867,7 +33809,7 @@
           "Bitkisel Takviyeler",
           "İnositol"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "NBTLIFE Cleanlife Kapsül, Kadın Tuzluğu, Pelinotu ve Bal Kabağı 60 Kapsül",
@@ -45791,7 +45733,7 @@
           "Deve Dikeni (Milk Thistle)",
           "Berberin"
         ],
-        "stock": 32
+        "stock": 31
       },
       {
         "name": "Venatura Berberis Vulgaris Kapsül, Berberis Vulgaris (karamuk) İçeren Takviye Edici Gıda 60 Kapsül",
@@ -45891,7 +45833,7 @@
           "Çok Satanlar",
           "Hatmi Çiçeği"
         ],
-        "stock": 10
+        "stock": 9
       }
     ],
     "Meyan Kökü": [
@@ -45908,7 +45850,7 @@
           "Çok Satanlar",
           "Hatmi Çiçeği"
         ],
-        "stock": 10
+        "stock": 9
       }
     ],
     "Hatmi Çiçeği": [
@@ -45925,7 +45867,7 @@
           "Çok Satanlar",
           "Hatmi Çiçeği"
         ],
-        "stock": 10
+        "stock": 9
       }
     ],
     "Resveratrol": [
@@ -46513,7 +46455,7 @@
           "Bitkisel Takviyeler",
           "İnositol"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "NBTLIFE Lifecose Çiğnenebilir Form, Dut Ekstresi ve Krom 60 Adet",
@@ -46582,7 +46524,7 @@
           "Bitkisel Takviyeler",
           "İnositol"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "Proceive F Saşe İnositol Koenzim Q10 Glutatyon Vitamin Mineral Takviyesi 30 Saşe",
@@ -46705,7 +46647,7 @@
           "Deve Dikeni (Milk Thistle)",
           "Berberin"
         ],
-        "stock": 32
+        "stock": 31
       },
       {
         "name": "New Life 4 Hepa Deve Dikeni Enginar 30 Kapsül",
@@ -48980,22 +48922,6 @@
           "Magnezyum Taurat"
         ],
         "stock": 1
-      }
-    ],
-    "Koruyucu ve Bariyer Kremler": [
-      {
-        "name": "Med-Cover Bariyer Krem Cilt Koruyucu 120 gr",
-        "slug": "med-cover-bariyer-krem-cilt-koruyucu-120-gr",
-        "brand": "Med-Cover",
-        "price": 344.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/eecdaeac-a045-44f3-9ac5-9b82689f8c4e/image_1950.webp",
-        "cats": [
-          "Bariyer Krem",
-          "Koruyucu ve Bariyer Kremler",
-          "Bariyer Krem"
-        ],
-        "stock": 2
       }
     ],
     "Diş İpi": [
@@ -53438,9 +53364,9 @@
     ]
   },
   "stats": {
-    "total_products": 3746,
-    "total_categories": 543,
-    "generated": "2026-11-29 20:47",
+    "total_products": 3741,
+    "total_categories": 540,
+    "generated": "2026-11-30 07:55",
     "source": "ikas_api_live"
   }
 }
