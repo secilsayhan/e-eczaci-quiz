@@ -2644,18 +2644,6 @@
         "stock": 2
       },
       {
-        "name": "Solgar Glucosamine Chondroitin MSM Tablet 60 Tablet",
-        "slug": "solgar-glucosamine-chondroitin-msm-tablet-60-tablet",
-        "brand": "Solgar",
-        "price": 2337.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/55915b9f-633b-42c2-9f60-4574bbe37da0/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Solgar Gotu Kola Aerial Extract 100 Kapsül",
         "slug": "solgar-gotu-kola-aerial-extract-100-kapsul",
         "brand": "Solgar",
@@ -3394,20 +3382,6 @@
           "Güç ve Performans"
         ],
         "stock": 1
-      },
-      {
-        "name": "Zade Vital Pumpkin Seed Oil Yumuşak Kapsül 60 Kapsül",
-        "slug": "zade-vital-pumpkin-seed-oil-yumusak-kapsul-60-kapsul",
-        "brand": "Zade Vital",
-        "price": 350.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/56058c93-c5ed-4a43-9d32-d4356081297b/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Bitkisel Takviyeler",
-          "Balkabağı Çekirdeği"
-        ],
-        "stock": 2
       },
       {
         "name": "Zühre Ana Kozalak Macunu 240 g",
@@ -18319,20 +18293,6 @@
           "Bitkisel Takviyeler"
         ],
         "stock": 1
-      },
-      {
-        "name": "Zade Vital Pumpkin Seed Oil Yumuşak Kapsül 60 Kapsül",
-        "slug": "zade-vital-pumpkin-seed-oil-yumusak-kapsul-60-kapsul",
-        "brand": "Zade Vital",
-        "price": 350.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/56058c93-c5ed-4a43-9d32-d4356081297b/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Bitkisel Takviyeler",
-          "Balkabağı Çekirdeği"
-        ],
-        "stock": 2
       },
       {
         "name": "Zühre Ana Kozalak Macunu 240 g",
@@ -47839,10 +47799,8 @@
         "brand": "Zade Vital",
         "price": 350.0,
         "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/56058c93-c5ed-4a43-9d32-d4356081297b/image_1950.webp",
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c9833df0-0579-4575-9c21-24b20b15a595/image_1950.webp",
         "cats": [
-          "Vitamin ve Takviye",
-          "Bitkisel Takviyeler",
           "Balkabağı Çekirdeği"
         ],
         "stock": 2
@@ -53364,9 +53322,9 @@
     ]
   },
   "stats": {
-    "total_products": 3741,
+    "total_products": 3738,
     "total_categories": 540,
-    "generated": "2026-11-30 07:55",
+    "generated": "2026-11-30 11:00",
     "source": "ikas_api_live"
   }
 }
