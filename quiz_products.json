@@ -11075,7 +11075,7 @@
           "Diş Macunu",
           "Diş Eti Bakımı"
         ],
-        "stock": 6
+        "stock": 3
       },
       {
         "name": "Opalescence Macun Hassas Beyaz Diş Macunu 133 gr",
@@ -14060,20 +14060,6 @@
         "cats": [
           "SPF 50+",
           "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Bioderma Photoderm AR SPF50+ Kızarıklık Karşıtı Güneş Kremi 30 ml",
-        "slug": "bioderma-photoderm-ar-spf50-plus-kizariklik-karsiti-gunes-kremi-30-ml",
-        "brand": "Bioderma",
-        "price": 1539.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ba6692ae-7803-4367-82c5-b9ebec924159/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Yüz Güneş Koruma",
-          "Rozasea"
         ],
         "stock": 1
       },
@@ -18130,7 +18116,7 @@
         "cats": [
           "Bitkisel Takviyeler"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "Priorin Intense Kapsül Vitamin ve Bitki Ekstraktı 60 Kapsül",
@@ -23610,20 +23596,6 @@
           "SPF 50+"
         ],
         "stock": 3
-      },
-      {
-        "name": "Bioderma Photoderm AR SPF50+ Kızarıklık Karşıtı Güneş Kremi 30 ml",
-        "slug": "bioderma-photoderm-ar-spf50-plus-kizariklik-karsiti-gunes-kremi-30-ml",
-        "brand": "Bioderma",
-        "price": 1539.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ba6692ae-7803-4367-82c5-b9ebec924159/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Yüz Güneş Koruma",
-          "Rozasea"
-        ],
-        "stock": 1
       },
       {
         "name": "Bioderma Photoderm AR+ Ultra Fluid SPF50+ 40 ml",
@@ -29630,20 +29602,6 @@
     ],
     "Rozasea": [
       {
-        "name": "Bioderma Photoderm AR SPF50+ Kızarıklık Karşıtı Güneş Kremi 30 ml",
-        "slug": "bioderma-photoderm-ar-spf50-plus-kizariklik-karsiti-gunes-kremi-30-ml",
-        "brand": "Bioderma",
-        "price": 1539.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ba6692ae-7803-4367-82c5-b9ebec924159/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Yüz Güneş Koruma",
-          "Rozasea"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Bioderma Photoderm AR+ Ultra Fluid SPF50+ 40 ml",
         "slug": "bioderma-photoderm-ar-plus-ultra-fluid-spf50-plus-40-ml",
         "brand": "Bioderma",
@@ -33331,7 +33289,7 @@
           "Diş Macunu",
           "Diş Eti Bakımı"
         ],
-        "stock": 6
+        "stock": 3
       },
       {
         "name": "NBL Gynobiotic Kadın Probiyotik Lif ve Bitki Ekstresi 10 Kapsül",
@@ -39074,7 +39032,7 @@
           "Diş Macunu",
           "Diş Eti Bakımı"
         ],
-        "stock": 6
+        "stock": 3
       },
       {
         "name": "Parodontax Diş Macunu Ferah Tam Koruma 75 ml",
@@ -47215,7 +47173,7 @@
         "cats": [
           "Koenzim Q10"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "Ocean Koenzim Q10 200 mg Kapsül 30 Kapsül",
@@ -53322,9 +53280,9 @@
     ]
   },
   "stats": {
-    "total_products": 3738,
+    "total_products": 3735,
     "total_categories": 540,
-    "generated": "2026-11-30 11:00",
+    "generated": "2026-11-30 15:50",
     "source": "ikas_api_live"
   }
 }
