@@ -2380,7 +2380,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 10
+        "stock": 7
       },
       {
         "name": "Orzax İmunol Complex 30 Kapsül",
@@ -12740,7 +12740,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Yüz Temizleme Köpüğü 220 ml",
@@ -27506,7 +27506,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Yüz Temizleme Köpüğü 220 ml",
@@ -28059,7 +28059,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Yüz Temizleme Köpüğü 220 ml",
@@ -28211,7 +28211,7 @@
           "Doğal Sabunlar",
           "Temizleyiciler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "La Roche Posay Effaclar H Hassas Ciltler İçin Köpük Temizleyici",
@@ -39105,7 +39105,7 @@
         "cats": [
           "Tip 2 Kolajen"
         ],
-        "stock": 29
+        "stock": 28
       },
       {
         "name": "Com Romax Glukozamin Kondroitin Kolajen Takviyesi 60 Tablet",
@@ -43248,7 +43248,7 @@
         "name": "Duobalance Butyrate 30 Kapsül",
         "slug": "duobalance-butyrate-30-kapsul",
         "brand": "Duobalance",
-        "price": 836.0,
+        "price": 849.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f59ad20c-91c3-4b42-aa96-eec7d34d226c/image_1950.webp",
         "cats": [
@@ -47955,7 +47955,7 @@
           "Doğal Sabunlar",
           "Temizleyiciler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Otacı Botanics Doğal Argan Sabun 80 Gr",
@@ -53300,7 +53300,7 @@
   "stats": {
     "total_products": 3737,
     "total_categories": 542,
-    "generated": "2026-12-01 07:48",
+    "generated": "2026-12-01 15:00",
     "source": "ikas_api_live"
   }
 }
