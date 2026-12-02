@@ -618,7 +618,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 57
+        "stock": 56
       },
       {
         "name": "Cosakondrin Plus Tablet 60 Adet",
@@ -1262,7 +1262,7 @@
           "Pelinotu",
           "Balkabağı Çekirdeği"
         ],
-        "stock": 17
+        "stock": 16
       },
       {
         "name": "NBTLIFE Duosvit VMO Kapsül, Omega-3, Multivitamin ve Mineraller 30 Kapsül",
@@ -1851,7 +1851,7 @@
           "Bitkisel Takviyeler",
           "Bromelain"
         ],
-        "stock": 30
+        "stock": 29
       },
       {
         "name": "Ocean Capillus Men 60 Tablet",
@@ -1877,7 +1877,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Ocean Capillus Women 60 Tablet",
@@ -1890,7 +1890,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 22
+        "stock": 18
       },
       {
         "name": "Ocean Cogniven 30 Kapsül",
@@ -1930,7 +1930,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Ocean D3K2 120 Tablet",
@@ -1944,7 +1944,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 95
+        "stock": 93
       },
       {
         "name": "Ocean DHA 30 Kapsül",
@@ -1986,7 +1986,7 @@
           "Vitamin ve Takviye",
           "Multivitamin"
         ],
-        "stock": 183
+        "stock": 179
       },
       {
         "name": "Ocean Day2Day Gummies 60 Adet",
@@ -2581,6 +2581,22 @@
         "cats": [
           "Bira Mayası",
           "Vitamin ve Takviye"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Solgar Calcium Citrate with Vitamin D3 Tablet 60 Tablet",
+        "slug": "solgar-calcium-citrate-with-vitamin-d3-tablet-60-tablet",
+        "brand": "Solgar",
+        "price": 473.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d79783c2-4147-4b42-bf68-605da1abdbda/image_1950.webp",
+        "cats": [
+          "Mineraller",
+          "Vitamin ve Takviye",
+          "D Vitamini",
+          "Kalsiyum",
+          "Vitaminler"
         ],
         "stock": 2
       },
@@ -3188,6 +3204,20 @@
           "Omega 3"
         ],
         "stock": 1
+      },
+      {
+        "name": "Venatura Omega 3 Kapsül 60 Kapsül",
+        "slug": "venatura-omega-3-kapsul-60-kapsul",
+        "brand": "VeNatura",
+        "price": 929.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/27234376-3f13-4de0-b4e1-9178c5e0ca89/image_1950.webp",
+        "cats": [
+          "Balık Yağı ve Omega",
+          "Vitamin ve Takviye",
+          "Omega 3"
+        ],
+        "stock": 2
       },
       {
         "name": "Venatura PQQ+ALA+CoQ10 Kapsül 30 Kapsül",
@@ -5330,6 +5360,22 @@
         "stock": 5
       },
       {
+        "name": "Solgar Calcium Citrate with Vitamin D3 Tablet 60 Tablet",
+        "slug": "solgar-calcium-citrate-with-vitamin-d3-tablet-60-tablet",
+        "brand": "Solgar",
+        "price": 473.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d79783c2-4147-4b42-bf68-605da1abdbda/image_1950.webp",
+        "cats": [
+          "Mineraller",
+          "Vitamin ve Takviye",
+          "D Vitamini",
+          "Kalsiyum",
+          "Vitaminler"
+        ],
+        "stock": 2
+      },
+      {
         "name": "Solgar Calcium Magnesium Plus Boron Tablet 100 Tablet",
         "slug": "solgar-calcium-magnesium-plus-boron-tablet-100-tablet",
         "brand": "Solgar",
@@ -5819,7 +5865,7 @@
         "name": "Nbtlife SafLife Kapsül, Safran Ekstresi, Glisin ve B6 Vitamini İçeren Takviye Edici Gıda 30 kapsül",
         "slug": "nbtlife-saflife-kapsul-safran-ekstresi-glisin-ve-b6-vitamini-iceren",
         "brand": "NBT Life",
-        "price": 882.0,
+        "price": 873.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bb040d05-6774-4cba-8651-e1eaf3948041/image_1950.webp",
         "cats": [
@@ -5827,7 +5873,7 @@
           "Safran",
           "B6 Vitamini"
         ],
-        "stock": 1
+        "stock": 4
       }
     ],
     "Anal ve Rektal Sağlık": [
@@ -7023,7 +7069,7 @@
           "Vitamin ve Takviye",
           "Multivitamin"
         ],
-        "stock": 183
+        "stock": 179
       },
       {
         "name": "Ocean Daily One Energy Tablet Ginseng Multivitamin ve Mineral İçeren Takviye Edici Gıda 30 Tablet",
@@ -7105,7 +7151,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 14
+        "stock": 3
       },
       {
         "name": "Orzax Ocean Mummy Hamilelik Multivitamin Balık Yağı 30 Kapsül",
@@ -7895,7 +7941,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 14
+        "stock": 3
       },
       {
         "name": "Plus Kids Sprey, 20ml Şişe",
@@ -8658,7 +8704,7 @@
         "cats": [
           "C Vitamini"
         ],
-        "stock": 182
+        "stock": 179
       },
       {
         "name": "Ocean Vitamin C-SR 30 Tablet",
@@ -10718,7 +10764,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Bioderma Atoderm Ultra Nemlendirici Krem 500 ml",
@@ -12262,7 +12308,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Bioderma Cicabio Arnica+ Onarıcı Krem 40 ml",
@@ -18011,7 +18057,7 @@
           "Pelinotu",
           "Balkabağı Çekirdeği"
         ],
-        "stock": 17
+        "stock": 16
       },
       {
         "name": "NBTLIFE Lifecose Çiğnenebilir Form, Dut Ekstresi ve Krom 60 Adet",
@@ -18097,7 +18143,7 @@
           "Bitkisel Takviyeler",
           "Bromelain"
         ],
-        "stock": 30
+        "stock": 29
       },
       {
         "name": "Ocean Capillus Men 60 Tablet",
@@ -18123,7 +18169,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Ocean Capillus Women 60 Tablet",
@@ -18136,7 +18182,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 22
+        "stock": 18
       },
       {
         "name": "Ocean Cogniven 30 Kapsül",
@@ -18593,7 +18639,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 149
+        "stock": 148
       },
       {
         "name": "Orzax Ocean D3K2 Sprey 30 ml",
@@ -18965,7 +19011,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 95
+        "stock": 93
       },
       {
         "name": "Ocean Osteofine Tablet, Kalsiyum, Magnezyum, Çinko ve D Vitamini, 60 Tablet",
@@ -19047,7 +19093,7 @@
           "D Vitamini",
           "D Vitamini"
         ],
-        "stock": 24
+        "stock": 23
       },
       {
         "name": "Orzax Ocean D3 Vitamini Sprey 400 IU 20 ml",
@@ -19060,7 +19106,7 @@
           "D Vitamini",
           "D Vitamini"
         ],
-        "stock": 24
+        "stock": 23
       },
       {
         "name": "Orzax Ocean D3 Vitamini Sprey 600 IU 20 ml",
@@ -19072,7 +19118,7 @@
         "cats": [
           "D Vitamini"
         ],
-        "stock": 26
+        "stock": 20
       },
       {
         "name": "Orzax Ocean D3K2 Damla 2'li Paket",
@@ -19086,7 +19132,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 149
+        "stock": 148
       },
       {
         "name": "Orzax Ocean D3K2 Damla 20 ml",
@@ -19237,7 +19283,23 @@
           "D Vitamini",
           "Kalsiyum"
         ],
-        "stock": 1
+        "stock": 2
+      },
+      {
+        "name": "Solgar Calcium Citrate with Vitamin D3 Tablet 60 Tablet",
+        "slug": "solgar-calcium-citrate-with-vitamin-d3-tablet-60-tablet",
+        "brand": "Solgar",
+        "price": 473.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d79783c2-4147-4b42-bf68-605da1abdbda/image_1950.webp",
+        "cats": [
+          "Mineraller",
+          "Vitamin ve Takviye",
+          "D Vitamini",
+          "Kalsiyum",
+          "Vitaminler"
+        ],
+        "stock": 2
       },
       {
         "name": "Solgar Kalsiyum Magnezyum D3 150 Tablet",
@@ -20514,7 +20576,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Bioderma Atoderm Ultra Nemlendirici Krem 500 ml",
@@ -21463,7 +21525,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Bioderma Atoderm Ultra Nemlendirici Krem 500 ml",
@@ -23125,13 +23187,13 @@
         "name": "Orzax Ocean Microfer Demir Tablet Yetişkinler İçin 30 Tablet",
         "slug": "orzax-ocean-microfer-demir-tablet-yetiskinler-icin-30-tablet",
         "brand": "Orzax",
-        "price": 602.0,
+        "price": 678.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/392525f1-f313-4381-bf8c-efb5bb617eb8/image_1950.webp",
         "cats": [
           "Demir"
         ],
-        "stock": 2
+        "stock": 15
       },
       {
         "name": "Orzax Ocean Microfer Lipozomal Demir Sıvı Yüksek Emilim 250 ml",
@@ -28494,7 +28556,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Bioderma Atoderm Ultra Nemlendirici Krem 500 ml",
@@ -33276,7 +33338,7 @@
         "name": "GoodDay Exclusive DGL Çiğneme Tableti Meyan Kökü ve Hatmi Çiçeği 120 Tablet",
         "slug": "goodday-exclusive-dgl-cigneme-tableti-meyan-koku-ve-hatmi-cicegi-120",
         "brand": "Goodday",
-        "price": 680.0,
+        "price": 655.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2920e2f5-7e07-4188-b53e-4b4616f025ad/image_1950.webp",
         "cats": [
@@ -33285,7 +33347,7 @@
           "Çok Satanlar",
           "Hatmi Çiçeği"
         ],
-        "stock": 9
+        "stock": 22
       },
       {
         "name": "GoodDay Magnesium Plus Duo Tablet Magnezyum Malat ve P5P 30+30 Tablet",
@@ -33607,7 +33669,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 149
+        "stock": 148
       },
       {
         "name": "Orzax Ocean Extramag Magnezyum 90 Tablet",
@@ -33648,7 +33710,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 96
+        "stock": 93
       },
       {
         "name": "Orzax Ocean Plus Yüksek EPA DHA Balık Yağı 50 Kapsül",
@@ -33858,7 +33920,7 @@
           "Pelinotu",
           "Balkabağı Çekirdeği"
         ],
-        "stock": 17
+        "stock": 16
       },
       {
         "name": "Naturalnest Multy Energy Women Kadın Multivitamin ve Mineral 30 Tablet",
@@ -34487,7 +34549,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 95
+        "stock": 93
       },
       {
         "name": "Ocean E Vitamini 30 Kapsül",
@@ -34569,6 +34631,22 @@
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/be846020-d3c5-456f-9ac0-3dca2ad7cc92/image_1950.webp",
         "cats": [
           "Multivitamin",
+          "Vitaminler"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Solgar Calcium Citrate with Vitamin D3 Tablet 60 Tablet",
+        "slug": "solgar-calcium-citrate-with-vitamin-d3-tablet-60-tablet",
+        "brand": "Solgar",
+        "price": 473.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d79783c2-4147-4b42-bf68-605da1abdbda/image_1950.webp",
+        "cats": [
+          "Mineraller",
+          "Vitamin ve Takviye",
+          "D Vitamini",
+          "Kalsiyum",
           "Vitaminler"
         ],
         "stock": 2
@@ -35886,7 +35964,7 @@
         "cats": [
           "Tırnak Kremi"
         ],
-        "stock": 13
+        "stock": 12
       },
       {
         "name": "Dermoskin N-Balsam Tırnak Bakım Kremi 10 ml",
@@ -36568,7 +36646,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 96
+        "stock": 93
       },
       {
         "name": "Primroya Tablet Primroz Yağı Magnezyum Şerbetçiotu Pasiflora Takviyesi 30 Tablet",
@@ -36712,7 +36790,7 @@
           "Magnezyum Sitrat",
           "B6 Vitamini"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Velavit V-Triple Magnesium Complex Tablet 60 Tablet",
@@ -38546,7 +38624,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 14
+        "stock": 3
       },
       {
         "name": "Orzax Ocean Mummy Hamilelik Multivitamin Balık Yağı 30 Kapsül",
@@ -38794,6 +38872,20 @@
           "Omega 3"
         ],
         "stock": 1
+      },
+      {
+        "name": "Venatura Omega 3 Kapsül 60 Kapsül",
+        "slug": "venatura-omega-3-kapsul-60-kapsul",
+        "brand": "VeNatura",
+        "price": 929.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/27234376-3f13-4de0-b4e1-9178c5e0ca89/image_1950.webp",
+        "cats": [
+          "Balık Yağı ve Omega",
+          "Vitamin ve Takviye",
+          "Omega 3"
+        ],
+        "stock": 2
       },
       {
         "name": "Venatura Ultra Omega 3 Kapsül 60 Kapsül",
@@ -43078,6 +43170,20 @@
         "stock": 1
       },
       {
+        "name": "Venatura Omega 3 Kapsül 60 Kapsül",
+        "slug": "venatura-omega-3-kapsul-60-kapsul",
+        "brand": "VeNatura",
+        "price": 929.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/27234376-3f13-4de0-b4e1-9178c5e0ca89/image_1950.webp",
+        "cats": [
+          "Balık Yağı ve Omega",
+          "Vitamin ve Takviye",
+          "Omega 3"
+        ],
+        "stock": 2
+      },
+      {
         "name": "Venatura Ultra Omega 3 Kapsül 60 Kapsül",
         "slug": "venatura-ultra-omega-3-kapsul-60-kapsul",
         "brand": "VeNatura",
@@ -43668,7 +43774,7 @@
           "Bitkisel Takviyeler",
           "Bromelain"
         ],
-        "stock": 30
+        "stock": 29
       },
       {
         "name": "Ocean Bromelain Kapsül, 60 Kapsül",
@@ -43683,19 +43789,19 @@
           "Bitkisel Takviyeler",
           "Bromelain"
         ],
-        "stock": 30
+        "stock": 29
       },
       {
         "name": "Orzax Ocean Bromelain 500 mg Ananas Enzimi 30 Kapsül",
         "slug": "orzax-ocean-bromelain-500-mg-ananas-enzimi-30-kapsul",
         "brand": "Orzax",
-        "price": 287.0,
+        "price": 314.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/538ab03f-926d-482c-87ec-c2fa3df88f46/image_1950.webp",
         "cats": [
           "Bromelain"
         ],
-        "stock": 8
+        "stock": 32
       },
       {
         "name": "Orzax Ocean Bromelain Complex 60 Tablet",
@@ -44794,7 +44900,7 @@
         "name": "Nbtlife SafLife Kapsül, Safran Ekstresi, Glisin ve B6 Vitamini İçeren Takviye Edici Gıda 30 kapsül",
         "slug": "nbtlife-saflife-kapsul-safran-ekstresi-glisin-ve-b6-vitamini-iceren",
         "brand": "NBT Life",
-        "price": 882.0,
+        "price": 873.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bb040d05-6774-4cba-8651-e1eaf3948041/image_1950.webp",
         "cats": [
@@ -44802,7 +44908,7 @@
           "Safran",
           "B6 Vitamini"
         ],
-        "stock": 1
+        "stock": 4
       },
       {
         "name": "NeuJoys Magnesium Citrate + P5P Saşe Magnezyum B6 Vitamini Takviyesi 30 Saşe",
@@ -44902,7 +45008,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 96
+        "stock": 93
       },
       {
         "name": "Solgar Magnezyum B6 Vitamini 100 Tablet",
@@ -44944,7 +45050,7 @@
           "Magnezyum Sitrat",
           "B6 Vitamini"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Venatura B-Trio ODT Tablet, B12, Folat ve B6 30 Tablet",
@@ -45842,7 +45948,7 @@
         "name": "GoodDay Exclusive DGL Çiğneme Tableti Meyan Kökü ve Hatmi Çiçeği 120 Tablet",
         "slug": "goodday-exclusive-dgl-cigneme-tableti-meyan-koku-ve-hatmi-cicegi-120",
         "brand": "Goodday",
-        "price": 680.0,
+        "price": 655.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2920e2f5-7e07-4188-b53e-4b4616f025ad/image_1950.webp",
         "cats": [
@@ -45851,7 +45957,7 @@
           "Çok Satanlar",
           "Hatmi Çiçeği"
         ],
-        "stock": 9
+        "stock": 22
       }
     ],
     "Meyan Kökü": [
@@ -45859,7 +45965,7 @@
         "name": "GoodDay Exclusive DGL Çiğneme Tableti Meyan Kökü ve Hatmi Çiçeği 120 Tablet",
         "slug": "goodday-exclusive-dgl-cigneme-tableti-meyan-koku-ve-hatmi-cicegi-120",
         "brand": "Goodday",
-        "price": 680.0,
+        "price": 655.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2920e2f5-7e07-4188-b53e-4b4616f025ad/image_1950.webp",
         "cats": [
@@ -45868,7 +45974,7 @@
           "Çok Satanlar",
           "Hatmi Çiçeği"
         ],
-        "stock": 9
+        "stock": 22
       }
     ],
     "Hatmi Çiçeği": [
@@ -45876,7 +45982,7 @@
         "name": "GoodDay Exclusive DGL Çiğneme Tableti Meyan Kökü ve Hatmi Çiçeği 120 Tablet",
         "slug": "goodday-exclusive-dgl-cigneme-tableti-meyan-koku-ve-hatmi-cicegi-120",
         "brand": "Goodday",
-        "price": 680.0,
+        "price": 655.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2920e2f5-7e07-4188-b53e-4b4616f025ad/image_1950.webp",
         "cats": [
@@ -45885,7 +45991,7 @@
           "Çok Satanlar",
           "Hatmi Çiçeği"
         ],
-        "stock": 9
+        "stock": 22
       }
     ],
     "Resveratrol": [
@@ -46382,7 +46488,7 @@
         "cats": [
           "Saw Palmetto"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Tedafarma Vipros Kapsül Cüce Palmiye Isırgan Likopen Takviyesi 30 Kapsül",
@@ -47093,7 +47199,7 @@
           "Magnezyum Sitrat",
           "B6 Vitamini"
         ],
-        "stock": 1
+        "stock": 2
       }
     ],
     "Turna Yemişi (Cranberry)": [
@@ -47148,7 +47254,7 @@
           "Turna Yemişi (Cranberry)",
           "Cranberry (Turna Yemişi)"
         ],
-        "stock": 32
+        "stock": 31
       },
       {
         "name": "Solgar Cranberry with Vitamin C Kapsül 60 Kapsül",
@@ -47748,7 +47854,7 @@
           "Pelinotu",
           "Balkabağı Çekirdeği"
         ],
-        "stock": 17
+        "stock": 16
       },
       {
         "name": "TabVitamins Berista Lipozomal Kadın Tuzluğu ve Krom 30 Tablet",
@@ -47849,7 +47955,7 @@
           "Pelinotu",
           "Balkabağı Çekirdeği"
         ],
-        "stock": 17
+        "stock": 16
       },
       {
         "name": "Zade Vital Pumpkin Seed Oil Yumuşak Kapsül 60 Kapsül",
@@ -48006,7 +48112,7 @@
           "Turna Yemişi (Cranberry)",
           "Cranberry (Turna Yemişi)"
         ],
-        "stock": 32
+        "stock": 31
       }
     ],
     "Doğal Sabunlar": [
@@ -49087,7 +49193,23 @@
           "D Vitamini",
           "Kalsiyum"
         ],
-        "stock": 1
+        "stock": 2
+      },
+      {
+        "name": "Solgar Calcium Citrate with Vitamin D3 Tablet 60 Tablet",
+        "slug": "solgar-calcium-citrate-with-vitamin-d3-tablet-60-tablet",
+        "brand": "Solgar",
+        "price": 473.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d79783c2-4147-4b42-bf68-605da1abdbda/image_1950.webp",
+        "cats": [
+          "Mineraller",
+          "Vitamin ve Takviye",
+          "D Vitamini",
+          "Kalsiyum",
+          "Vitaminler"
+        ],
+        "stock": 2
       },
       {
         "name": "Solgar Calcium Magnesium Plus Boron Tablet 100 Tablet",
@@ -49620,7 +49742,7 @@
           "Pelinotu",
           "Balkabağı Çekirdeği"
         ],
-        "stock": 17
+        "stock": 16
       }
     ],
     "Krill Yağı": [
@@ -49858,7 +49980,7 @@
         "name": "Nbtlife SafLife Kapsül, Safran Ekstresi, Glisin ve B6 Vitamini İçeren Takviye Edici Gıda 30 kapsül",
         "slug": "nbtlife-saflife-kapsul-safran-ekstresi-glisin-ve-b6-vitamini-iceren",
         "brand": "NBT Life",
-        "price": 882.0,
+        "price": 873.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bb040d05-6774-4cba-8651-e1eaf3948041/image_1950.webp",
         "cats": [
@@ -49866,7 +49988,7 @@
           "Safran",
           "B6 Vitamini"
         ],
-        "stock": 1
+        "stock": 4
       }
     ],
     "Bergamot": [
@@ -50504,7 +50626,7 @@
           "Regl Dönemi",
           "İnositol (Myo & D-Chiro)"
         ],
-        "stock": 50
+        "stock": 49
       }
     ],
     "İnositol (Myo & D-Chiro)": [
@@ -50519,7 +50641,7 @@
           "Regl Dönemi",
           "İnositol (Myo & D-Chiro)"
         ],
-        "stock": 50
+        "stock": 49
       },
       {
         "name": "Proceive F Saşe İnositol Koenzim Q10 Glutatyon Vitamin Mineral Takviyesi 30 Saşe",
@@ -53364,9 +53486,9 @@
     ]
   },
   "stats": {
-    "total_products": 3742,
+    "total_products": 3750,
     "total_categories": 542,
-    "generated": "2026-12-02 07:05",
+    "generated": "2026-12-02 11:23",
     "source": "ikas_api_live"
   }
 }
