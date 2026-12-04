@@ -1944,7 +1944,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 93
+        "stock": 91
       },
       {
         "name": "Ocean DHA 30 Kapsül",
@@ -2582,7 +2582,7 @@
           "Bira Mayası",
           "Vitamin ve Takviye"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Calcium Citrate with Vitamin D3 Tablet 60 Tablet",
@@ -2694,7 +2694,7 @@
           "Vitamin ve Takviye",
           "Magnezyum Sitrat"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Male Multiple 60 Tablet",
@@ -3902,7 +3902,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Youplus Pro Vit C Zn Propolis Efervesan Tablet 15 Tablet",
@@ -5403,7 +5403,7 @@
           "Vitamin ve Takviye",
           "Magnezyum Sitrat"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Sorvagen 4x4 Magnezyum Complex 60 Tablet",
@@ -6517,7 +6517,7 @@
           "B12 Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 26
+        "stock": 25
       },
       {
         "name": "Ocean Methyl B12 1000 mcg Dilaltı Sprey 5 ml Şişe",
@@ -6583,7 +6583,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 28
+        "stock": 26
       },
       {
         "name": "Sjømann’s Vitamin B12 Çiğnenebilir Jel 30 Adet",
@@ -7610,7 +7610,7 @@
           "L-Arjinin",
           "L-Karnitin"
         ],
-        "stock": 22
+        "stock": 20
       },
       {
         "name": "Solgar L-Arginine 500 mg L-Arjinin Takviyesi 50 Kapsül",
@@ -8474,7 +8474,7 @@
           "Karışım Ekstraktlar",
           "C Vitamini"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Enfla-C Bromelain, Kuersetin, C Vitamini 30 Kapsül",
@@ -8878,7 +8878,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 28
+        "stock": 26
       },
       {
         "name": "Solgar Chewable Vitamin C 500 mg Çiğneme Tableti 90 Tablet",
@@ -11161,20 +11161,6 @@
         "stock": 8
       },
       {
-        "name": "Meridol Gum Health Diş Macunu Diş Eti Sağlığı 75 ml",
-        "slug": "meridol-gum-health-dis-macunu-dis-eti-sagligi-75-ml",
-        "brand": "Meridol",
-        "price": 503.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d038654f-f687-434b-b9c6-5767e7471491/image_1950.webp",
-        "cats": [
-          "Çok Satanlar",
-          "Diş Macunu",
-          "Diş Eti Bakımı"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Opalescence Macun Hassas Beyaz Diş Macunu 133 gr",
         "slug": "opalescence-macun-hassas-beyaz-dis-macunu-133-gr",
         "brand": "Opalescence",
@@ -11908,7 +11894,7 @@
           "İlaç Kutusu ve Aksesuarlar",
           "İlaç Kutusu ve Düzenleyiciler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Hapix İlaç Taşıma Kutusu Günlük",
@@ -15252,7 +15238,7 @@
           "SPF 50+",
           "Anti-Age SPF 50+"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Vichy Capital Soleil Velvety Parlama Karşıtı Güneş Kremi SPF50 50 ml",
@@ -17897,7 +17883,7 @@
           "Çok Satanlar",
           "Bitkisel Takviyeler"
         ],
-        "stock": 15
+        "stock": 9
       },
       {
         "name": "Hematab 48 Tablet",
@@ -18304,7 +18290,7 @@
         "cats": [
           "Bitkisel Takviyeler"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Profolmix Men Saşe L-Karnitin Vitamin C L-Arjinin Ginseng Koenzim Q10 Vitamin Takviyesi 30 Saşe",
@@ -18639,7 +18625,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 148
+        "stock": 146
       },
       {
         "name": "Orzax Ocean D3K2 Sprey 30 ml",
@@ -19011,7 +18997,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 93
+        "stock": 91
       },
       {
         "name": "Ocean Osteofine Tablet, Kalsiyum, Magnezyum, Çinko ve D Vitamini, 60 Tablet",
@@ -19132,7 +19118,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 148
+        "stock": 146
       },
       {
         "name": "Orzax Ocean D3K2 Damla 20 ml",
@@ -19144,7 +19130,7 @@
         "cats": [
           "D Vitamini"
         ],
-        "stock": 14
+        "stock": 12
       },
       {
         "name": "Orzax Ocean D3K2 Sprey 30 ml",
@@ -23245,7 +23231,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 28
+        "stock": 26
       },
       {
         "name": "Sidefer Toz Paket Sukrozomiyal Demir Vitamin Takviyesi 20 Saşe",
@@ -23380,7 +23366,7 @@
           "Karışım Ekstraktlar",
           "C Vitamini"
         ],
-        "stock": 10
+        "stock": 9
       }
     ],
     "Güneş Bakımı": [
@@ -26646,7 +26632,7 @@
         "cats": [
           "Kişisel Bakım"
         ],
-        "stock": 14
+        "stock": 12
       },
       {
         "name": "Listerine Arctic White Ağız Bakım Suyu 250 ml",
@@ -30424,7 +30410,7 @@
           "SPF 50+",
           "Anti-Age SPF 50+"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Stick SPF 50+": [
@@ -32493,7 +32479,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 5
+        "stock": 4
       }
     ],
     "Saç Serumları ve Losyonları": [
@@ -33406,7 +33392,7 @@
           "Çok Satanlar",
           "Bitkisel Takviyeler"
         ],
-        "stock": 15
+        "stock": 9
       },
       {
         "name": "Hpwash Kapsül, Aktif Heksoz Korele Bileşik ve Dim İçeren Takviye Edici Gıda 30 Kapsül",
@@ -33452,20 +33438,6 @@
           "Diş Eti Bakımı"
         ],
         "stock": 7
-      },
-      {
-        "name": "Meridol Gum Health Diş Macunu Diş Eti Sağlığı 75 ml",
-        "slug": "meridol-gum-health-dis-macunu-dis-eti-sagligi-75-ml",
-        "brand": "Meridol",
-        "price": 503.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d038654f-f687-434b-b9c6-5767e7471491/image_1950.webp",
-        "cats": [
-          "Çok Satanlar",
-          "Diş Macunu",
-          "Diş Eti Bakımı"
-        ],
-        "stock": 1
       },
       {
         "name": "NBL Gynobiotic Kadın Probiyotik Lif ve Bitki Ekstresi 10 Kapsül",
@@ -33616,7 +33588,7 @@
           "B12 Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 26
+        "stock": 25
       },
       {
         "name": "Ocean Plus Balık Yağı Kapsül 30 Kapsül",
@@ -33669,7 +33641,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 148
+        "stock": 146
       },
       {
         "name": "Orzax Ocean Extramag Magnezyum 90 Tablet",
@@ -33723,7 +33695,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 16
+        "stock": 14
       },
       {
         "name": "Orzax Ocean Saf Balık Yağı Omega 3 EPA DHA 500 mg 60 Kapsül",
@@ -34549,7 +34521,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 93
+        "stock": 91
       },
       {
         "name": "Ocean E Vitamini 30 Kapsül",
@@ -36734,7 +36706,7 @@
           "Vitamin ve Takviye",
           "Magnezyum Sitrat"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Magnezyum B6 Vitamini 100 Tablet",
@@ -38158,7 +38130,7 @@
         "cats": [
           "Omega 3"
         ],
-        "stock": 48
+        "stock": 46
       },
       {
         "name": "Möller's Omega 3 Balık Yağı Tutti Frutti Aromalı 150 ml",
@@ -38652,7 +38624,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 16
+        "stock": 14
       },
       {
         "name": "Orzax Ocean Pulse 30 Kapsül",
@@ -39209,20 +39181,6 @@
           "Diş Eti Bakımı"
         ],
         "stock": 7
-      },
-      {
-        "name": "Meridol Gum Health Diş Macunu Diş Eti Sağlığı 75 ml",
-        "slug": "meridol-gum-health-dis-macunu-dis-eti-sagligi-75-ml",
-        "brand": "Meridol",
-        "price": 503.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d038654f-f687-434b-b9c6-5767e7471491/image_1950.webp",
-        "cats": [
-          "Çok Satanlar",
-          "Diş Macunu",
-          "Diş Eti Bakımı"
-        ],
-        "stock": 1
       },
       {
         "name": "Parodontax Diş Macunu Ferah Tam Koruma 75 ml",
@@ -42630,7 +42588,7 @@
           "Folik Asit (B9 Vitamini)",
           "Hamile Vitamini"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Folate (As Metafolin) 400 mcg Tablet Folat Takviyesi 50 Tablet",
@@ -42875,7 +42833,7 @@
           "Folik Asit (B9 Vitamini)",
           "Hamile Vitamini"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Folate (As Metafolin) 400 mcg Tablet Folat Takviyesi 50 Tablet",
@@ -43288,7 +43246,7 @@
           "İlaç Kutusu ve Aksesuarlar",
           "İlaç Kutusu ve Düzenleyiciler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Hapix İlaç Taşıma Kutusu Günlük",
@@ -45179,7 +45137,7 @@
           "L-Arjinin",
           "L-Karnitin"
         ],
-        "stock": 22
+        "stock": 20
       },
       {
         "name": "ProteinOcean L-Carnitine 150 gr Limonata Aromalı",
@@ -46516,7 +46474,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 5
+        "stock": 4
       }
     ],
     "Likopen": [
@@ -47185,7 +47143,7 @@
           "Vitamin ve Takviye",
           "Magnezyum Sitrat"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "VeNatura Magnezyum Sitrat B6 90 Kapsül Yüksek Emilim",
@@ -51876,7 +51834,7 @@
           "Bira Mayası",
           "Vitamin ve Takviye"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "NR (Nikotinamid Ribozid)": [
@@ -53486,9 +53444,9 @@
     ]
   },
   "stats": {
-    "total_products": 3750,
+    "total_products": 3747,
     "total_categories": 542,
-    "generated": "2026-12-02 11:23",
+    "generated": "2026-12-04 08:30",
     "source": "ikas_api_live"
   }
 }
