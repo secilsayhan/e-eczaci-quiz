@@ -2383,7 +2383,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 7
+        "stock": 5
       },
       {
         "name": "Orzax İmunol Complex 30 Kapsül",
@@ -53822,7 +53822,7 @@
   "stats": {
     "total_products": 3774,
     "total_categories": 543,
-    "generated": "2026-12-06 07:13",
+    "generated": "2026-12-06 11:01",
     "source": "ikas_api_live"
   }
 }
