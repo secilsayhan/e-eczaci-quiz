@@ -2383,7 +2383,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Orzax İmunol Complex 30 Kapsül",
@@ -10824,7 +10824,7 @@
           "Atopik ve Kuru Cilt",
           "Kuru Cilt"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "CeraVe Gelişmiş Onarıcı Bakım Kremi 88 ml",
@@ -20713,7 +20713,7 @@
           "Atopik ve Kuru Cilt",
           "Kuru Cilt"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Bioderma Sensibio Defensive Rich Yoğun Nemlendirici Krem 40 ml",
@@ -21662,7 +21662,7 @@
           "Atopik ve Kuru Cilt",
           "Kuru Cilt"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Capicade Demoxcade Vücut Losyonu 220 ml",
@@ -28708,7 +28708,7 @@
           "Atopik ve Kuru Cilt",
           "Kuru Cilt"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Bioderma Sensibio Defensive Rich Yoğun Nemlendirici Krem 40 ml",
@@ -32672,7 +32672,7 @@
         "cats": [
           "Saç Serumları ve Losyonları"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Ducray Kelual Squanorm Losyon 200 ml",
@@ -45897,7 +45897,7 @@
           "Zerdeçal",
           "Kurkumin (Zerdeçal)"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "İmuneks Farma Inflamax Kapsül Optimize Zerdeçal Ekstresi Takviyesi 60 Kapsül",
@@ -45962,7 +45962,7 @@
           "Zerdeçal",
           "Kurkumin (Zerdeçal)"
         ],
-        "stock": 8
+        "stock": 7
       }
     ],
     "DIM (Diindolilmetan)": [
@@ -53822,7 +53822,7 @@
   "stats": {
     "total_products": 3774,
     "total_categories": 543,
-    "generated": "2026-12-06 15:00",
+    "generated": "2026-12-06 19:01",
     "source": "ikas_api_live"
   }
 }
