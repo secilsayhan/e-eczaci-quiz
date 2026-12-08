@@ -6074,7 +6074,7 @@
         "stock": 44
       },
       {
-        "name": "HHS A1 Bitkisel 30 Kapsül",
+        "name": "HHS A1 Bitkisel 30 Kapsül - Yeni Formül",
         "slug": "hhs-a1-bitkisel-30-kapsul",
         "brand": "HHS",
         "price": 1312.0,
@@ -6335,7 +6335,7 @@
           "C Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 140
+        "stock": 139
       },
       {
         "name": "Ocean Vitamin C-SR 30 Tablet",
@@ -7172,7 +7172,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 24
+        "stock": 12
       },
       {
         "name": "Sjømann’s Vitamin B12 Çiğnenebilir Jel 30 Adet",
@@ -9303,7 +9303,7 @@
           "C Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 140
+        "stock": 139
       },
       {
         "name": "Ocean Vitamin C-SR 30 Tablet",
@@ -9488,7 +9488,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 24
+        "stock": 12
       },
       {
         "name": "Solgar Chewable Vitamin C 500 mg Çiğneme Tableti 90 Tablet",
@@ -10649,18 +10649,6 @@
           "El Kremi"
         ],
         "stock": 2
-      },
-      {
-        "name": "Neutrogena El Kremi Parfümsüz 75 Ml + Dudak Koruyucu Hediyeli",
-        "slug": "neutrogena-el-kremi-parfumsuz-75-ml-plus-dudak-koruyucu-hediyeli",
-        "brand": "Neutrogena",
-        "price": 194.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/aa3d169c-390a-47ff-9016-fe2ea2e02ce4/image_1950.webp",
-        "cats": [
-          "El Kremi"
-        ],
-        "stock": 1
       },
       {
         "name": "Neutrogena Parfümlü El Kremi ve Dudak Kremi Seti",
@@ -14622,7 +14610,7 @@
           "SPF 50+",
           "Güneş Kremi"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Bioxcin Sun Krem Kuru/Normal Ciltler İçin Güneş Kremi SPF50+ 50 ml",
@@ -15914,7 +15902,7 @@
           "SPF 50+",
           "Güneş Kremi"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Bioxcin Sun Krem Kuru/Normal Ciltler İçin Güneş Kremi SPF50+ 50 ml",
@@ -17874,7 +17862,7 @@
         "stock": 5
       },
       {
-        "name": "HHS A1 Bitkisel 30 Kapsül",
+        "name": "HHS A1 Bitkisel 30 Kapsül - Yeni Formül",
         "slug": "hhs-a1-bitkisel-30-kapsul",
         "brand": "HHS",
         "price": 1312.0,
@@ -22438,19 +22426,6 @@
         "stock": 2
       },
       {
-        "name": "Blistex Sensitive Hassas Dudaklar İçin Dudak Koruyucu SPF15",
-        "slug": "blistex-sensitive-hassas-dudaklar-icin-dudak-koruyucu-spf15",
-        "brand": "Blistex",
-        "price": 192.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/71c9419a-3608-4ac2-9714-69be96c437a4/image_1950.webp",
-        "cats": [
-          "Onarıcı",
-          "SPF’li"
-        ],
-        "stock": 3
-      },
-      {
         "name": "La Roche Posay Cicaplast Levres Dudak Kremi Onarıcı",
         "slug": "la-roche-posay-cicaplast-levres-dudak-kremi-onarici",
         "brand": "La Roche-Posay",
@@ -23034,7 +23009,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 24
+        "stock": 12
       },
       {
         "name": "Sidefer Toz Paket Sukrozomiyal Demir Vitamin Takviyesi 20 Saşe",
@@ -32746,19 +32721,6 @@
           "SPF’li"
         ],
         "stock": 5
-      },
-      {
-        "name": "Blistex Sensitive Hassas Dudaklar İçin Dudak Koruyucu SPF15",
-        "slug": "blistex-sensitive-hassas-dudaklar-icin-dudak-koruyucu-spf15",
-        "brand": "Blistex",
-        "price": 192.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/71c9419a-3608-4ac2-9714-69be96c437a4/image_1950.webp",
-        "cats": [
-          "Onarıcı",
-          "SPF’li"
-        ],
-        "stock": 3
       }
     ],
     "Dudak Balmı": [
@@ -51638,9 +51600,9 @@
     ]
   },
   "stats": {
-    "total_products": 3643,
+    "total_products": 3640,
     "total_categories": 524,
-    "generated": "2026-12-08 15:00",
+    "generated": "2026-12-08 19:55",
     "source": "ikas_api_live"
   }
 }
