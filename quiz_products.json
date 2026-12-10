@@ -638,7 +638,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Bee&You Phenolix-30 Oral Damla 30 ml",
@@ -675,7 +675,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Bonocare Tablet, D Vitamini ve Mineraller 30 Tablet",
@@ -732,7 +732,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 52
+        "stock": 51
       },
       {
         "name": "Culturelle 30 Saşe",
@@ -1026,7 +1026,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 4
+        "stock": 2
       },
       {
         "name": "LIFEXTRA Onhepa Yumuşak Kapsül, 30 Kapsül",
@@ -1138,20 +1138,6 @@
           "B Kompleks"
         ],
         "stock": 16
-      },
-      {
-        "name": "Lipozone Glutatyon 30 Kapsül",
-        "slug": "lipozone-glutatyon-30-kapsul",
-        "brand": "LIPOZONE",
-        "price": 798.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c2bf3bf1-63ef-4865-bc9a-c199ec91bfa5/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Antioksidanlar",
-          "En Yeniler"
-        ],
-        "stock": 1
       },
       {
         "name": "MRC Natura Glukoflex Tablet 60 Tablet",
@@ -1703,7 +1689,7 @@
           "Vitamin ve Takviye",
           "Demir"
         ],
-        "stock": 4
+        "stock": 2
       },
       {
         "name": "Nutraxin Koenzim Q10 30 Kapsül",
@@ -1885,7 +1871,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 21
+        "stock": 18
       },
       {
         "name": "Ocean Capillus Men 60 Tablet",
@@ -2007,7 +1993,7 @@
           "Vitamin ve Takviye",
           "Multivitamin"
         ],
-        "stock": 135
+        "stock": 130
       },
       {
         "name": "Ocean Day2Day Gummies 60 Adet",
@@ -2050,7 +2036,7 @@
           "Vitaminler",
           "En Yeniler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Ocean Extramag 30 Tablet",
@@ -2079,7 +2065,7 @@
           "Vitamin ve Takviye",
           "En Yeniler"
         ],
-        "stock": 24
+        "stock": 16
       },
       {
         "name": "Ocean Extramag Malat 60 Tablet",
@@ -2215,7 +2201,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Ocean Omega 3 & QH Omega 3 ve Koenzim Q10 30 Kapsül",
@@ -2379,19 +2365,6 @@
         "stock": 7
       },
       {
-        "name": "Orzax Ocean İmunol Şurup 150 ml",
-        "slug": "orzax-ocean-imunol-surup-150-ml",
-        "brand": "Orzax",
-        "price": 396.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f7580806-0de0-4b80-949f-0af54b97898a/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Çok Satanlar"
-        ],
-        "stock": 3
-      },
-      {
         "name": "Orzax İmunol Complex 30 Kapsül",
         "slug": "orzax-imunol-complex-30-kapsul",
         "brand": "Orzax",
@@ -2402,7 +2375,7 @@
           "Vitamin ve Takviye",
           "Çok Satanlar"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Osende Koenzim QH Kapsül Ubikinol 30 Kapsül",
@@ -2481,7 +2454,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "ProteinOcean L-Carnitine 150 gr Limonata Aromalı",
@@ -2495,19 +2468,6 @@
           "L-Karnitin"
         ],
         "stock": 5
-      },
-      {
-        "name": "ProteinOcean L-Carnitine 150 gr Meyve Aromalı",
-        "slug": "proteinocean-l-carnitine-150-gr-meyve-aromali",
-        "brand": "Proteinocean",
-        "price": 798.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/07d08315-c9c5-46cd-829d-a57accaf91eb/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "L-Karnitin"
-        ],
-        "stock": 1
       },
       {
         "name": "Resetin Aronya ve Siyah Üzüm Ekşisi 250 ml",
@@ -2891,7 +2851,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Solgar Vitamin E 268 mg (400 IU) 50 Kapsül",
@@ -3290,6 +3250,21 @@
         "stock": 2
       },
       {
+        "name": "Venatura Vitamin B Kompleks 30 Kapsül",
+        "slug": "venatura-vitamin-b-kompleks-30-kapsul",
+        "brand": "VeNatura",
+        "price": 507.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4ca547ec-e4dc-4e0f-999e-821d924b07fb/image_1950.webp",
+        "cats": [
+          "Vitamin ve Takviye",
+          "B Kompleks",
+          "Vitaminler",
+          "B Vitaminleri"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Virenal Plus 90 Kapsül",
         "slug": "virenal-plus-90-kapsul",
         "brand": "Tedafarma",
@@ -3457,7 +3432,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 8
+        "stock": 6
       },
       {
         "name": "İmunol Sambucus Sıvı Form, Kara Mürver, C Vitamini, Çinko ve Üzüm Çekirdeği 150 ml",
@@ -3675,7 +3650,7 @@
           "Pikolinat (Picolinate)",
           "Çinko"
         ],
-        "stock": 46
+        "stock": 45
       },
       {
         "name": "Orzax Ocean Picozinc Çinko Takviyesi Yüksek Emilim 30 Tablet",
@@ -3700,7 +3675,7 @@
         "cats": [
           "Çinko"
         ],
-        "stock": 25
+        "stock": 24
       },
       {
         "name": "Phytorelief Junior Çiğnenebilir Form, Turmeric (zerdeçal), Pomegranate (nar Kabuğu), Ginger (zencefil), Selenyum, Çinko İçeren Takviye Edici Gıda 20 Adet",
@@ -3729,7 +3704,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "Redoxon Kids Çiğnenebilir C Vitamini D Vitamini Çinko Takviyesi 60 Tablet",
@@ -3802,7 +3777,7 @@
           "Kalsiyum",
           "Çinko"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "VeNatura Çinko 15 mg 60 Kapsül",
@@ -3984,7 +3959,7 @@
           "Oral Sprey",
           "Aft ve Ağız Yarası Bakımı"
         ],
-        "stock": 52
+        "stock": 51
       },
       {
         "name": "Bee ve You Phenolix-B Oral Sprey Propolis Takviyesi 30 ml",
@@ -4026,7 +4001,7 @@
           "Oral Sprey",
           "Aft ve Ağız Yarası Bakımı"
         ],
-        "stock": 52
+        "stock": 51
       }
     ],
     "Arayüz Fırçası": [
@@ -4083,19 +4058,6 @@
         "stock": 2
       },
       {
-        "name": "Curaprox Arayüz Fırçası 09 Primeplus 5'li",
-        "slug": "curaprox-arayuz-fircasi-09-primeplus-5-li",
-        "brand": "Curaprox",
-        "price": 540.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/701fa261-0f06-4b36-898d-fa90ac60a55a/image_1950.webp",
-        "cats": [
-          "Arayüz Fırçası",
-          "Ağız ve Diş Bakımı"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Curaprox Arayüz Fırçası 11 Primeplus 5'li",
         "slug": "curaprox-arayuz-fircasi-11-primeplus-5-li",
         "brand": "Curaprox",
@@ -4127,18 +4089,6 @@
         "price": 688.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/fb1010ee-9204-4053-8b6a-f6d7a7f8a39e/image_1950.webp",
-        "cats": [
-          "Arayüz Fırçası"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Curaprox Prime Plus Arayüz Fırçası 11 5 adet",
-        "slug": "curaprox-prime-plus-arayuz-fircasi-11-5-adet",
-        "brand": "Curaprox",
-        "price": 484.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/58e16e6b-3158-4ace-91d7-d8192315eef5/image_1950.webp",
         "cats": [
           "Arayüz Fırçası"
         ],
@@ -4725,7 +4675,7 @@
         "cats": [
           "Probiyotik ve Prebiyotik"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Solgar Advanced Acidophilus Plus 60 Kapsül",
@@ -4923,7 +4873,7 @@
           "Mineraller",
           "Multivitamin"
         ],
-        "stock": 14
+        "stock": 13
       },
       {
         "name": "Ligone Kids Beta Glucan Multivitamin Mineral Şurup Çocuklar İçin 150 ml",
@@ -5068,7 +5018,7 @@
           "Vitamin ve Takviye",
           "En Yeniler"
         ],
-        "stock": 24
+        "stock": 16
       },
       {
         "name": "Ocean Extramag Malat 60 Tablet",
@@ -5477,7 +5427,7 @@
           "Çok Satanlar",
           "Tablet Tatlandırıcı"
         ],
-        "stock": 19
+        "stock": 17
       },
       {
         "name": "Day2Day The Collagen Beauty Core",
@@ -5654,7 +5604,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 29
+        "stock": 28
       },
       {
         "name": "Nutraxin Magnezyum Kompleks Farklı Magnezyum Formları 60 Tablet",
@@ -5738,7 +5688,7 @@
           "Çok Satanlar",
           "Ginseng"
         ],
-        "stock": 7
+        "stock": 5
       },
       {
         "name": "Ocean Koenzim Q10 200 mg Kapsül 30 Kapsül",
@@ -5778,7 +5728,7 @@
           "B12 Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Ocean Plus Balık Yağı Kapsül 30 Kapsül",
@@ -5817,7 +5767,7 @@
           "C Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 135
+        "stock": 130
       },
       {
         "name": "Ocean Vitamin C-SR 30 Tablet",
@@ -5844,7 +5794,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 142
+        "stock": 141
       },
       {
         "name": "Orzax Ocean D3K2 Damla 20 ml",
@@ -5857,7 +5807,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 9
+        "stock": 8
       },
       {
         "name": "Orzax Ocean Extramag Magnezyum 90 Tablet",
@@ -5870,7 +5820,7 @@
           "Magnezyum",
           "Çok Satanlar"
         ],
-        "stock": 127
+        "stock": 126
       },
       {
         "name": "Orzax Ocean Extramag Threog Magnezyum L-Treonat 60 Tablet",
@@ -5911,20 +5861,20 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 16
+        "stock": 14
       },
       {
         "name": "Orzax Ocean Saf Balık Yağı Omega 3 EPA DHA 500 mg 60 Kapsül",
         "slug": "orzax-ocean-saf-balik-yagi-omega-3-epa-dha-500-mg-60-kapsul",
         "brand": "Orzax",
-        "price": 208.0,
+        "price": 211.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d21f912e-e182-4709-87e8-89492fe393b2/image_1950.webp",
         "cats": [
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 1
+        "stock": 20
       },
       {
         "name": "Orzax Ocean Vitamin C 1000 mg 30 Tablet",
@@ -5940,19 +5890,6 @@
         "stock": 11
       },
       {
-        "name": "Orzax Ocean İmunol Şurup 150 ml",
-        "slug": "orzax-ocean-imunol-surup-150-ml",
-        "brand": "Orzax",
-        "price": 396.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f7580806-0de0-4b80-949f-0af54b97898a/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Çok Satanlar"
-        ],
-        "stock": 3
-      },
-      {
         "name": "Orzax İmunol Complex 30 Kapsül",
         "slug": "orzax-imunol-complex-30-kapsul",
         "brand": "Orzax",
@@ -5963,7 +5900,7 @@
           "Vitamin ve Takviye",
           "Çok Satanlar"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Solgar Magnezyum Glisinat 60 Kapsül",
@@ -6087,7 +6024,7 @@
         "cats": [
           "Anne ve Bebek"
         ],
-        "stock": 143
+        "stock": 142
       },
       {
         "name": "Mustela Bebek Yağı 100 ml",
@@ -6489,7 +6426,7 @@
         "cats": [
           "B12 Vitamini"
         ],
-        "stock": 17
+        "stock": 16
       },
       {
         "name": "New Life B Active Trio B6 B12 Folik Asit Takviyesi 30 Tablet",
@@ -6573,7 +6510,7 @@
           "B12 Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Ocean Methyl B12 1000 mcg Dilaltı Sprey 5 ml Şişe",
@@ -6625,7 +6562,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Sidefer Kapsül Sukrozomiyal Demir C Vitamini B12 Vitamini Takviyesi 30 Kapsül",
@@ -6639,7 +6576,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 2
+        "stock": 5
       },
       {
         "name": "Sjømann’s Vitamin B12 Çiğnenebilir Jel 30 Adet",
@@ -6663,7 +6600,7 @@
         "cats": [
           "B12 Vitamini"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Solgar Methylcobalamin (Vitamin B12) 1000 mcg 60 Dilaltı Tablet",
@@ -6823,7 +6760,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 10
+        "stock": 9
       }
     ],
     "Multivitamin": [
@@ -6942,7 +6879,7 @@
           "Mineraller",
           "Multivitamin"
         ],
-        "stock": 14
+        "stock": 13
       },
       {
         "name": "GoodDay Minions Sıvı Takviye Arjinin Multivitamin Multimineral Fosfatidilserin 150 ml",
@@ -7083,7 +7020,7 @@
           "Vitamin ve Takviye",
           "Multivitamin"
         ],
-        "stock": 135
+        "stock": 130
       },
       {
         "name": "Ocean Daily One Energy Tablet Ginseng Multivitamin ve Mineral İçeren Takviye Edici Gıda 30 Tablet",
@@ -7097,7 +7034,7 @@
           "Çok Satanlar",
           "Ginseng"
         ],
-        "stock": 7
+        "stock": 5
       },
       {
         "name": "Ocean Day2Day Gummies 60 Adet",
@@ -7124,7 +7061,7 @@
           "Multivitamin",
           "Omega 3"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Ocean VM Şurup Portakal Aromalı 150 ml Şişe",
@@ -7152,7 +7089,7 @@
           "D Vitamini",
           "Multivitamin"
         ],
-        "stock": 26
+        "stock": 25
       },
       {
         "name": "Orzax Ocean Gummies Multivitamin Çocuklar İçin 60 Adet",
@@ -7178,7 +7115,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 23
+        "stock": 17
       },
       {
         "name": "Orzax Ocean Mummy Hamilelik Multivitamin Balık Yağı 30 Kapsül",
@@ -7443,20 +7380,6 @@
           "Kolin"
         ],
         "stock": 5
-      },
-      {
-        "name": "Zühre Ana Kids Çocuk Macunu 240 gr",
-        "slug": "zuhre-ana-kids-cocuk-macunu-240-gr",
-        "brand": "Zühre Ana",
-        "price": 441.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f1670606-73ea-46c0-b543-59b0af732415/image_1950.webp",
-        "cats": [
-          "Multivitamin",
-          "Çocuk Vitaminleri",
-          "Çocuk Macunu"
-        ],
-        "stock": 1
       },
       {
         "name": "İmuneks Farma Imuneks Kids Sıvı Multivitamin Takviyesi 150 ml",
@@ -7825,7 +7748,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "NBL Probiotic Kids Çocuk Probiyotik Takviyesi 30 Tablet",
@@ -7921,7 +7844,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 23
+        "stock": 17
       },
       {
         "name": "Plus Kids Sprey, 20ml Şişe",
@@ -8032,20 +7955,6 @@
         "cats": [
           "Çocuk Vitaminleri",
           "Beta Glukan"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Zühre Ana Kids Çocuk Macunu 240 gr",
-        "slug": "zuhre-ana-kids-cocuk-macunu-240-gr",
-        "brand": "Zühre Ana",
-        "price": 441.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f1670606-73ea-46c0-b543-59b0af732415/image_1950.webp",
-        "cats": [
-          "Multivitamin",
-          "Çocuk Vitaminleri",
-          "Çocuk Macunu"
         ],
         "stock": 1
       },
@@ -8205,7 +8114,7 @@
         "cats": [
           "Kara Mürver (Sambucus)"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Firigus Kara Mürver Beta Glukan C Vitamini Takviyesi 100 ml",
@@ -8446,7 +8355,7 @@
           "Karışım Ekstraktlar",
           "C Vitamini"
         ],
-        "stock": 8
+        "stock": 6
       },
       {
         "name": "Enfla-C Bromelain, Kuersetin, C Vitamini 30 Kapsül",
@@ -8644,7 +8553,7 @@
           "Vitaminler",
           "En Yeniler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Ocean Microfer Demir ve C Vitamini İçeren Takviye Edici Gıda 60 Kapsül",
@@ -8670,7 +8579,7 @@
           "C Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 135
+        "stock": 130
       },
       {
         "name": "Ocean Vitamin C-SR 30 Tablet",
@@ -8755,7 +8664,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "Redoxon Kids Çiğnenebilir C Vitamini D Vitamini Çinko Takviyesi 60 Tablet",
@@ -8855,7 +8764,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 2
+        "stock": 5
       },
       {
         "name": "Solgar Chewable Vitamin C 500 mg Çiğneme Tableti 90 Tablet",
@@ -9246,7 +9155,7 @@
           "Kuru Cilt",
           "Nemlendiriciler"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Capila Kükürtlü Sabun 90 gr",
@@ -9627,19 +9536,6 @@
         "stock": 1
       },
       {
-        "name": "Sebamed Baby Bebek Masaj Yağı 150 ml",
-        "slug": "sebamed-baby-bebek-masaj-yagi-150-ml",
-        "brand": "Sebamed",
-        "price": 365.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8f9395f4-9a9d-43e8-8058-42e4b63578f7/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Masaj ve Bakım Yağı"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Sebamed Kompakt Temizleme Sabunu 100 g",
         "slug": "sebamed-kompakt-temizleme-sabunu-100-g",
         "brand": "Sebamed",
@@ -9847,21 +9743,6 @@
           "Göğüs Balsamı"
         ],
         "stock": 4
-      },
-      {
-        "name": "b-good Nemlendirici Vücut Kremi Atopik Ciltler Bebek ve Çocuk 150 ml",
-        "slug": "b-good-nemlendirici-vucut-kremi-atopik-ciltler-bebek-ve-cocuk-150-ml",
-        "brand": "b-good",
-        "price": 340.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d37ca02d-ef24-4ca8-8011-1161ff3478c9/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Vücut Kremi",
-          "Atopik ve Kuru Cilt",
-          "Atopik Cilt Bakımı"
-        ],
-        "stock": 1
       }
     ],
     "El Kremi": [
@@ -9930,18 +9811,6 @@
         "stock": 2
       },
       {
-        "name": "Neutrogena El Kremi Parfümsüz 75 Ml + Dudak Koruyucu Hediyeli",
-        "slug": "neutrogena-el-kremi-parfumsuz-75-ml-plus-dudak-koruyucu-hediyeli",
-        "brand": "Neutrogena",
-        "price": 194.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/aa3d169c-390a-47ff-9016-fe2ea2e02ce4/image_1950.webp",
-        "cats": [
-          "El Kremi"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Neutrogena Parfümlü El Kremi ve Dudak Kremi Seti",
         "slug": "neutrogena-parfumlu-el-kremi-ve-dudak-kremi-seti",
         "brand": "Neutrogena",
@@ -9952,7 +9821,7 @@
           "Dudak Kremi",
           "El Kremi"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Orzax SHINIQ Nourishing & Protecting El ve Tırnak Kremi",
@@ -10014,7 +9883,7 @@
           "Onarıcı Kremler",
           "Onarıcı Krem"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Bepanthol Sensidaily Vücut Kremi 400 ml",
@@ -10061,7 +9930,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Bioderma Atoderm Ultra Nemlendirici Krem 500 ml",
@@ -10166,21 +10035,6 @@
           "Nemlendirici Kremler"
         ],
         "stock": 2
-      },
-      {
-        "name": "b-good Nemlendirici Vücut Kremi Atopik Ciltler Bebek ve Çocuk 150 ml",
-        "slug": "b-good-nemlendirici-vucut-kremi-atopik-ciltler-bebek-ve-cocuk-150-ml",
-        "brand": "b-good",
-        "price": 340.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d37ca02d-ef24-4ca8-8011-1161ff3478c9/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Vücut Kremi",
-          "Atopik ve Kuru Cilt",
-          "Atopik Cilt Bakımı"
-        ],
-        "stock": 1
       }
     ],
     "Beyazlatıcı Diş Macunu": [
@@ -10453,20 +10307,6 @@
         "stock": 3
       },
       {
-        "name": "ROCS Çocuk Diş Macunu 35 ml 0-3 Elma Püresi",
-        "slug": "rocs-cocuk-dis-macunu-35-ml-0-3-elma-puresi",
-        "brand": "Rocs",
-        "price": 284.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/33ec9d6c-6f33-48f1-bf07-845edce34694/image_1950.webp",
-        "cats": [
-          "Diş Macunu",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 1
-      },
-      {
         "name": "ROCS Çocuk Diş Macunu 35 ml 0-3 Papatya",
         "slug": "rocs-cocuk-dis-macunu-35-ml-0-3-papatya",
         "brand": "Rocs",
@@ -10497,20 +10337,6 @@
         "stock": 2
       },
       {
-        "name": "Rocs Baby Elma Püresi Tadında 0-3 Yaş Diş Macunu 45 g",
-        "slug": "rocs-baby-elma-puresi-tadinda-0-3-yas-dis-macunu-45-g",
-        "brand": "Rocs",
-        "price": 308.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/75a614b1-cae3-4360-ae2d-148739e6802d/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Rocs Baby Ihlamur Aromalı Bebek Diş Macunu 0-3 Yaş 35 ml",
         "slug": "rocs-baby-ihlamur-aromali-bebek-dis-macunu",
         "brand": "Rocs",
@@ -10525,22 +10351,6 @@
           "Bebek Diş Bakımı"
         ],
         "stock": 1
-      },
-      {
-        "name": "Rocs Baby Papatya Aromalı Bebek Diş Macunu",
-        "slug": "rocs-baby-papatya-aromali-bebek-dis-macunu",
-        "brand": "Rocs",
-        "price": 266.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8cd37393-2a0a-4037-ab77-9488930b6801/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 2
       },
       {
         "name": "Rocs Black Edition Aktif Kömürlü Beyazlatıcı Diş Macunu",
@@ -11417,7 +11227,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Bioderma Cicabio Arnica+ Onarıcı Krem 40 ml",
@@ -11473,6 +11283,18 @@
           "Onarıcı Krem"
         ],
         "stock": 2
+      },
+      {
+        "name": "Bioderma Hydrabio Cream 50 ml",
+        "slug": "bioderma-hydrabio-cream-50-ml",
+        "brand": "Bioderma",
+        "price": 1658.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/dbc75a2b-f9e4-42fa-b4a6-d54a3a555f31/image_1950.webp",
+        "cats": [
+          "Yüz Bakımı"
+        ],
+        "stock": 1
       },
       {
         "name": "Bioderma Hydrabio Foaming Gel 400 ml",
@@ -11886,7 +11708,7 @@
           "Yüz Bakımı",
           "Günlük Bakım"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Capicade Gece Bakım Serumu 30 ml",
@@ -11925,21 +11747,6 @@
           "Günlük Bakım"
         ],
         "stock": 9
-      },
-      {
-        "name": "Capicade Güneş Kremi SPF50+ Hassas Ciltler İçin 100 ml",
-        "slug": "capicade-gunes-kremi-spf50-plus-hassas-ciltler-icin-100-ml",
-        "brand": "Capicade",
-        "price": 1328.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5d4c102f-ef53-4126-951a-7616e664d71e/image_1950.webp",
-        "cats": [
-          "Hassas Ciltler",
-          "SPF 50+",
-          "Güneş Kremi",
-          "Yüz Bakımı"
-        ],
-        "stock": 7
       },
       {
         "name": "Capicade Hassas & Kuru Temizleme Jeli 150 ml",
@@ -11995,7 +11802,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "CeraVe Hydrating Cleanser 1 Lt",
@@ -12747,7 +12554,7 @@
           "Koruyucu ve Bariyer Kremler",
           "Bariyer Krem"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Oksizinc Krem %40 Yoğun Çinko Oksit Krem 40 gr",
@@ -12824,7 +12631,7 @@
           "Onarıcı Kremler",
           "Onarıcı Krem"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Bioderma Cicabio Arnica+ Onarıcı Krem 40 ml",
@@ -13023,35 +12830,212 @@
         "stock": 5
       }
     ],
-    "Termal Su": [
+    "Güneş Koruma": [
       {
-        "name": "Avene Termal Su Spreyi 150 ml",
-        "slug": "avene-termal-su-spreyi-150-ml",
+        "name": "Avene Cleanance Leke Karşıtı Güneş Kremi SPF50 50 ml",
+        "slug": "avene-cleanance-leke-karsiti-gunes-kremi-spf50-50-ml",
         "brand": "Avene",
-        "price": 530.0,
+        "price": 918.0,
         "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8d5f671a-0e15-4414-b926-25d0e7601973/image_1950.webp",
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d5eb3a5c-df15-47e2-b548-0484f768185e/image_1950.webp",
         "cats": [
-          "Termal Su"
+          "Güneş Koruma",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Güneş Kremi"
         ],
         "stock": 1
       },
       {
-        "name": "La Roche Posay Termal Suyu 150 ml",
-        "slug": "la-roche-posay-termal-suyu-150-ml",
-        "brand": "La Roche-Posay",
-        "price": 844.0,
+        "name": "BiOxcin Sun Akneye Eğilimli Cilt Güneş Kremi SPF50+ 150 ml",
+        "slug": "bioxcin-sun-akneye-egilimli-cilt-gunes-kremi-spf50-plus-150-ml",
+        "brand": "Bioxcin",
+        "price": 658.0,
         "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/3852b351-3c2c-4e0a-8792-c5f60189f670/image_1950.webp",
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2c6a0ce7-8000-4175-947c-4543c3d04eff/image_1950.webp",
         "cats": [
-          "Termal Su",
+          "Güneş Bakımı",
+          "SPF 50+",
+          "Güneş Koruma",
+          "Yüz Güneş Koruma",
+          "SPF 50+"
+        ],
+        "stock": 3
+      },
+      {
+        "name": "Bioderma Photoderm Akn Mat Yağlı Ciltler İçin Güneş Kremi",
+        "slug": "bioderma-photoderm-akn-mat-yagli-ciltler-icin-gunes-kremi",
+        "brand": "Bioderma",
+        "price": 1397.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/79e99809-3736-4b16-ba52-af00cf244c8e/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "SPF 50+"
+        ],
+        "stock": 3
+      },
+      {
+        "name": "Bioderma Photoderm Pediatrics Lait SPF50+ 100 ml",
+        "slug": "bioderma-photoderm-pediatrics-lait-spf50-100-ml",
+        "brand": "Bioderma",
+        "price": 1534.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/946478bf-4740-4a5c-a808-b718bcdbaea0/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "Güneş Losyonu",
+          "Çocuk ve Bebek Güneş Koruma"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Bioderma Sebium Kerato+ SPF30 Akne Karşıtı Bakım Kremi 30 ml",
+        "slug": "bioderma-sebium-kerato-plus-spf30-akne-karsiti-bakim-kremi-30-ml",
+        "brand": "Bioderma",
+        "price": 1551.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8340e198-e235-4861-8fee-a1adb0e9dafe/image_1950.webp",
+        "cats": [
+          "Akne Karşıtı Bakım",
+          "Bakım Kremi",
+          "Güneş Koruma",
           "Yüz Bakımı"
+        ],
+        "stock": 6
+      },
+      {
+        "name": "La Roche Posay Anthelios Oil Control Dry Touch Renkli Güneş Kremi SPF 50+ 50 ml",
+        "slug": "la-roche-posay-anthelios-dry-touch-spf-50-plus-yagsiz-gunes-kremi",
+        "brand": "La Roche-Posay",
+        "price": 1274.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/70a9d17c-2c57-4c80-9c96-e97dcbe47360/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche Posay Anthelios Oil Control Fluid Spf 50+ Yağlı Cilt Güneş Kremi",
+        "slug": "la-roche-posay-anthelios-oil-control-fluid-spf50-plus-yagli-cilt",
+        "brand": "La Roche-Posay",
+        "price": 1245.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/0acb81b7-d70a-4f02-a73e-986cbb89688a/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "La Roche Posay Anthelios Tinted Oil Control Spf 50 Renkli Yağlı Cilt Güneş Kremi 50 ml",
+        "slug": "la-roche-posay-anthelios-tinted-oil-control-spf-50-gunes-kremi-50-ml",
+        "brand": "La Roche-Posay",
+        "price": 1304.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/676d656c-c4c0-4137-a69d-6493701608d2/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "Güneş Koruma",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche-Posay Effaclar Duo+ Renkli SPF30 40 ml",
+        "slug": "la-roche-posay-effaclar-duo-plus-renkli-spf30-40-ml",
+        "brand": "La Roche-Posay",
+        "price": 1523.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9821ba07-1f09-4158-aabe-69a1553ecfae/image_1950.webp",
+        "cats": [
+          "Akne ve Sivilce Bakımı",
+          "Güneş Koruma",
+          "Renkli Bakım"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Mustela Güneş Losyonu SPF50 200 ml + Mustela Hydra Bebe 100 ml Set",
+        "slug": "mustela-gunes-losyonu-spf50-200-ml-plus-mustela-hydra-bebe-100-ml-set",
+        "brand": "Mustela",
+        "price": 1679.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bb26a79f-996c-4e80-93d8-ce4b401c3775/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "Güneş Losyonu",
+          "Çocuk ve Bebek Güneş Koruma"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Mustela Spf 50+ Çok Yüksek Korumalı Bebek Güneş Losyonu 40 ml",
+        "slug": "mustela-spf-50-plus-cok-yuksek-korumali-bebek-gunes-losyonu-40-ml",
+        "brand": "Mustela",
+        "price": 815.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5db8114d-f957-49f9-aad3-1fcf8fa69c09/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "Güneş Losyonu",
+          "Çocuk ve Bebek Güneş Koruma"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Sebamed Sun Baby Güneş Spreyi SPF50+ 200 ml",
+        "slug": "sebamed-sun-baby-gunes-spreyi-spf50-plus-200-ml",
+        "brand": "Sebamed",
+        "price": 976.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/81a23dc7-5bff-4ce9-a92d-30485147a7d5/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "Güneş Spreyi",
+          "Çocuk ve Bebek Güneş Koruma"
+        ],
+        "stock": 10
+      },
+      {
+        "name": "Shiniq UV Akne SPF50 40 ml",
+        "slug": "shiniq-uv-akne-spf50-40-ml",
+        "brand": "SHINIQ",
+        "price": 1104.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9f9a3f49-a77b-493c-9e83-d790f6d2b48c/image_1950.webp",
+        "cats": [
+          "Güneş Bakımı",
+          "Güneş Koruma",
+          "Yüz Güneş Koruma",
+          "SPF 50+"
         ],
         "stock": 2
       }
     ],
     "SPF 50+": [
       {
+        "name": "Avene Cleanance Leke Karşıtı Güneş Kremi SPF50 50 ml",
+        "slug": "avene-cleanance-leke-karsiti-gunes-kremi-spf50-50-ml",
+        "brand": "Avene",
+        "price": 918.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d5eb3a5c-df15-47e2-b548-0484f768185e/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Avene Ultra Fluid Oil Control SPF50+ 50 ml",
         "slug": "avene-ultra-fluid-oil-control-spf50-plus-50-ml",
         "brand": "Avene",
@@ -13122,7 +13106,7 @@
           "SPF 50+",
           "SPF 50+"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "BioXcin Sun Krem Karma/Yağlı SPF 50+ 50 ml",
@@ -13135,7 +13119,7 @@
           "SPF 50+",
           "SPF 50+"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "BioXcin Sun Krem Leke SPF 50+ 50 ml",
@@ -13434,7 +13418,7 @@
           "SPF 50+",
           "Güneş Kremi"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Capicade Gün SPF50 Collagen 100 ml",
@@ -13480,21 +13464,6 @@
         "stock": 3
       },
       {
-        "name": "Capicade Güneş Kremi SPF50+ Hassas Ciltler İçin 100 ml",
-        "slug": "capicade-gunes-kremi-spf50-plus-hassas-ciltler-icin-100-ml",
-        "brand": "Capicade",
-        "price": 1328.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5d4c102f-ef53-4126-951a-7616e664d71e/image_1950.webp",
-        "cats": [
-          "Hassas Ciltler",
-          "SPF 50+",
-          "Güneş Kremi",
-          "Yüz Bakımı"
-        ],
-        "stock": 7
-      },
-      {
         "name": "Capicade Güneş Kremi SPF50+ Yağlı Ciltler İçin 100 ml",
         "slug": "capicade-gunes-kremi-spf50-plus-yagli-ciltler-icin-100-ml",
         "brand": "Capicade",
@@ -13506,21 +13475,6 @@
           "Güneş Kremi"
         ],
         "stock": 11
-      },
-      {
-        "name": "Capicade Leke Karşıtı Güneş Kremi SPF50+ 100 ml",
-        "slug": "capicade-leke-karsiti-gunes-kremi-spf50-plus-100-ml",
-        "brand": "Capicade",
-        "price": 1249.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/49c218ec-ca59-4e6b-afbe-e09f40e64a28/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Güneş Kremi",
-          "Gündüz Kremi SPF"
-        ],
-        "stock": 2
       },
       {
         "name": "Capicade Sun Güneş Kremi Kuru Ciltler İçin SPF50+ 100 ml",
@@ -13547,7 +13501,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -13822,6 +13776,19 @@
           "SPF 50+"
         ],
         "stock": 4
+      },
+      {
+        "name": "La Roche-Posay Anthelios UVAir SPF50+ Stick 10 ml",
+        "slug": "la-roche-posay-anthelios-uvair-spf50-stick-10-ml",
+        "brand": "La Roche-Posay",
+        "price": 1536.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/50f5b5f4-0e96-4f66-b9bf-2b337a566bf0/image_1950.webp",
+        "cats": [
+          "Güneş Stick",
+          "SPF 50+"
+        ],
+        "stock": 2
       },
       {
         "name": "La Roche-Posay Cicaplast Baume B5+ SPF50 40 ml",
@@ -14239,6 +14206,697 @@
           "SPF 50+",
           "Hassas Cilt",
           "SPF’li Nemlendirici"
+        ],
+        "stock": 2
+      }
+    ],
+    "Leke Karşıtı": [
+      {
+        "name": "Avene Cleanance Leke Karşıtı Güneş Kremi SPF50 50 ml",
+        "slug": "avene-cleanance-leke-karsiti-gunes-kremi-spf50-50-ml",
+        "brand": "Avene",
+        "price": 918.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d5eb3a5c-df15-47e2-b548-0484f768185e/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "BioXcin Sun Krem Leke SPF 50+ 50 ml",
+        "slug": "bioxcin-sun-krem-leke-spf-50-plus-50-ml",
+        "brand": "Bioxcin",
+        "price": 498.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/0df3642f-917e-482a-a9ca-5d94f1115d72/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "SPF 50+",
+          "Leke Karşıtı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Bioderma Photoderm M Spf 50+",
+        "slug": "bioderma-photoderm-m-spf-50-plus",
+        "brand": "Bioderma",
+        "price": 2031.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7bdbe8f4-610b-47bb-94a3-728c53fb896e/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "SPF 50+",
+          "Leke Karşıtı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Bioderma Photoderm Spot Spf 50 150 ml",
+        "slug": "bioderma-photoderm-spot-spf-50-150-ml",
+        "brand": "Bioderma",
+        "price": 2136.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/23d7c2e2-29c9-4f61-9dab-1f274b3b3cf8/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Leke Karşıtı"
+        ],
+        "stock": 13
+      },
+      {
+        "name": "Bioderma Photoderm Spot-Age Spf50+ 40 ml",
+        "slug": "bioderma-photoderm-spot-age-spf50-plus-40-ml",
+        "brand": "Bioderma",
+        "price": 1872.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1fdf1a04-aacd-4640-935c-c25c94ae47e8/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Anti-Age SPF 50+"
+        ],
+        "stock": 4
+      },
+      {
+        "name": "Bioderma Pigmentbio Hassas Bölge Leke Kremi",
+        "slug": "bioderma-pigmentbio-hassas-bolge-leke-kremi",
+        "brand": "Bioderma",
+        "price": 1679.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/3a98458c-ac8b-4d46-82e4-c8ef3908d3da/image_1950.webp",
+        "cats": [
+          "Leke Karşıtı",
+          "Yüz Bakımı"
+        ],
+        "stock": 3
+      },
+      {
+        "name": "Bioderma Pigmentbio Night Renewer",
+        "slug": "bioderma-pigmentbio-night-renewer",
+        "brand": "Bioderma",
+        "price": 2811.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/a1b16539-5912-413e-bb7d-88998a8975da/image_1950.webp",
+        "cats": [
+          "Leke Karşıtı",
+          "Yüz Bakımı"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Capicade C Vitamini Aydınlatıcı Cilt Serumu 30 ml",
+        "slug": "capicade-c-vitamini-aydinlatici-cilt-serumu-30-ml",
+        "brand": "Capicade",
+        "price": 1054.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/03d96b2b-8f60-421f-94dd-1cca344ca8c8/image_1950.webp",
+        "cats": [
+          "C Vitamini Serumu",
+          "Leke Karşıtı"
+        ],
+        "stock": 10
+      },
+      {
+        "name": "Capicade Leke Giderici Güneş Kremi SPF30 50 ml",
+        "slug": "capicade-leke-giderici-gunes-kremi-spf30-50-ml",
+        "brand": "Capicade",
+        "price": 1387.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/503bc1c8-40de-4051-a442-33d556557e74/image_1950.webp",
+        "cats": [
+          "SPF 30+",
+          "Leke Karşıtı",
+          "Güneş Kremi",
+          "Gündüz Kremi SPF"
+        ],
+        "stock": 11
+      },
+      {
+        "name": "CeraVe Vitamin C Serum 30 ml",
+        "slug": "cerave-vitamin-c-serum-30-ml",
+        "brand": "CeraVe",
+        "price": 1499.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/021834fb-f721-4a8a-93b8-22face78e9ae/image_1950.webp",
+        "cats": [
+          "Antioksidan Serum",
+          "C Vitamini Serumu",
+          "Leke Karşıtı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Dermoskin Celeritt Leke Karşıtı Krem SPF25",
+        "slug": "dermoskin-celeritt-leke-karsiti-krem-spf25",
+        "brand": "Dermoskin",
+        "price": 1057.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1382cae2-beea-4c46-ba58-eb475e79357f/image_1950.webp",
+        "cats": [
+          "Leke Karşıtı",
+          "Gündüz Kremi SPF"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche Posay Anthelios UVmune 400 Anti-Dark Spots Fluid SPF50+ Melasyl İçeren Güneş Kremi 50 ml",
+        "slug": "la-roche-posay-anthelios-uvmune-400-anti-dark-spots-spf50-plus-50-ml",
+        "brand": "La Roche-Posay",
+        "price": 874.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/eb2d3f77-6007-4972-bec5-b852a1b5b28d/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Leke Karşıtı"
+        ],
+        "stock": 5
+      },
+      {
+        "name": "La Roche Posay Pure Vitamin C12 Serum 30 ml",
+        "slug": "la-roche-posay-pure-vitamin-c12-serum-cilt-tonu-esitleyici",
+        "brand": "La Roche-Posay",
+        "price": 3599.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/60921d90-c256-4286-b87e-bf73d45f89bd/image_1950.webp",
+        "cats": [
+          "Serum",
+          "Antioksidan Serum",
+          "C Vitamini Serumu",
+          "Anti-Aging Serum",
+          "Leke Karşıtı"
+        ],
+        "stock": 3
+      },
+      {
+        "name": "La Roche-Posay Mela B3 Serum 30 ml + Anti-Dark Spots SPF50+ 50 ml Set",
+        "slug": "la-roche-posay-mela-b3-serum-30-ml-plus-anti-dark-spots-spf50-plus-50",
+        "brand": "La Roche-Posay",
+        "price": 3599.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/783cc1cc-830b-4727-92fd-b25855a2cb6c/image_1950.webp",
+        "cats": [
+          "Cilt Bakımı",
+          "Güneş Bakımı",
+          "Serum",
+          "Yüz Güneş Koruma",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Yüz Bakımı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche-Posay Mela B3 Vücut Kremi 200 ml",
+        "slug": "la-roche-posay-mela-b3-vucut-kremi-200-ml",
+        "brand": "La Roche-Posay",
+        "price": 1999.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ee9fba6c-05ed-458c-bd1a-3bf5144b1ed1/image_1950.webp",
+        "cats": [
+          "Cilt Bakımı",
+          "Vücut Kremi",
+          "Leke Karşıtı"
+        ],
+        "stock": 3
+      },
+      {
+        "name": "Shiniq UV Anti Dark SPF50 40 ml",
+        "slug": "shiniq-uv-anti-dark-spf50-40-ml",
+        "brand": "SHINIQ",
+        "price": 1104.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9f2cca2f-c9d0-49ae-9e98-760ae9502f1e/image_1950.webp",
+        "cats": [
+          "Güneş Bakımı",
+          "Yüz Güneş Koruma",
+          "SPF 50+",
+          "Leke Karşıtı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Shiniq UV Anti Dark Tinted SPF50 40 ml",
+        "slug": "shiniq-uv-anti-dark-tinted-spf50-40-ml",
+        "brand": "SHINIQ",
+        "price": 1151.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8eef16fc-a819-494a-94d6-b5878e1d5063/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "Güneş Bakımı",
+          "Yüz Güneş Koruma",
+          "Leke Karşıtı"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Solante Sun Losyon Pigmenta SPF50+ 150 ml",
+        "slug": "solante-sun-losyon-pigmenta-spf50-plus-150-ml",
+        "brand": "Solante",
+        "price": 1580.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/af1def0d-60ec-40b1-adb6-f041fe698204/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Leke Karşıtı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Solante Sun Losyon Pigmenta SPF50+ 150 ml",
+        "slug": "solante-sun-losyon-pigmenta-spf50-plus-150-ml",
+        "brand": "Solante",
+        "price": 1580.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/af1def0d-60ec-40b1-adb6-f041fe698204/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Leke Karşıtı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Solante Sun Pigmenta Tinted SPF 50+ Losyon",
+        "slug": "solante-sun-pigmenta-tinted-spf-50-plus-losyon",
+        "brand": "Solante",
+        "price": 1519.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4b5ac35f-9ec5-4703-8895-1778348b78b3/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Leke Karşıtı"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Solante Sun Pigmenta Tinted SPF 50+ Losyon",
+        "slug": "solante-sun-pigmenta-tinted-spf-50-plus-losyon",
+        "brand": "Solante",
+        "price": 1519.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4b5ac35f-9ec5-4703-8895-1778348b78b3/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Leke Karşıtı"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Vichy Capital Soleil Anti-Dark Spot Tinted SPF50+ 50 ml",
+        "slug": "vichy-capital-soleil-anti-dark-spot-tinted-spf50-plus-50-ml",
+        "brand": "Vichy",
+        "price": 1294.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/6bd1ac04-1f7f-4e94-83a6-3b5e5cf35377/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "SPF 50+",
+          "SPF 50+",
+          "Leke Karşıtı"
+        ],
+        "stock": 1
+      }
+    ],
+    "Güneş Kremi": [
+      {
+        "name": "Avene Cleanance Leke Karşıtı Güneş Kremi SPF50 50 ml",
+        "slug": "avene-cleanance-leke-karsiti-gunes-kremi-spf50-50-ml",
+        "brand": "Avene",
+        "price": 918.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d5eb3a5c-df15-47e2-b548-0484f768185e/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Bioderma Cicabio Cream+ SPF50+ Onarıcı Krem 40 ml",
+        "slug": "bioderma-cicabio-spf-50-plus-onarici-gunes-kremi",
+        "brand": "Bioderma",
+        "price": 1104.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/37747441-5525-4412-8df6-96052791bd37/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Bioderma Photoderm M SPF 50+ Light 40 ml",
+        "slug": "bioderma-photoderm-aquafluide-light-spf50-gunes-kremi-40-ml",
+        "brand": "Bioderma",
+        "price": 1861.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/33a0989b-7302-46d1-962d-945f4900fc24/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Bioderma Photoderm XDefense Spf50+ Tüm Cilt Tipleri İçin Renksiz Güneş Kremi 40 ml",
+        "slug": "bioderma-photoderm-xdefense-spf50-tum-cilt-tipleri-icin-renksiz-gunes-kremi-40-ml",
+        "brand": "Bioderma",
+        "price": 1503.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/621aa663-7512-40a5-b7f2-91f2f980cbab/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 9
+      },
+      {
+        "name": "Bioxcin Care Güneş Kremi Yağlı Ciltler SPF50+ 50 ml",
+        "slug": "bioxcin-care-gunes-kremi-yagli-ciltler-spf50-50-ml",
+        "brand": "Bioxcin",
+        "price": 438.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8b23230e-cd4c-4fb6-af63-aee1a5d18656/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Capicade Güneş Kremi Kolajen Destekli SPF50+ 100 ml",
+        "slug": "capicade-gunes-kremi-kolajen-destekli-spf50-plus-100-ml",
+        "brand": "Capicade",
+        "price": 1148.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/30149a9c-06df-4969-aa6f-26c7501f72c9/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 3
+      },
+      {
+        "name": "Capicade Güneş Kremi SPF50+ Yağlı Ciltler İçin 100 ml",
+        "slug": "capicade-gunes-kremi-spf50-plus-yagli-ciltler-icin-100-ml",
+        "brand": "Capicade",
+        "price": 1213.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b4a746c3-821d-4e37-8bad-c1e5edb32346/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 11
+      },
+      {
+        "name": "Capicade Leke Giderici Güneş Kremi SPF30 50 ml",
+        "slug": "capicade-leke-giderici-gunes-kremi-spf30-50-ml",
+        "brand": "Capicade",
+        "price": 1387.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/503bc1c8-40de-4051-a442-33d556557e74/image_1950.webp",
+        "cats": [
+          "SPF 30+",
+          "Leke Karşıtı",
+          "Güneş Kremi",
+          "Gündüz Kremi SPF"
+        ],
+        "stock": 11
+      },
+      {
+        "name": "Capicade Sun Güneş Kremi Kuru Ciltler İçin SPF50+ 100 ml",
+        "slug": "capicade-sun-gunes-kremi-kuru-ciltler-icin-spf50-plus-100-ml",
+        "brand": "Capicade",
+        "price": 1254.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1204e21f-9262-4689-924b-c84a07aa31f0/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 21
+      },
+      {
+        "name": "Capicade Sun Krem Çocuk SPF 50+ 100 ml",
+        "slug": "capicade-sun-krem-cocuk-spf-50-plus-100-ml",
+        "brand": "Capicade",
+        "price": 1202.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/25d89116-ca7a-4a71-9fb0-b2c2b59e4e2e/image_1950.webp",
+        "cats": [
+          "Güneş Kremi",
+          "Çocuk ve Bebek Güneş Koruma"
+        ],
+        "stock": 16
+      },
+      {
+        "name": "Dermoskin Sun Yüz Güneş Kremi SPF50+",
+        "slug": "dermoskin-sun-yuz-gunes-kremi-spf50-plus",
+        "brand": "Dermoskin",
+        "price": 749.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/29396cc0-3df7-46a4-a5fb-d30f2bdd621e/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi",
+          "Yüz Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Incia Bebek Güneş Kremi Mineral Filtreli SPF50 50 ml",
+        "slug": "incia-bebek-gunes-kremi-mineral-filtreli-spf50-50-ml",
+        "brand": "Incia",
+        "price": 946.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/020413bf-a777-440c-a8e7-8d29b259d66f/image_1950.webp",
+        "cats": [
+          "Bebek Güneş Ürünleri",
+          "Güneş Kremi",
+          "Çocuk ve Bebek Güneş Koruma"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche Posay Anthelios Age Correct Renkli Yaşlanma Karşıtı Güneş Kremi",
+        "slug": "la-roche-posay-anthelios-age-correct-renkli-yaslanma-karsiti-gunes",
+        "brand": "La Roche-Posay",
+        "price": 1843.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/e4c525db-5392-45e6-a5a9-1a9fb4f566cc/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "Anti-Age SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "La Roche Posay Anthelios Age Correct SPF50 Güneş Kremi 50 ml",
+        "slug": "la-roche-posay-anthelios-age-correct-yaslanma-karsiti-gunes-kremi",
+        "brand": "La Roche-Posay",
+        "price": 2099.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d29d234a-bfcb-48fe-aba5-982e496d7e9f/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Anti-Age SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 4
+      },
+      {
+        "name": "La Roche Posay Anthelios Oil Control Dry Touch Renkli Güneş Kremi SPF 50+ 50 ml",
+        "slug": "la-roche-posay-anthelios-dry-touch-spf-50-plus-yagsiz-gunes-kremi",
+        "brand": "La Roche-Posay",
+        "price": 1274.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/70a9d17c-2c57-4c80-9c96-e97dcbe47360/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche Posay Anthelios Oil Control Fluid Spf 50+ Yağlı Cilt Güneş Kremi",
+        "slug": "la-roche-posay-anthelios-oil-control-fluid-spf50-plus-yagli-cilt",
+        "brand": "La Roche-Posay",
+        "price": 1245.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/0acb81b7-d70a-4f02-a73e-986cbb89688a/image_1950.webp",
+        "cats": [
+          "Güneş Koruma",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "La Roche Posay Anthelios Tinted Oil Control Spf 50 Renkli Yağlı Cilt Güneş Kremi 50 ml",
+        "slug": "la-roche-posay-anthelios-tinted-oil-control-spf-50-gunes-kremi-50-ml",
+        "brand": "La Roche-Posay",
+        "price": 1304.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/676d656c-c4c0-4137-a69d-6493701608d2/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "Güneş Koruma",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche Posay Anthelios Tinted UVmune 400 Nemlendirici Renkli Güneş Kremi",
+        "slug": "la-roche-posay-anthelios-tinted-uvmune-400-renkli-gunes-kremi",
+        "brand": "La Roche-Posay",
+        "price": 1174.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1379ba7a-c91c-4291-92fb-838eb0defe73/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "Renkli Güneş Kremi",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche Posay Anthelios Tinted UVmune 400 Renkli Güneş Kremi 50 ml",
+        "slug": "la-roche-posay-anthelios-tinted-uvmune-400-renkli-gunes-kremi-50-ml",
+        "brand": "La Roche-Posay",
+        "price": 1170.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b75e5aca-0346-4e62-b746-268fb443a39f/image_1950.webp",
+        "cats": [
+          "Renkli SPF 50+",
+          "Renkli Güneş Kremi",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "La Roche Posay Anthelios UVMune 400 Face Body Hydrating Milk 150 ml",
+        "slug": "la-roche-posay-anthelios-uvmune-400-face-body-hydrating-milk-150-ml",
+        "brand": "La Roche-Posay",
+        "price": 1099.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ad8fd853-f596-433b-966a-546dfac81e07/image_1950.webp",
+        "cats": [
+          "Yüz Güneş Koruma",
+          "Vücut Güneş Koruma",
+          "Güneş Kremi"
+        ],
+        "stock": 3
+      },
+      {
+        "name": "La Roche Posay Anthelios XL Ultra Light Sprey Güneş Kremi SPF50+ 200 ml",
+        "slug": "la-roche-posay-anthelios-xl-ultra-light-sprey-spf50-plus-200-ml",
+        "brand": "La Roche-Posay",
+        "price": 1996.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5dea4f0c-92f4-4a65-8a7a-5fc42ed20c53/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche-Posay Anthelios UV Air Sport Sprey SPF50+ 200 ml",
+        "slug": "la-roche-posay-anthelios-uv-air-sport-sprey-spf50-plus-200-ml",
+        "brand": "La Roche-Posay",
+        "price": 1632.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f2b0ead6-47fb-4817-960d-4359e0de532c/image_1950.webp",
+        "cats": [
+          "Güneş Bakımı",
+          "Yüz Güneş Koruma",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Sebamed Sun Care Çok Yönlü Güneş Kremi SPF50 50 ml",
+        "slug": "sebamed-sun-care-cok-yonlu-gunes-kremi-spf50-50-ml",
+        "brand": "Sebamed",
+        "price": 432.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7f5e0f93-8234-4e59-b079-c60e3527feb3/image_1950.webp",
+        "cats": [
+          "Bugüne Özel",
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Sebamed Sun Güneş Kremi SPF50+ 75 ml",
+        "slug": "sebamed-sun-gunes-kremi-spf50-plus-75-ml",
+        "brand": "Sebamed",
+        "price": 785.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f9b52921-1b04-433c-8f5a-8f26834438c1/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 3
+      },
+      {
+        "name": "Shiniq UV Vücut Sprey SPF50 200 Ml",
+        "slug": "shiniq-uv-vucut-sprey-spf50-200-ml",
+        "brand": "SHINIQ",
+        "price": 1521.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1499006e-dde4-4d0f-80a3-b8659faf1823/image_1950.webp",
+        "cats": [
+          "SPF 50+",
+          "Güneş Kremi"
+        ],
+        "stock": 2
+      }
+    ],
+    "Termal Su": [
+      {
+        "name": "Avene Termal Su Spreyi 150 ml",
+        "slug": "avene-termal-su-spreyi-150-ml",
+        "brand": "Avene",
+        "price": 530.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8d5f671a-0e15-4414-b926-25d0e7601973/image_1950.webp",
+        "cats": [
+          "Termal Su"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "La Roche Posay Termal Suyu 150 ml",
+        "slug": "la-roche-posay-termal-suyu-150-ml",
+        "brand": "La Roche-Posay",
+        "price": 844.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/3852b351-3c2c-4e0a-8792-c5f60189f670/image_1950.webp",
+        "cats": [
+          "Termal Su",
+          "Yüz Bakımı"
         ],
         "stock": 2
       }
@@ -15693,7 +16351,7 @@
         "cats": [
           "Çam Kozalağı"
         ],
-        "stock": 5
+        "stock": 4
       }
     ],
     "Bitkisel Takviyeler": [
@@ -15708,7 +16366,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Black Berry Kadınlara Özel Bitkisel Damla 10 ml",
@@ -15776,7 +16434,7 @@
           "L-Karnosin",
           "Bitkisel Takviyeler"
         ],
-        "stock": 24
+        "stock": 23
       },
       {
         "name": "GoodDay Fonksiyonel Tıp InsulEX 1 Saşe İnositol ve Bitki Ekstreleri 30 Saşe",
@@ -16026,7 +16684,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 21
+        "stock": 18
       },
       {
         "name": "Ocean Capillus Men 60 Tablet",
@@ -16511,7 +17169,7 @@
           "D Vitamini",
           "Multivitamin"
         ],
-        "stock": 26
+        "stock": 25
       },
       {
         "name": "Orzax Ocean D3K2 Damla 2'li Paket",
@@ -16525,7 +17183,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 142
+        "stock": 141
       },
       {
         "name": "Orzax Ocean D3K2 Sprey 30 ml",
@@ -16647,7 +17305,7 @@
           "Folik Asit (B9 Vitamini)",
           "Hamile Vitamini"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Diofol L-Methylfolat Tablet Folik Asit ve D3 Vitamini Takviyesi 60 Adet (Ekonomik Boy)",
@@ -16940,7 +17598,7 @@
           "D Vitamini",
           "Multivitamin"
         ],
-        "stock": 26
+        "stock": 25
       },
       {
         "name": "Orzax Energy Multivitamin + D3K2 Damla",
@@ -16955,7 +17613,7 @@
           "D Vitamini",
           "Multivitamin"
         ],
-        "stock": 26
+        "stock": 25
       },
       {
         "name": "Orzax Ocean D3 Vitamini Sprey 1000 IU 20 ml",
@@ -16967,7 +17625,7 @@
         "cats": [
           "D Vitamini"
         ],
-        "stock": 13
+        "stock": 11
       },
       {
         "name": "Orzax Ocean D3 Vitamini Sprey 400 IU 20 ml",
@@ -16980,7 +17638,7 @@
           "D Vitamini",
           "D Vitamini"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Orzax Ocean D3 Vitamini Sprey 400 IU 20 ml",
@@ -16993,7 +17651,7 @@
           "D Vitamini",
           "D Vitamini"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Orzax Ocean D3 Vitamini Sprey 600 IU 20 ml",
@@ -17019,7 +17677,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 142
+        "stock": 141
       },
       {
         "name": "Orzax Ocean D3K2 Damla 20 ml",
@@ -17032,7 +17690,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 9
+        "stock": 8
       },
       {
         "name": "Orzax Ocean D3K2 Sprey 30 ml",
@@ -17085,7 +17743,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "Redoxon Kids Çiğnenebilir C Vitamini D Vitamini Çinko Takviyesi 60 Tablet",
@@ -17215,7 +17873,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "VeNatura D3K2 Damla 20 ml",
@@ -17309,7 +17967,7 @@
         "cats": [
           "Pişik Kremi"
         ],
-        "stock": 4
+        "stock": 3
       },
       {
         "name": "Bepanthol Baby Pişik Merhemi 30 gr",
@@ -17471,7 +18129,7 @@
           "Onarıcı Kremler",
           "Onarıcı Krem"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Bepanthol Derma Gece Bakım Kremi 50 ml",
@@ -17752,7 +18410,7 @@
           "Onarıcı Kremler",
           "Onarıcı Krem"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Bioderma Sebium Kerato + Cover 30 ml",
@@ -17942,7 +18600,7 @@
           "Bakım Kremi",
           "Bakım Kremi"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "La Roche Posay Effaclar Duo+ M 40 ml",
@@ -17955,7 +18613,7 @@
           "Bakım Kremi",
           "Bakım Kremi"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "La Roche Posay Effaclar K (+) Siyah Nokta Karşıtı Bakım 40 ml",
@@ -18146,7 +18804,7 @@
           "Onarıcı Kremler",
           "Onarıcı Krem"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Bepanthol Derma Gece Bakım Kremi 50 ml",
@@ -18191,7 +18849,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Bioderma Atoderm Ultra Nemlendirici Krem 500 ml",
@@ -18251,7 +18909,7 @@
           "Kuru Cilt",
           "Nemlendiriciler"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "CeraVe Moisturising Cream 340 gr",
@@ -18267,20 +18925,6 @@
           "Hassas Ciltler"
         ],
         "stock": 3
-      },
-      {
-        "name": "La Roche Posay Toleriane Sensitive Riche Kuru Ciltler İçin Nemlendirici Krem 40 ml",
-        "slug": "la-roche-posay-toleriane-sensitive-riche-kuru-cilt-nemlendirici-40-ml",
-        "brand": "La Roche-Posay",
-        "price": 1399.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8100de79-0955-43f8-95ad-34b2f48ac1a4/image_1950.webp",
-        "cats": [
-          "Nemlendirici Krem",
-          "Kuru Cilt",
-          "Hassas Cilt"
-        ],
-        "stock": 1
       },
       {
         "name": "Orzax SHINIQ HY Kuru Ciltler İçin Yoğun Nemlendirici Krem 50 ml",
@@ -18345,7 +18989,7 @@
           "Onarıcı Kremler",
           "Onarıcı Krem"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Bepanthol Derma Gece Bakım Kremi 50 ml",
@@ -18649,20 +19293,6 @@
         "stock": 3
       },
       {
-        "name": "La Roche Posay Toleriane Sensitive Riche Kuru Ciltler İçin Nemlendirici Krem 40 ml",
-        "slug": "la-roche-posay-toleriane-sensitive-riche-kuru-cilt-nemlendirici-40-ml",
-        "brand": "La Roche-Posay",
-        "price": 1399.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8100de79-0955-43f8-95ad-34b2f48ac1a4/image_1950.webp",
-        "cats": [
-          "Nemlendirici Krem",
-          "Kuru Cilt",
-          "Hassas Cilt"
-        ],
-        "stock": 1
-      },
-      {
         "name": "La Roche-Posay Toleriane Dermallergo Krem 40 ml",
         "slug": "la-roche-posay-toleriane-dermallergo-krem-40-ml",
         "brand": "La Roche-Posay",
@@ -18951,7 +19581,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Bioderma Atoderm Ultra Nemlendirici Krem 500 ml",
@@ -18995,7 +19625,7 @@
           "Kuru Cilt",
           "Nemlendiriciler"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "CeraVe Gelişmiş Onarıcı Bakım Kremi 88 ml",
@@ -19111,7 +19741,7 @@
           "Atopik ve Kuru Cilt",
           "Atopik Cilt Bakımı"
         ],
-        "stock": 4
+        "stock": 3
       },
       {
         "name": "Mustela Stelatopia Temizleme Yağı Atopik Ciltler İçin 500 ml",
@@ -19192,21 +19822,6 @@
         "cats": [
           "SPF 50+",
           "Atopik ve Kuru Cilt"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "b-good Nemlendirici Vücut Kremi Atopik Ciltler Bebek ve Çocuk 150 ml",
-        "slug": "b-good-nemlendirici-vucut-kremi-atopik-ciltler-bebek-ve-cocuk-150-ml",
-        "brand": "b-good",
-        "price": 340.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d37ca02d-ef24-4ca8-8011-1161ff3478c9/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Vücut Kremi",
-          "Atopik ve Kuru Cilt",
-          "Atopik Cilt Bakımı"
         ],
         "stock": 1
       }
@@ -19455,7 +20070,7 @@
           "SPF 30+",
           "SPF’li Nemlendirici"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "CeraVe Facial Moisturising Lotion SPF 50 52 ml",
@@ -19624,7 +20239,7 @@
           "Kuru Cilt",
           "Nemlendiriciler"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "CeraVe Moisturising Cream 340 gr",
@@ -20014,19 +20629,6 @@
           "Onarıcı"
         ],
         "stock": 1
-      },
-      {
-        "name": "TTO UX Dudak Kremi 10 ml",
-        "slug": "tto-ux-dudak-kremi-10-ml",
-        "brand": "TTO",
-        "price": 364.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/38bdb14b-7070-440d-a16e-c30bc7dd0b92/image_1950.webp",
-        "cats": [
-          "Onarıcı",
-          "Dudak Kremi"
-        ],
-        "stock": 1
       }
     ],
     "Dudak Kremi": [
@@ -20120,7 +20722,7 @@
           "Dudak Kremi",
           "El Kremi"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Nivea Lip Strawberry Çilek Aromalı Dudak Bakım Kremi 4.8 gr",
@@ -20131,19 +20733,6 @@
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8ce541b7-93e4-4013-8b15-354fc5f9521e/image_1950.webp",
         "cats": [
           "Dudak Balmı",
-          "Dudak Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "TTO UX Dudak Kremi 10 ml",
-        "slug": "tto-ux-dudak-kremi-10-ml",
-        "brand": "TTO",
-        "price": 364.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/38bdb14b-7070-440d-a16e-c30bc7dd0b92/image_1950.webp",
-        "cats": [
-          "Onarıcı",
           "Dudak Kremi"
         ],
         "stock": 1
@@ -20445,7 +21034,7 @@
           "Vitamin ve Takviye",
           "Demir"
         ],
-        "stock": 4
+        "stock": 2
       },
       {
         "name": "Ocean Microfer Demir ve C Vitamini İçeren Takviye Edici Gıda 60 Kapsül",
@@ -20495,7 +21084,7 @@
         "cats": [
           "Demir"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "Orzax Ocean Microfer Lipozomal Demir Sıvı Yüksek Emilim 250 ml",
@@ -20507,7 +21096,7 @@
         "cats": [
           "Demir"
         ],
-        "stock": 43
+        "stock": 42
       },
       {
         "name": "Sidefer Damla Sukrozomiyal Demir Takviyesi 30 ml Şişe + 1 Adet Toz",
@@ -20520,7 +21109,7 @@
           "Demir",
           "Demir"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Sidefer Damla Sukrozomiyal Demir Takviyesi 30 ml Şişe + 1 Adet Toz",
@@ -20533,7 +21122,7 @@
           "Demir",
           "Demir"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Sidefer Kapsül Sukrozomiyal Demir C Vitamini B12 Vitamini Takviyesi 30 Kapsül",
@@ -20547,7 +21136,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 2
+        "stock": 5
       },
       {
         "name": "Sidefer Toz Paket Sukrozomiyal Demir Vitamin Takviyesi 20 Saşe",
@@ -20571,7 +21160,7 @@
         "cats": [
           "Demir"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Tabvitamins Feritinol Direct Saşe, Mikroenkapsüle Demir 30 Saşe",
@@ -20583,7 +21172,7 @@
         "cats": [
           "Demir"
         ],
-        "stock": 36
+        "stock": 35
       },
       {
         "name": "Velavit V-Iron Demir ve C Vitamini 30 Tablet",
@@ -20681,7 +21270,7 @@
           "Karışım Ekstraktlar",
           "C Vitamini"
         ],
-        "stock": 8
+        "stock": 6
       }
     ],
     "Güneş Bakımı": [
@@ -20776,7 +21365,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -21056,180 +21645,6 @@
         "stock": 2
       }
     ],
-    "Güneş Koruma": [
-      {
-        "name": "BiOxcin Sun Akneye Eğilimli Cilt Güneş Kremi SPF50+ 150 ml",
-        "slug": "bioxcin-sun-akneye-egilimli-cilt-gunes-kremi-spf50-plus-150-ml",
-        "brand": "Bioxcin",
-        "price": 658.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2c6a0ce7-8000-4175-947c-4543c3d04eff/image_1950.webp",
-        "cats": [
-          "Güneş Bakımı",
-          "SPF 50+",
-          "Güneş Koruma",
-          "Yüz Güneş Koruma",
-          "SPF 50+"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "Bioderma Photoderm Akn Mat Yağlı Ciltler İçin Güneş Kremi",
-        "slug": "bioderma-photoderm-akn-mat-yagli-ciltler-icin-gunes-kremi",
-        "brand": "Bioderma",
-        "price": 1397.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/79e99809-3736-4b16-ba52-af00cf244c8e/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "SPF 50+"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "Bioderma Photoderm Pediatrics Lait SPF50+ 100 ml",
-        "slug": "bioderma-photoderm-pediatrics-lait-spf50-100-ml",
-        "brand": "Bioderma",
-        "price": 1534.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/946478bf-4740-4a5c-a808-b718bcdbaea0/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "Güneş Losyonu",
-          "Çocuk ve Bebek Güneş Koruma"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Bioderma Sebium Kerato+ SPF30 Akne Karşıtı Bakım Kremi 30 ml",
-        "slug": "bioderma-sebium-kerato-plus-spf30-akne-karsiti-bakim-kremi-30-ml",
-        "brand": "Bioderma",
-        "price": 1551.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8340e198-e235-4861-8fee-a1adb0e9dafe/image_1950.webp",
-        "cats": [
-          "Akne Karşıtı Bakım",
-          "Bakım Kremi",
-          "Güneş Koruma",
-          "Yüz Bakımı"
-        ],
-        "stock": 6
-      },
-      {
-        "name": "La Roche Posay Anthelios Oil Control Dry Touch Renkli Güneş Kremi SPF 50+ 50 ml",
-        "slug": "la-roche-posay-anthelios-dry-touch-spf-50-plus-yagsiz-gunes-kremi",
-        "brand": "La Roche-Posay",
-        "price": 1274.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/70a9d17c-2c57-4c80-9c96-e97dcbe47360/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche Posay Anthelios Oil Control Fluid Spf 50+ Yağlı Cilt Güneş Kremi",
-        "slug": "la-roche-posay-anthelios-oil-control-fluid-spf50-plus-yagli-cilt",
-        "brand": "La Roche-Posay",
-        "price": 1245.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/0acb81b7-d70a-4f02-a73e-986cbb89688a/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "La Roche Posay Anthelios Tinted Oil Control Spf 50 Renkli Yağlı Cilt Güneş Kremi 50 ml",
-        "slug": "la-roche-posay-anthelios-tinted-oil-control-spf-50-gunes-kremi-50-ml",
-        "brand": "La Roche-Posay",
-        "price": 1304.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/676d656c-c4c0-4137-a69d-6493701608d2/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "Güneş Koruma",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche-Posay Effaclar Duo+ Renkli SPF30 40 ml",
-        "slug": "la-roche-posay-effaclar-duo-plus-renkli-spf30-40-ml",
-        "brand": "La Roche-Posay",
-        "price": 1523.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9821ba07-1f09-4158-aabe-69a1553ecfae/image_1950.webp",
-        "cats": [
-          "Akne ve Sivilce Bakımı",
-          "Güneş Koruma",
-          "Renkli Bakım"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Mustela Güneş Losyonu SPF50 200 ml + Mustela Hydra Bebe 100 ml Set",
-        "slug": "mustela-gunes-losyonu-spf50-200-ml-plus-mustela-hydra-bebe-100-ml-set",
-        "brand": "Mustela",
-        "price": 1679.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bb26a79f-996c-4e80-93d8-ce4b401c3775/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "Güneş Losyonu",
-          "Çocuk ve Bebek Güneş Koruma"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Mustela Spf 50+ Çok Yüksek Korumalı Bebek Güneş Losyonu 40 ml",
-        "slug": "mustela-spf-50-plus-cok-yuksek-korumali-bebek-gunes-losyonu-40-ml",
-        "brand": "Mustela",
-        "price": 815.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5db8114d-f957-49f9-aad3-1fcf8fa69c09/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "Güneş Losyonu",
-          "Çocuk ve Bebek Güneş Koruma"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Sebamed Sun Baby Güneş Spreyi SPF50+ 200 ml",
-        "slug": "sebamed-sun-baby-gunes-spreyi-spf50-plus-200-ml",
-        "brand": "Sebamed",
-        "price": 976.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/81a23dc7-5bff-4ce9-a92d-30485147a7d5/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "Güneş Spreyi",
-          "Çocuk ve Bebek Güneş Koruma"
-        ],
-        "stock": 10
-      },
-      {
-        "name": "Shiniq UV Akne SPF50 40 ml",
-        "slug": "shiniq-uv-akne-spf50-40-ml",
-        "brand": "SHINIQ",
-        "price": 1104.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9f9a3f49-a77b-493c-9e83-d790f6d2b48c/image_1950.webp",
-        "cats": [
-          "Güneş Bakımı",
-          "Güneş Koruma",
-          "Yüz Güneş Koruma",
-          "SPF 50+"
-        ],
-        "stock": 2
-      }
-    ],
     "Yüz Güneş Koruma": [
       {
         "name": "BiOxcin Sun Akneye Eğilimli Cilt Güneş Kremi SPF50+ 150 ml",
@@ -21320,7 +21735,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -21668,7 +22083,7 @@
           "Saç Bakımı",
           "Dökülme Karşıtı"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Ducray Kelual Squanorm Oil Şampuan 400 ml",
@@ -21808,7 +22223,7 @@
           "Kepek Karşıtı",
           "Saç Bakımı"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Vichy Dercos Anti-Pelliculaire Şampuan Hassas ve Kaşıntılı Saç Derisi 200 ml",
@@ -21973,7 +22388,7 @@
           "Saç Bakımı",
           "Dökülme Karşıtı"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Ducray Creastim Reactiv Losyon 60 ml",
@@ -22125,7 +22540,7 @@
           "Kepek Karşıtı",
           "Saç Bakımı"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Vichy Dercos Anti-Pelliculaire Şampuan Hassas ve Kaşıntılı Saç Derisi 200 ml",
@@ -22380,7 +22795,7 @@
           "Saç Bakımı",
           "Dökülme Karşıtı"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Ducray Anaphase+ Saç Dökülmesi Karşıtı Şampuan 400 ml",
@@ -22663,323 +23078,6 @@
           "Bakım Kremi"
         ],
         "stock": 2
-      }
-    ],
-    "Leke Karşıtı": [
-      {
-        "name": "BioXcin Sun Krem Leke SPF 50+ 50 ml",
-        "slug": "bioxcin-sun-krem-leke-spf-50-plus-50-ml",
-        "brand": "Bioxcin",
-        "price": 498.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/0df3642f-917e-482a-a9ca-5d94f1115d72/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "SPF 50+",
-          "Leke Karşıtı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Bioderma Photoderm M Spf 50+",
-        "slug": "bioderma-photoderm-m-spf-50-plus",
-        "brand": "Bioderma",
-        "price": 2031.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7bdbe8f4-610b-47bb-94a3-728c53fb896e/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "SPF 50+",
-          "Leke Karşıtı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Bioderma Photoderm Spot Spf 50 150 ml",
-        "slug": "bioderma-photoderm-spot-spf-50-150-ml",
-        "brand": "Bioderma",
-        "price": 2136.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/23d7c2e2-29c9-4f61-9dab-1f274b3b3cf8/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı"
-        ],
-        "stock": 13
-      },
-      {
-        "name": "Bioderma Photoderm Spot-Age Spf50+ 40 ml",
-        "slug": "bioderma-photoderm-spot-age-spf50-plus-40-ml",
-        "brand": "Bioderma",
-        "price": 1872.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1fdf1a04-aacd-4640-935c-c25c94ae47e8/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Anti-Age SPF 50+"
-        ],
-        "stock": 4
-      },
-      {
-        "name": "Bioderma Pigmentbio Hassas Bölge Leke Kremi",
-        "slug": "bioderma-pigmentbio-hassas-bolge-leke-kremi",
-        "brand": "Bioderma",
-        "price": 1679.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/3a98458c-ac8b-4d46-82e4-c8ef3908d3da/image_1950.webp",
-        "cats": [
-          "Leke Karşıtı",
-          "Yüz Bakımı"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "Bioderma Pigmentbio Night Renewer",
-        "slug": "bioderma-pigmentbio-night-renewer",
-        "brand": "Bioderma",
-        "price": 2811.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/a1b16539-5912-413e-bb7d-88998a8975da/image_1950.webp",
-        "cats": [
-          "Leke Karşıtı",
-          "Yüz Bakımı"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Capicade C Vitamini Aydınlatıcı Cilt Serumu 30 ml",
-        "slug": "capicade-c-vitamini-aydinlatici-cilt-serumu-30-ml",
-        "brand": "Capicade",
-        "price": 1054.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/03d96b2b-8f60-421f-94dd-1cca344ca8c8/image_1950.webp",
-        "cats": [
-          "C Vitamini Serumu",
-          "Leke Karşıtı"
-        ],
-        "stock": 10
-      },
-      {
-        "name": "Capicade Leke Giderici Güneş Kremi SPF30 50 ml",
-        "slug": "capicade-leke-giderici-gunes-kremi-spf30-50-ml",
-        "brand": "Capicade",
-        "price": 1387.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/503bc1c8-40de-4051-a442-33d556557e74/image_1950.webp",
-        "cats": [
-          "SPF 30+",
-          "Leke Karşıtı",
-          "Güneş Kremi",
-          "Gündüz Kremi SPF"
-        ],
-        "stock": 11
-      },
-      {
-        "name": "Capicade Leke Karşıtı Güneş Kremi SPF50+ 100 ml",
-        "slug": "capicade-leke-karsiti-gunes-kremi-spf50-plus-100-ml",
-        "brand": "Capicade",
-        "price": 1249.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/49c218ec-ca59-4e6b-afbe-e09f40e64a28/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Güneş Kremi",
-          "Gündüz Kremi SPF"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "CeraVe Vitamin C Serum 30 ml",
-        "slug": "cerave-vitamin-c-serum-30-ml",
-        "brand": "CeraVe",
-        "price": 1499.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/021834fb-f721-4a8a-93b8-22face78e9ae/image_1950.webp",
-        "cats": [
-          "Antioksidan Serum",
-          "C Vitamini Serumu",
-          "Leke Karşıtı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Dermoskin Celeritt Leke Karşıtı Krem SPF25",
-        "slug": "dermoskin-celeritt-leke-karsiti-krem-spf25",
-        "brand": "Dermoskin",
-        "price": 1057.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1382cae2-beea-4c46-ba58-eb475e79357f/image_1950.webp",
-        "cats": [
-          "Leke Karşıtı",
-          "Gündüz Kremi SPF"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche Posay Anthelios UVmune 400 Anti-Dark Spots Fluid SPF50+ Melasyl İçeren Güneş Kremi 50 ml",
-        "slug": "la-roche-posay-anthelios-uvmune-400-anti-dark-spots-spf50-plus-50-ml",
-        "brand": "La Roche-Posay",
-        "price": 874.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/eb2d3f77-6007-4972-bec5-b852a1b5b28d/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı"
-        ],
-        "stock": 5
-      },
-      {
-        "name": "La Roche Posay Pure Vitamin C12 Serum 30 ml",
-        "slug": "la-roche-posay-pure-vitamin-c12-serum-cilt-tonu-esitleyici",
-        "brand": "La Roche-Posay",
-        "price": 3599.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/60921d90-c256-4286-b87e-bf73d45f89bd/image_1950.webp",
-        "cats": [
-          "Serum",
-          "Antioksidan Serum",
-          "C Vitamini Serumu",
-          "Anti-Aging Serum",
-          "Leke Karşıtı"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "La Roche-Posay Mela B3 Serum 30 ml + Anti-Dark Spots SPF50+ 50 ml Set",
-        "slug": "la-roche-posay-mela-b3-serum-30-ml-plus-anti-dark-spots-spf50-plus-50",
-        "brand": "La Roche-Posay",
-        "price": 3599.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/783cc1cc-830b-4727-92fd-b25855a2cb6c/image_1950.webp",
-        "cats": [
-          "Cilt Bakımı",
-          "Güneş Bakımı",
-          "Serum",
-          "Yüz Güneş Koruma",
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Yüz Bakımı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche-Posay Mela B3 Vücut Kremi 200 ml",
-        "slug": "la-roche-posay-mela-b3-vucut-kremi-200-ml",
-        "brand": "La Roche-Posay",
-        "price": 1999.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ee9fba6c-05ed-458c-bd1a-3bf5144b1ed1/image_1950.webp",
-        "cats": [
-          "Cilt Bakımı",
-          "Vücut Kremi",
-          "Leke Karşıtı"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "Shiniq UV Anti Dark SPF50 40 ml",
-        "slug": "shiniq-uv-anti-dark-spf50-40-ml",
-        "brand": "SHINIQ",
-        "price": 1104.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9f2cca2f-c9d0-49ae-9e98-760ae9502f1e/image_1950.webp",
-        "cats": [
-          "Güneş Bakımı",
-          "Yüz Güneş Koruma",
-          "SPF 50+",
-          "Leke Karşıtı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Shiniq UV Anti Dark Tinted SPF50 40 ml",
-        "slug": "shiniq-uv-anti-dark-tinted-spf50-40-ml",
-        "brand": "SHINIQ",
-        "price": 1151.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8eef16fc-a819-494a-94d6-b5878e1d5063/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "Güneş Bakımı",
-          "Yüz Güneş Koruma",
-          "Leke Karşıtı"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Solante Sun Losyon Pigmenta SPF50+ 150 ml",
-        "slug": "solante-sun-losyon-pigmenta-spf50-plus-150-ml",
-        "brand": "Solante",
-        "price": 1580.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/af1def0d-60ec-40b1-adb6-f041fe698204/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Leke Karşıtı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Solante Sun Losyon Pigmenta SPF50+ 150 ml",
-        "slug": "solante-sun-losyon-pigmenta-spf50-plus-150-ml",
-        "brand": "Solante",
-        "price": 1580.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/af1def0d-60ec-40b1-adb6-f041fe698204/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Leke Karşıtı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Solante Sun Pigmenta Tinted SPF 50+ Losyon",
-        "slug": "solante-sun-pigmenta-tinted-spf-50-plus-losyon",
-        "brand": "Solante",
-        "price": 1519.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4b5ac35f-9ec5-4703-8895-1778348b78b3/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Leke Karşıtı"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Solante Sun Pigmenta Tinted SPF 50+ Losyon",
-        "slug": "solante-sun-pigmenta-tinted-spf-50-plus-losyon",
-        "brand": "Solante",
-        "price": 1519.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4b5ac35f-9ec5-4703-8895-1778348b78b3/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Leke Karşıtı"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Vichy Capital Soleil Anti-Dark Spot Tinted SPF50+ 50 ml",
-        "slug": "vichy-capital-soleil-anti-dark-spot-tinted-spf50-plus-50-ml",
-        "brand": "Vichy",
-        "price": 1294.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/6bd1ac04-1f7f-4e94-83a6-3b5e5cf35377/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "SPF 50+",
-          "SPF 50+",
-          "Leke Karşıtı"
-        ],
-        "stock": 1
       }
     ],
     "Şampuan": [
@@ -23527,21 +23625,6 @@
         "stock": 6
       },
       {
-        "name": "Capicade Güneş Kremi SPF50+ Hassas Ciltler İçin 100 ml",
-        "slug": "capicade-gunes-kremi-spf50-plus-hassas-ciltler-icin-100-ml",
-        "brand": "Capicade",
-        "price": 1328.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5d4c102f-ef53-4126-951a-7616e664d71e/image_1950.webp",
-        "cats": [
-          "Hassas Ciltler",
-          "SPF 50+",
-          "Güneş Kremi",
-          "Yüz Bakımı"
-        ],
-        "stock": 7
-      },
-      {
         "name": "CeraVe Moisturising Cream 340 gr",
         "slug": "cerave-moisturising-cream-340-gr",
         "brand": "CeraVe",
@@ -23823,7 +23906,7 @@
           "Kuru Cilt",
           "Nemlendiriciler"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "CeraVe Nemlendirici Losyon 473 ml",
@@ -25076,7 +25159,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "CeraVe Hydrating Cleanser 1 Lt",
@@ -25394,7 +25477,7 @@
           "Kuru Cilt",
           "Yüz Bakımı"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Bioderma Atoderm Ultra Nemlendirici Krem 500 ml",
@@ -25452,20 +25535,6 @@
         "cats": [
           "Nemlendirici Krem",
           "Nemlendiriciler",
-          "Hassas Cilt"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche Posay Toleriane Sensitive Riche Kuru Ciltler İçin Nemlendirici Krem 40 ml",
-        "slug": "la-roche-posay-toleriane-sensitive-riche-kuru-cilt-nemlendirici-40-ml",
-        "brand": "La Roche-Posay",
-        "price": 1399.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8100de79-0955-43f8-95ad-34b2f48ac1a4/image_1950.webp",
-        "cats": [
-          "Nemlendirici Krem",
-          "Kuru Cilt",
           "Hassas Cilt"
         ],
         "stock": 1
@@ -25616,368 +25685,6 @@
           "Temizleyiciler",
           "Hassas Ciltler",
           "Yüz Bakımı"
-        ],
-        "stock": 2
-      }
-    ],
-    "Güneş Kremi": [
-      {
-        "name": "Bioderma Cicabio Cream+ SPF50+ Onarıcı Krem 40 ml",
-        "slug": "bioderma-cicabio-spf-50-plus-onarici-gunes-kremi",
-        "brand": "Bioderma",
-        "price": 1104.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/37747441-5525-4412-8df6-96052791bd37/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Bioderma Photoderm M SPF 50+ Light 40 ml",
-        "slug": "bioderma-photoderm-aquafluide-light-spf50-gunes-kremi-40-ml",
-        "brand": "Bioderma",
-        "price": 1861.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/33a0989b-7302-46d1-962d-945f4900fc24/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Bioderma Photoderm XDefense Spf50+ Tüm Cilt Tipleri İçin Renksiz Güneş Kremi 40 ml",
-        "slug": "bioderma-photoderm-xdefense-spf50-tum-cilt-tipleri-icin-renksiz-gunes-kremi-40-ml",
-        "brand": "Bioderma",
-        "price": 1503.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/621aa663-7512-40a5-b7f2-91f2f980cbab/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 9
-      },
-      {
-        "name": "Bioxcin Care Güneş Kremi Yağlı Ciltler SPF50+ 50 ml",
-        "slug": "bioxcin-care-gunes-kremi-yagli-ciltler-spf50-50-ml",
-        "brand": "Bioxcin",
-        "price": 438.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8b23230e-cd4c-4fb6-af63-aee1a5d18656/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Capicade Güneş Kremi Kolajen Destekli SPF50+ 100 ml",
-        "slug": "capicade-gunes-kremi-kolajen-destekli-spf50-plus-100-ml",
-        "brand": "Capicade",
-        "price": 1148.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/30149a9c-06df-4969-aa6f-26c7501f72c9/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "Capicade Güneş Kremi SPF50+ Hassas Ciltler İçin 100 ml",
-        "slug": "capicade-gunes-kremi-spf50-plus-hassas-ciltler-icin-100-ml",
-        "brand": "Capicade",
-        "price": 1328.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5d4c102f-ef53-4126-951a-7616e664d71e/image_1950.webp",
-        "cats": [
-          "Hassas Ciltler",
-          "SPF 50+",
-          "Güneş Kremi",
-          "Yüz Bakımı"
-        ],
-        "stock": 7
-      },
-      {
-        "name": "Capicade Güneş Kremi SPF50+ Yağlı Ciltler İçin 100 ml",
-        "slug": "capicade-gunes-kremi-spf50-plus-yagli-ciltler-icin-100-ml",
-        "brand": "Capicade",
-        "price": 1213.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b4a746c3-821d-4e37-8bad-c1e5edb32346/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 11
-      },
-      {
-        "name": "Capicade Leke Giderici Güneş Kremi SPF30 50 ml",
-        "slug": "capicade-leke-giderici-gunes-kremi-spf30-50-ml",
-        "brand": "Capicade",
-        "price": 1387.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/503bc1c8-40de-4051-a442-33d556557e74/image_1950.webp",
-        "cats": [
-          "SPF 30+",
-          "Leke Karşıtı",
-          "Güneş Kremi",
-          "Gündüz Kremi SPF"
-        ],
-        "stock": 11
-      },
-      {
-        "name": "Capicade Leke Karşıtı Güneş Kremi SPF50+ 100 ml",
-        "slug": "capicade-leke-karsiti-gunes-kremi-spf50-plus-100-ml",
-        "brand": "Capicade",
-        "price": 1249.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/49c218ec-ca59-4e6b-afbe-e09f40e64a28/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Güneş Kremi",
-          "Gündüz Kremi SPF"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Capicade Sun Güneş Kremi Kuru Ciltler İçin SPF50+ 100 ml",
-        "slug": "capicade-sun-gunes-kremi-kuru-ciltler-icin-spf50-plus-100-ml",
-        "brand": "Capicade",
-        "price": 1254.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1204e21f-9262-4689-924b-c84a07aa31f0/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 21
-      },
-      {
-        "name": "Capicade Sun Krem Çocuk SPF 50+ 100 ml",
-        "slug": "capicade-sun-krem-cocuk-spf-50-plus-100-ml",
-        "brand": "Capicade",
-        "price": 1202.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/25d89116-ca7a-4a71-9fb0-b2c2b59e4e2e/image_1950.webp",
-        "cats": [
-          "Güneş Kremi",
-          "Çocuk ve Bebek Güneş Koruma"
-        ],
-        "stock": 16
-      },
-      {
-        "name": "Dermoskin Sun Yüz Güneş Kremi SPF50+",
-        "slug": "dermoskin-sun-yuz-gunes-kremi-spf50-plus",
-        "brand": "Dermoskin",
-        "price": 749.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/29396cc0-3df7-46a4-a5fb-d30f2bdd621e/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi",
-          "Yüz Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Incia Bebek Güneş Kremi Mineral Filtreli SPF50 50 ml",
-        "slug": "incia-bebek-gunes-kremi-mineral-filtreli-spf50-50-ml",
-        "brand": "Incia",
-        "price": 946.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/020413bf-a777-440c-a8e7-8d29b259d66f/image_1950.webp",
-        "cats": [
-          "Bebek Güneş Ürünleri",
-          "Güneş Kremi",
-          "Çocuk ve Bebek Güneş Koruma"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche Posay Anthelios Age Correct Renkli Yaşlanma Karşıtı Güneş Kremi",
-        "slug": "la-roche-posay-anthelios-age-correct-renkli-yaslanma-karsiti-gunes",
-        "brand": "La Roche-Posay",
-        "price": 1843.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/e4c525db-5392-45e6-a5a9-1a9fb4f566cc/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "Anti-Age SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "La Roche Posay Anthelios Age Correct SPF50 Güneş Kremi 50 ml",
-        "slug": "la-roche-posay-anthelios-age-correct-yaslanma-karsiti-gunes-kremi",
-        "brand": "La Roche-Posay",
-        "price": 2099.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d29d234a-bfcb-48fe-aba5-982e496d7e9f/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Anti-Age SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 4
-      },
-      {
-        "name": "La Roche Posay Anthelios Oil Control Dry Touch Renkli Güneş Kremi SPF 50+ 50 ml",
-        "slug": "la-roche-posay-anthelios-dry-touch-spf-50-plus-yagsiz-gunes-kremi",
-        "brand": "La Roche-Posay",
-        "price": 1274.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/70a9d17c-2c57-4c80-9c96-e97dcbe47360/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche Posay Anthelios Oil Control Fluid Spf 50+ Yağlı Cilt Güneş Kremi",
-        "slug": "la-roche-posay-anthelios-oil-control-fluid-spf50-plus-yagli-cilt",
-        "brand": "La Roche-Posay",
-        "price": 1245.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/0acb81b7-d70a-4f02-a73e-986cbb89688a/image_1950.webp",
-        "cats": [
-          "Güneş Koruma",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "La Roche Posay Anthelios Tinted Oil Control Spf 50 Renkli Yağlı Cilt Güneş Kremi 50 ml",
-        "slug": "la-roche-posay-anthelios-tinted-oil-control-spf-50-gunes-kremi-50-ml",
-        "brand": "La Roche-Posay",
-        "price": 1304.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/676d656c-c4c0-4137-a69d-6493701608d2/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "Güneş Koruma",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche Posay Anthelios Tinted UVmune 400 Nemlendirici Renkli Güneş Kremi",
-        "slug": "la-roche-posay-anthelios-tinted-uvmune-400-renkli-gunes-kremi",
-        "brand": "La Roche-Posay",
-        "price": 1174.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1379ba7a-c91c-4291-92fb-838eb0defe73/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "Renkli Güneş Kremi",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche Posay Anthelios Tinted UVmune 400 Renkli Güneş Kremi 50 ml",
-        "slug": "la-roche-posay-anthelios-tinted-uvmune-400-renkli-gunes-kremi-50-ml",
-        "brand": "La Roche-Posay",
-        "price": 1170.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b75e5aca-0346-4e62-b746-268fb443a39f/image_1950.webp",
-        "cats": [
-          "Renkli SPF 50+",
-          "Renkli Güneş Kremi",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "La Roche Posay Anthelios UVMune 400 Face Body Hydrating Milk 150 ml",
-        "slug": "la-roche-posay-anthelios-uvmune-400-face-body-hydrating-milk-150-ml",
-        "brand": "La Roche-Posay",
-        "price": 1099.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ad8fd853-f596-433b-966a-546dfac81e07/image_1950.webp",
-        "cats": [
-          "Yüz Güneş Koruma",
-          "Vücut Güneş Koruma",
-          "Güneş Kremi"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "La Roche Posay Anthelios XL Ultra Light Sprey Güneş Kremi SPF50+ 200 ml",
-        "slug": "la-roche-posay-anthelios-xl-ultra-light-sprey-spf50-plus-200-ml",
-        "brand": "La Roche-Posay",
-        "price": 1996.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5dea4f0c-92f4-4a65-8a7a-5fc42ed20c53/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "La Roche-Posay Anthelios UV Air Sport Sprey SPF50+ 200 ml",
-        "slug": "la-roche-posay-anthelios-uv-air-sport-sprey-spf50-plus-200-ml",
-        "brand": "La Roche-Posay",
-        "price": 1632.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f2b0ead6-47fb-4817-960d-4359e0de532c/image_1950.webp",
-        "cats": [
-          "Güneş Bakımı",
-          "Yüz Güneş Koruma",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Sebamed Sun Care Çok Yönlü Güneş Kremi SPF50 50 ml",
-        "slug": "sebamed-sun-care-cok-yonlu-gunes-kremi-spf50-50-ml",
-        "brand": "Sebamed",
-        "price": 432.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7f5e0f93-8234-4e59-b079-c60e3527feb3/image_1950.webp",
-        "cats": [
-          "Bugüne Özel",
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Sebamed Sun Güneş Kremi SPF50+ 75 ml",
-        "slug": "sebamed-sun-gunes-kremi-spf50-plus-75-ml",
-        "brand": "Sebamed",
-        "price": 785.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f9b52921-1b04-433c-8f5a-8f26834438c1/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "Shiniq UV Vücut Sprey SPF50 200 Ml",
-        "slug": "shiniq-uv-vucut-sprey-spf50-200-ml",
-        "brand": "SHINIQ",
-        "price": 1521.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1499006e-dde4-4d0f-80a3-b8659faf1823/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Güneş Kremi"
         ],
         "stock": 2
       }
@@ -26241,7 +25948,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "CeraVe Akneye Eğilimli Cilt Temizleyici 236 ml",
@@ -27017,7 +26724,7 @@
           "SPF 30+",
           "SPF’li Nemlendirici"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Capicade Leke Giderici Güneş Kremi SPF30 50 ml",
@@ -27414,7 +27121,7 @@
           "Kepek Karşıtı",
           "Saç Bakımı"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Vichy Dercos Anti-Pelliculaire Şampuan Hassas ve Kaşıntılı Saç Derisi 200 ml",
@@ -27627,6 +27334,19 @@
           "SPF 50+"
         ],
         "stock": 6
+      },
+      {
+        "name": "La Roche-Posay Anthelios UVAir SPF50+ Stick 10 ml",
+        "slug": "la-roche-posay-anthelios-uvair-spf50-stick-10-ml",
+        "brand": "La Roche-Posay",
+        "price": 1536.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/50f5b5f4-0e96-4f66-b9bf-2b337a566bf0/image_1950.webp",
+        "cats": [
+          "Güneş Stick",
+          "SPF 50+"
+        ],
+        "stock": 2
       }
     ],
     "Renkli SPF 50+": [
@@ -28217,20 +27937,6 @@
         "stock": 1
       },
       {
-        "name": "Lipozone Glutatyon 30 Kapsül",
-        "slug": "lipozone-glutatyon-30-kapsul",
-        "brand": "LIPOZONE",
-        "price": 798.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c2bf3bf1-63ef-4865-bc9a-c199ec91bfa5/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Antioksidanlar",
-          "En Yeniler"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Lux Makyaj Pamuğu Disk Maxi 40'lı",
         "slug": "lux-makyaj-pamugu-disk-maxi-40-li",
         "brand": "Lux",
@@ -28427,7 +28133,7 @@
           "Vitaminler",
           "En Yeniler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Ocean Extramag 120 Tablet",
@@ -28455,7 +28161,7 @@
           "Vitamin ve Takviye",
           "En Yeniler"
         ],
-        "stock": 24
+        "stock": 16
       },
       {
         "name": "Ocean Extramag Migra 60 Tablet",
@@ -28832,21 +28538,6 @@
           "Gündüz Kremi SPF"
         ],
         "stock": 11
-      },
-      {
-        "name": "Capicade Leke Karşıtı Güneş Kremi SPF50+ 100 ml",
-        "slug": "capicade-leke-karsiti-gunes-kremi-spf50-plus-100-ml",
-        "brand": "Capicade",
-        "price": 1249.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/49c218ec-ca59-4e6b-afbe-e09f40e64a28/image_1950.webp",
-        "cats": [
-          "SPF 50+",
-          "Leke Karşıtı",
-          "Güneş Kremi",
-          "Gündüz Kremi SPF"
-        ],
-        "stock": 2
       },
       {
         "name": "Dermoskin Celeritt Leke Karşıtı Krem SPF25",
@@ -31133,7 +30824,7 @@
           "Vitaminler",
           "En Yeniler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Ocean Mummy Yumuşak Kapsül 60 Adet",
@@ -31319,7 +31010,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Solgar Vitamin E 268 mg (400 IU) 50 Kapsül",
@@ -31377,6 +31068,21 @@
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/cee9c2a7-7aeb-49c4-b8cd-1348050241ee/image_1950.webp",
         "cats": [
           "Vitamin ve Takviye",
+          "Vitaminler",
+          "B Vitaminleri"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Venatura Vitamin B Kompleks 30 Kapsül",
+        "slug": "venatura-vitamin-b-kompleks-30-kapsul",
+        "brand": "VeNatura",
+        "price": 507.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4ca547ec-e4dc-4e0f-999e-821d924b07fb/image_1950.webp",
+        "cats": [
+          "Vitamin ve Takviye",
+          "B Kompleks",
           "Vitaminler",
           "B Vitaminleri"
         ],
@@ -31480,7 +31186,7 @@
           "Çok Satanlar",
           "Tablet Tatlandırıcı"
         ],
-        "stock": 19
+        "stock": 17
       },
       {
         "name": "Splenda Tablet Plastik Tetikleyici Ambalaj 500 Tablet",
@@ -31816,7 +31522,7 @@
           "Yüz Bakımı",
           "Günlük Bakım"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Capicade Gündüz Bakım Kremi 30 ml",
@@ -32278,14 +31984,14 @@
         "name": "Sebamed Everyday Şampuan Günlük Kullanım İçin 200 ml",
         "slug": "sebamed-everyday-sampuan-gunluk-kullanim-icin-200-ml",
         "brand": "Sebamed",
-        "price": 461.0,
+        "price": 364.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bdcdaf4a-40be-4226-aeb0-870d181dd326/image_1950.webp",
         "cats": [
           "Hassas Saç Derisi",
           "Günlük Kullanım"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Sedolin Şampuan 300 ml Saç Bakım",
@@ -32644,7 +32350,7 @@
           "Magnezyum Bisglisinat",
           "Magnezyum L-Treonat"
         ],
-        "stock": 36
+        "stock": 30
       },
       {
         "name": "GoodDay Magnesium Plus Magnezyum Bisglinat Tablet P5P 30 Tablet",
@@ -32850,7 +32556,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 29
+        "stock": 28
       },
       {
         "name": "Newday Magnezyum Bisglisinat 60 Kapsül",
@@ -32964,7 +32670,7 @@
           "Vitamin ve Takviye",
           "En Yeniler"
         ],
-        "stock": 24
+        "stock": 16
       },
       {
         "name": "Ocean Extramag Fibra Tablet, Magnezyum ve B Vitaminleri, 60 Tablet",
@@ -33048,7 +32754,7 @@
         "cats": [
           "Magnezyum"
         ],
-        "stock": 18
+        "stock": 16
       },
       {
         "name": "Orzax Ocean Extramag Magnezyum 90 Tablet",
@@ -33061,7 +32767,7 @@
           "Magnezyum",
           "Çok Satanlar"
         ],
-        "stock": 127
+        "stock": 126
       },
       {
         "name": "Orzax Ocean Magnezyum Complex, Magnezyum, Vitamin B6 60 Tablet",
@@ -33148,7 +32854,7 @@
           "Kalsiyum",
           "Çinko"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Solgar Magnesium Citrate 60 Tablet",
@@ -33658,7 +33364,7 @@
           "Antioksidan Serum",
           "Anti-Aging Serum"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "La Roche Posay Pure Vitamin C12 Serum 30 ml",
@@ -33780,7 +33486,7 @@
           "Antioksidan Serum",
           "Anti-Aging Serum"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "La Roche Posay Pure Vitamin C12 Serum 30 ml",
@@ -33931,14 +33637,14 @@
         "name": "Sebamed Everyday Şampuan Günlük Kullanım İçin 200 ml",
         "slug": "sebamed-everyday-sampuan-gunluk-kullanim-icin-200-ml",
         "brand": "Sebamed",
-        "price": 461.0,
+        "price": 364.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bdcdaf4a-40be-4226-aeb0-870d181dd326/image_1950.webp",
         "cats": [
           "Hassas Saç Derisi",
           "Günlük Kullanım"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Selyum Şampuan Kepeğe Karşı 300 ml",
@@ -34275,7 +33981,7 @@
           "Zerdeçal",
           "Piperin"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "IMom Latte Kapsül Omega-3 Vitamin Mineral Aminoasit Takviyesi 60 Kapsül",
@@ -34388,7 +34094,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "Möller's Omega 3 Balık Yağı Tutti Frutti Aromalı 150 ml",
@@ -34402,7 +34108,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "Möller’s Omega-3 Cod Liver Oil Sıvı 150 ml",
@@ -34652,7 +34358,7 @@
           "Multivitamin",
           "Omega 3"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Ocean Karışık Meyve Aromalı Balık Yağı 150 ml Şişe",
@@ -34665,7 +34371,7 @@
           "Omega 3",
           "Omega 3"
         ],
-        "stock": 28
+        "stock": 26
       },
       {
         "name": "Ocean Karışık Meyve Aromalı Balık Yağı 150 ml Şişe",
@@ -34678,7 +34384,7 @@
           "Omega 3",
           "Omega 3"
         ],
-        "stock": 28
+        "stock": 26
       },
       {
         "name": "Ocean Limon Aromalı Balık Yağı 150 ml Şişe",
@@ -34690,7 +34396,7 @@
         "cats": [
           "Omega 3"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Ocean Omega 3 & QH Omega 3 ve Koenzim Q10 30 Kapsül",
@@ -34812,7 +34518,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 23
+        "stock": 17
       },
       {
         "name": "Orzax Ocean Mummy Hamilelik Multivitamin Balık Yağı 30 Kapsül",
@@ -34840,7 +34546,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 16
+        "stock": 14
       },
       {
         "name": "Orzax Ocean Pulse 30 Kapsül",
@@ -34859,14 +34565,14 @@
         "name": "Orzax Ocean Saf Balık Yağı Omega 3 EPA DHA 500 mg 60 Kapsül",
         "slug": "orzax-ocean-saf-balik-yagi-omega-3-epa-dha-500-mg-60-kapsul",
         "brand": "Orzax",
-        "price": 208.0,
+        "price": 211.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d21f912e-e182-4709-87e8-89492fe393b2/image_1950.webp",
         "cats": [
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 1
+        "stock": 20
       },
       {
         "name": "Peptiline Kapsül, Kollajen Peptit, Krill Yaği, Astaksantin, Buğday Yaği, E Vitamini, C Vitamini ve Omega 3 İçeren Takviye Edici Gıda 60 Kapsül",
@@ -34882,20 +34588,6 @@
           "C Vitamini"
         ],
         "stock": 3
-      },
-      {
-        "name": "Pharmaton 50+ Multivitamin ve Mineral Omega 3 Takviyesi 30 Kapsül",
-        "slug": "pharmaton-50-plus-multivitamin-ve-mineral-omega-3-takviyesi-30-kapsul",
-        "brand": "Pharmaton",
-        "price": 1086.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b29dda94-2421-47d6-8af4-3c3321272db6/image_1950.webp",
-        "cats": [
-          "50 Yaş Üstü",
-          "Omega 3",
-          "50+ Multivitamin"
-        ],
-        "stock": 5
       },
       {
         "name": "Regenesis Maxplus 30 Kapsül",
@@ -35208,7 +34900,7 @@
         "cats": [
           "Ginkgo Biloba"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "Solgar Ginkgo Biloba 60 Kapsül",
@@ -35574,14 +35266,17 @@
         "stock": 8
       },
       {
-        "name": "Solgar Vitamin B-Complex 50, 50 Kapsül",
-        "slug": "solgar-b-kompleks-50-tum-b-vitaminleri-iceren-50-kapsul",
-        "brand": "Solgar",
-        "price": 557.9,
+        "name": "Venatura Vitamin B Kompleks 30 Kapsül",
+        "slug": "venatura-vitamin-b-kompleks-30-kapsul",
+        "brand": "VeNatura",
+        "price": 507.0,
         "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bc93efd5-1b25-49b9-ae62-45664f81a853/image_1950.webp",
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4ca547ec-e4dc-4e0f-999e-821d924b07fb/image_1950.webp",
         "cats": [
-          "B Kompleks"
+          "Vitamin ve Takviye",
+          "B Kompleks",
+          "Vitaminler",
+          "B Vitaminleri"
         ],
         "stock": 1
       }
@@ -35632,7 +35327,7 @@
           "Çok Satanlar",
           "Ginseng"
         ],
-        "stock": 7
+        "stock": 5
       },
       {
         "name": "Ocean Panax Ginseng İçeren Takviye Edici Gıda 60 Kapsül",
@@ -36166,7 +35861,7 @@
           "Diş Bakımı",
           "Bebek Diş Bakımı"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Sensodyne Promine Gentle Soft Diş Fırçası",
@@ -36323,19 +36018,6 @@
           "Ağız ve Diş Bakımı"
         ],
         "stock": 2
-      },
-      {
-        "name": "Curaprox Arayüz Fırçası 09 Primeplus 5'li",
-        "slug": "curaprox-arayuz-fircasi-09-primeplus-5-li",
-        "brand": "Curaprox",
-        "price": 540.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/701fa261-0f06-4b36-898d-fa90ac60a55a/image_1950.webp",
-        "cats": [
-          "Arayüz Fırçası",
-          "Ağız ve Diş Bakımı"
-        ],
-        "stock": 1
       },
       {
         "name": "Curaprox Arayüz Fırçası 11 Primeplus 5'li",
@@ -36761,6 +36443,188 @@
         "stock": 1
       }
     ],
+    "Bebek Kolonyası": [
+      {
+        "name": "Dalin Bebek Kolonyası Bahar Tazeliği 100 ml",
+        "slug": "dalin-bebek-kolonyasi-bahar-tazeligi-100-ml",
+        "brand": "Dalin",
+        "price": 163.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/76d57b97-20db-4dab-acbc-1fe7b3a4a147/image_1950.webp",
+        "cats": [
+          "Bebek Kolonyası",
+          "Kolonya",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 1
+      }
+    ],
+    "Kolonya": [
+      {
+        "name": "Dalin Bebek Kolonyası Bahar Tazeliği 100 ml",
+        "slug": "dalin-bebek-kolonyasi-bahar-tazeligi-100-ml",
+        "brand": "Dalin",
+        "price": 163.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/76d57b97-20db-4dab-acbc-1fe7b3a4a147/image_1950.webp",
+        "cats": [
+          "Bebek Kolonyası",
+          "Kolonya",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Est Sprey Kolonya 150 ml Bodrum Mandalinası",
+        "slug": "est-sprey-kolonya-150-ml-bodrum-mandalinasi",
+        "brand": "Eyüp Sabri Tuncer",
+        "price": 110.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f4e194b0-efe9-47ae-9152-f37e297d5e00/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Kolonya Sprey"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Eyüp Sabri Tuncer Japon Kiraz Çiçeği Sprey Kolonya 150 ml",
+        "slug": "eyup-sabri-tuncer-japon-kiraz-cicegi-sprey-kolonya-150-ml",
+        "brand": "Eyüp Sabri Tuncer",
+        "price": 118.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9329411d-9752-4555-a757-969ccde4ece7/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Kolonya Sprey"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Eyüp Sabri Tuncer Okyanus Sprey Kolonya 150 ml",
+        "slug": "eyup-sabri-tuncer-okyanus-sprey-kolonya-150-ml",
+        "brand": "Eyüp Sabri Tuncer",
+        "price": 118.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/68cc630e-57ab-4ec2-a0f5-57b73510aa95/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Kolonya Sprey"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Rebul Kolonya 50 ml",
+        "slug": "rebul-kolonya-50-ml",
+        "brand": "Rebul",
+        "price": 80.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8820099-b047-4806-acb4-aaf102d102e5/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Kişisel Bakım",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Selin Kolonya Pet Şişe Limon 200 ml",
+        "slug": "selin-kolonya-pet-sise-limon-200-ml",
+        "brand": "Selin",
+        "price": 115.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f8e3b528-4fd4-4237-95e8-fc4c58f3602c/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Kişisel Bakım",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Selin Kolonya Pet Şişe Limon 400 ml",
+        "slug": "selin-kolonya-pet-sise-limon-400-ml",
+        "brand": "Selin",
+        "price": 163.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c63b1d6f-d3f4-4c6d-a318-8580fdba3321/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 5
+      },
+      {
+        "name": "Selin Kolonya Sprey Limon 150 ml",
+        "slug": "selin-kolonya-sprey-limon-150-ml",
+        "brand": "Eczacıbaşı",
+        "price": 108.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c112b0fa-7f5e-47f7-92fe-b1d3ba6da83b/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Kolonya Sprey"
+        ],
+        "stock": 3
+      }
+    ],
+    "Dezenfektan ve Kolonya": [
+      {
+        "name": "Dalin Bebek Kolonyası Bahar Tazeliği 100 ml",
+        "slug": "dalin-bebek-kolonyasi-bahar-tazeligi-100-ml",
+        "brand": "Dalin",
+        "price": 163.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/76d57b97-20db-4dab-acbc-1fe7b3a4a147/image_1950.webp",
+        "cats": [
+          "Bebek Kolonyası",
+          "Kolonya",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Rebul Kolonya 50 ml",
+        "slug": "rebul-kolonya-50-ml",
+        "brand": "Rebul",
+        "price": 80.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8820099-b047-4806-acb4-aaf102d102e5/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Kişisel Bakım",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Selin Kolonya Pet Şişe Limon 200 ml",
+        "slug": "selin-kolonya-pet-sise-limon-200-ml",
+        "brand": "Selin",
+        "price": 115.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f8e3b528-4fd4-4237-95e8-fc4c58f3602c/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Kişisel Bakım",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Selin Kolonya Pet Şişe Limon 400 ml",
+        "slug": "selin-kolonya-pet-sise-limon-400-ml",
+        "brand": "Selin",
+        "price": 163.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c63b1d6f-d3f4-4c6d-a318-8580fdba3321/image_1950.webp",
+        "cats": [
+          "Kolonya",
+          "Dezenfektan ve Kolonya"
+        ],
+        "stock": 5
+      }
+    ],
     "Bebek Losyonu": [
       {
         "name": "Dalin Care Nemlendirici Bebek Losyonu 500 ml",
@@ -36820,19 +36684,6 @@
           "Bebek Yağı",
           "Vücut Yağı",
           "Nemlendirici Yağ ve Serumlar",
-          "Masaj ve Bakım Yağı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Sebamed Baby Bebek Masaj Yağı 150 ml",
-        "slug": "sebamed-baby-bebek-masaj-yagi-150-ml",
-        "brand": "Sebamed",
-        "price": 365.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8f9395f4-9a9d-43e8-8058-42e4b63578f7/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
           "Masaj ve Bakım Yağı"
         ],
         "stock": 1
@@ -37552,21 +37403,7 @@
           "Diş Bakımı",
           "Bebek Diş Bakımı"
         ],
-        "stock": 5
-      },
-      {
-        "name": "Rocs Baby Elma Püresi Tadında 0-3 Yaş Diş Macunu 45 g",
-        "slug": "rocs-baby-elma-puresi-tadinda-0-3-yas-dis-macunu-45-g",
-        "brand": "Rocs",
-        "price": 308.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/75a614b1-cae3-4360-ae2d-148739e6802d/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı"
-        ],
-        "stock": 1
+        "stock": 4
       },
       {
         "name": "Rocs Baby Ihlamur Aromalı Bebek Diş Macunu 0-3 Yaş 35 ml",
@@ -37583,22 +37420,6 @@
           "Bebek Diş Bakımı"
         ],
         "stock": 1
-      },
-      {
-        "name": "Rocs Baby Papatya Aromalı Bebek Diş Macunu",
-        "slug": "rocs-baby-papatya-aromali-bebek-dis-macunu",
-        "brand": "Rocs",
-        "price": 266.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8cd37393-2a0a-4037-ab77-9488930b6801/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 2
       },
       {
         "name": "Rocs Junior 6-12 Orman Meyveli Özlü Diş Macunu 74 g",
@@ -37845,20 +37666,6 @@
         "stock": 11
       },
       {
-        "name": "ROCS Çocuk Diş Macunu 35 ml 0-3 Elma Püresi",
-        "slug": "rocs-cocuk-dis-macunu-35-ml-0-3-elma-puresi",
-        "brand": "Rocs",
-        "price": 284.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/33ec9d6c-6f33-48f1-bf07-845edce34694/image_1950.webp",
-        "cats": [
-          "Diş Macunu",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Rocs Baby Bebek Diş Fırçası (0-3 Yaş)",
         "slug": "rocs-baby-bebek-dis-fircasi-0-3-yas",
         "brand": "Rocs",
@@ -37872,7 +37679,7 @@
           "Diş Bakımı",
           "Bebek Diş Bakımı"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Rocs Baby Ihlamur Aromalı Bebek Diş Macunu 0-3 Yaş 35 ml",
@@ -37889,22 +37696,6 @@
           "Bebek Diş Bakımı"
         ],
         "stock": 1
-      },
-      {
-        "name": "Rocs Baby Papatya Aromalı Bebek Diş Macunu",
-        "slug": "rocs-baby-papatya-aromali-bebek-dis-macunu",
-        "brand": "Rocs",
-        "price": 266.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8cd37393-2a0a-4037-ab77-9488930b6801/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 2
       }
     ],
     "Terleme Karşıtı": [
@@ -38295,7 +38086,7 @@
           "Folik Asit (B9 Vitamini)",
           "Hamile Vitamini"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Diofol L-Methylfolat Tablet Folik Asit ve D3 Vitamini Takviyesi 60 Adet (Ekonomik Boy)",
@@ -38383,7 +38174,7 @@
           "Hamilelik ve Emzirme",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 9
+        "stock": 7
       },
       {
         "name": "Ocean Mummy Yumuşak Kapsül 60 Adet",
@@ -38443,7 +38234,7 @@
           "Folik Asit (B9 Vitamini)",
           "Hamile Vitamini"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Diofol L-Methylfolat Tablet Folik Asit ve D3 Vitamini Takviyesi 60 Adet (Ekonomik Boy)",
@@ -38545,7 +38336,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Profolmix Women Saşe Myo-İnositol L-Arjinin Vitamin C Koenzim Q10 Folik Asit Takviyesi 30 Saşe",
@@ -38636,7 +38427,7 @@
           "Folik Asit (B9 Vitamini)",
           "Hamile Vitamini"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Diofol L-Methylfolat Tablet Folik Asit ve D3 Vitamini Takviyesi 60 Adet (Ekonomik Boy)",
@@ -38789,7 +38580,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Profolmix Women Saşe Myo-İnositol L-Arjinin Vitamin C Koenzim Q10 Folik Asit Takviyesi 30 Saşe",
@@ -39410,6 +39201,18 @@
         "stock": 1
       },
       {
+        "name": "İmuneks Farma Imuneks 10 mg Tablet Beta Glukan Takviyesi 40 Kapsül",
+        "slug": "imuneks-farma-imuneks-10-mg-tablet-beta-glukan-takviyesi-40-kapsul",
+        "brand": "İmuneks",
+        "price": 784.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/baa6f896-f8cf-4c86-9895-ef2d538f5766/image_1950.webp",
+        "cats": [
+          "Beta Glukan"
+        ],
+        "stock": 1
+      },
+      {
         "name": "İmuneks Farma İmuneks-Ş Sıvı Beta Glukan Aserola Takviyesi 150 ml",
         "slug": "imuneks-farma-imuneks-s-sivi-beta-glukan-aserola-takviyesi-150-ml",
         "brand": "İmuneks",
@@ -39542,7 +39345,7 @@
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
         ],
-        "stock": 21
+        "stock": 18
       },
       {
         "name": "Orzax Ocean Bromelain 500 mg Ananas Enzimi 30 Kapsül",
@@ -39554,7 +39357,7 @@
         "cats": [
           "Bromelain"
         ],
-        "stock": 28
+        "stock": 26
       },
       {
         "name": "Orzax Ocean Bromelain Complex 60 Tablet",
@@ -39749,101 +39552,6 @@
           "Resveratrol"
         ],
         "stock": 2
-      }
-    ],
-    "Kolonya": [
-      {
-        "name": "Est Sprey Kolonya 150 ml Bodrum Mandalinası",
-        "slug": "est-sprey-kolonya-150-ml-bodrum-mandalinasi",
-        "brand": "Eyüp Sabri Tuncer",
-        "price": 110.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f4e194b0-efe9-47ae-9152-f37e297d5e00/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kolonya Sprey"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Eyüp Sabri Tuncer Japon Kiraz Çiçeği Sprey Kolonya 150 ml",
-        "slug": "eyup-sabri-tuncer-japon-kiraz-cicegi-sprey-kolonya-150-ml",
-        "brand": "Eyüp Sabri Tuncer",
-        "price": 118.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9329411d-9752-4555-a757-969ccde4ece7/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kolonya Sprey"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Eyüp Sabri Tuncer Okyanus Sprey Kolonya 150 ml",
-        "slug": "eyup-sabri-tuncer-okyanus-sprey-kolonya-150-ml",
-        "brand": "Eyüp Sabri Tuncer",
-        "price": 118.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/68cc630e-57ab-4ec2-a0f5-57b73510aa95/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kolonya Sprey"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Rebul Kolonya 50 ml",
-        "slug": "rebul-kolonya-50-ml",
-        "brand": "Rebul",
-        "price": 80.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8820099-b047-4806-acb4-aaf102d102e5/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kişisel Bakım",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Selin Kolonya Pet Şişe Limon 200 ml",
-        "slug": "selin-kolonya-pet-sise-limon-200-ml",
-        "brand": "Selin",
-        "price": 115.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f8e3b528-4fd4-4237-95e8-fc4c58f3602c/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kişisel Bakım",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Selin Kolonya Pet Şişe Limon 400 ml",
-        "slug": "selin-kolonya-pet-sise-limon-400-ml",
-        "brand": "Selin",
-        "price": 163.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c63b1d6f-d3f4-4c6d-a318-8580fdba3321/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 5
-      },
-      {
-        "name": "Selin Kolonya Sprey Limon 150 ml",
-        "slug": "selin-kolonya-sprey-limon-150-ml",
-        "brand": "Eczacıbaşı",
-        "price": 108.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c112b0fa-7f5e-47f7-92fe-b1d3ba6da83b/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kolonya Sprey"
-        ],
-        "stock": 3
       }
     ],
     "Kolonya Sprey": [
@@ -40714,7 +40422,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 29
+        "stock": 28
       },
       {
         "name": "Newday Magnezyum Complex Kapsül Takviye Edici Gıda 60 Kapsül",
@@ -40944,19 +40652,6 @@
           "L-Karnitin"
         ],
         "stock": 5
-      },
-      {
-        "name": "ProteinOcean L-Carnitine 150 gr Meyve Aromalı",
-        "slug": "proteinocean-l-carnitine-150-gr-meyve-aromali",
-        "brand": "Proteinocean",
-        "price": 798.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/07d08315-c9c5-46cd-829d-a57accaf91eb/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "L-Karnitin"
-        ],
-        "stock": 1
       },
       {
         "name": "Proxeed Plus Saşe Karnitin Vitamin Mineral Takviyesi 30 Saşe",
@@ -41275,7 +40970,7 @@
           "Zerdeçal",
           "Piperin"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "GoodDay Lipozomal Kurkumin Kapsül Lipozamal Kurkumin ve Piperin 30 Kapsül",
@@ -41439,18 +41134,6 @@
           "Resveratrol"
         ],
         "stock": 5
-      },
-      {
-        "name": "Hpwash Kapsül, Aktif Heksoz Korele Bileşik ve Dim İçeren Takviye Edici Gıda 30 Kapsül",
-        "slug": "hpwash-kapsul-aktif-heksoz-korele-bilesik-ve-dim-iceren-takviye-edici",
-        "brand": "HPWash",
-        "price": 2564.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/3ce01123-7a50-42c0-9e9d-80a223b073ff/image_1950.webp",
-        "cats": [
-          "DIM (Diindolilmetan)"
-        ],
-        "stock": 1
       },
       {
         "name": "Velavit DIM Complex Tablet 30 Tablet",
@@ -41679,7 +41362,7 @@
           "Zerdeçal",
           "Piperin"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Meyan Kökü (DGL)": [
@@ -41976,20 +41659,6 @@
         "stock": 3
       },
       {
-        "name": "Lipozone Glutatyon 30 Kapsül",
-        "slug": "lipozone-glutatyon-30-kapsul",
-        "brand": "LIPOZONE",
-        "price": 798.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c2bf3bf1-63ef-4865-bc9a-c199ec91bfa5/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Antioksidanlar",
-          "En Yeniler"
-        ],
-        "stock": 1
-      },
-      {
         "name": "New Life CoenzQH Yumuşak Jelatin Kapsül 30 Kapsül",
         "slug": "new-life-coenzqh-yumusak-jelatin-kapsul-30-kapsul",
         "brand": "New Life",
@@ -42058,7 +41727,7 @@
           "Selenyum",
           "Antioksidanlar"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Orzax Ocean Selenyum 200 mcg Yüksek Doz 60 Tablet",
@@ -42289,7 +41958,7 @@
           "L-Karnosin",
           "Bitkisel Takviyeler"
         ],
-        "stock": 24
+        "stock": 23
       }
     ],
     "Krom": [
@@ -42332,7 +42001,7 @@
         "cats": [
           "Krom"
         ],
-        "stock": 14
+        "stock": 13
       },
       {
         "name": "Solgar Krom Pikolinat 90 Kapsül",
@@ -42411,6 +42080,34 @@
           "Hamile Vitamini"
         ],
         "stock": 1
+      }
+    ],
+    "Glukomannan (Konjak)": [
+      {
+        "name": "GoodDay Glukomannan Max Saşe Konjak Glukomannan ve Vitamin Kompleksi 30 Saşe",
+        "slug": "goodday-glukomannan-max-sase-konjak-glukomannan-ve-vitamin-kompleksi",
+        "brand": "Goodday",
+        "price": 1145.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7b4d38d1-f6ec-43f8-ab8b-69e1d3343ba0/image_1950.webp",
+        "cats": [
+          "Glukomannan (Konjak)"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Orzax Ocean Formera Glukomannan ve CLA İçeren Takviye Edici Gıda Seti 60 Kapsül + 30 Tüp",
+        "slug": "orzax-ocean-formera-takviye-edici-gida-seti-60-kapsul-30-tup",
+        "brand": "Orzax",
+        "price": 1486.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c2303d71-5c45-4ddd-8843-fc726a0db537/image_1950.webp",
+        "cats": [
+          "CLA (Konjuge Linoleik Asit)",
+          "Yeşil Çay Ekstresi",
+          "Glukomannan (Konjak)"
+        ],
+        "stock": 2
       }
     ],
     "Deve Dikeni (Milk Thistle)": [
@@ -42675,7 +42372,7 @@
           "Magnezyum Bisglisinat",
           "Magnezyum L-Treonat"
         ],
-        "stock": 36
+        "stock": 30
       },
       {
         "name": "GoodDay Magnesium Plus Magnezyum Bisglinat Tablet P5P 30 Tablet",
@@ -42765,7 +42462,7 @@
           "Magnezyum Bisglisinat",
           "Magnezyum L-Treonat"
         ],
-        "stock": 36
+        "stock": 30
       },
       {
         "name": "Orzax Ocean Extramag Threog Magnezyum L-Treonat 60 Tablet",
@@ -43061,7 +42758,7 @@
         "cats": [
           "Koenzim Q10"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Ocean Koenzim Q10 200 mg Kapsül 30 Kapsül",
@@ -43962,6 +43659,21 @@
           "B Vitaminleri"
         ],
         "stock": 1
+      },
+      {
+        "name": "Venatura Vitamin B Kompleks 30 Kapsül",
+        "slug": "venatura-vitamin-b-kompleks-30-kapsul",
+        "brand": "VeNatura",
+        "price": 507.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4ca547ec-e4dc-4e0f-999e-821d924b07fb/image_1950.webp",
+        "cats": [
+          "Vitamin ve Takviye",
+          "B Kompleks",
+          "Vitaminler",
+          "B Vitaminleri"
+        ],
+        "stock": 1
       }
     ],
     "Glutatyon": [
@@ -44272,18 +43984,6 @@
         "stock": 2
       },
       {
-        "name": "Listerine Cool Mint Hafif Tat Ağız Gargarası Ferahlatıcı 250 ml",
-        "slug": "listerine-cool-mint-hafif-tat-agiz-gargarasi-ferahlatici-250-ml",
-        "brand": "Listerine",
-        "price": 196.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5633848d-88f0-40a6-851b-c4bdceff9cad/image_1950.webp",
-        "cats": [
-          "Gargara"
-        ],
-        "stock": 2
-      },
-      {
         "name": "Listerine Cool Mint Hafif Tat Ferahlatıcı Ağız Suyu 500 ml",
         "slug": "listerine-cool-mint-hafif-tat-ferahlatici-agiz-suyu-500-ml",
         "brand": "Listerine",
@@ -44435,7 +44135,7 @@
           "Koruyucu ve Bariyer Kremler",
           "Bariyer Krem"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Diş İpi": [
@@ -44602,7 +44302,7 @@
           "Kalsiyum",
           "Çinko"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Vitabiotics Osteocare Original Tablet 30 Tablet",
@@ -44918,7 +44618,7 @@
           "Atopik ve Kuru Cilt",
           "Atopik Cilt Bakımı"
         ],
-        "stock": 4
+        "stock": 3
       },
       {
         "name": "Radix Baby Emollient Shampoo Very Dry Skin Çok Kuru Ciltler İçin Şampuan 200 ml",
@@ -44931,21 +44631,6 @@
           "Atopik Cilt Bakımı",
           "Hassas Saç Derisi",
           "Şampuan"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "b-good Nemlendirici Vücut Kremi Atopik Ciltler Bebek ve Çocuk 150 ml",
-        "slug": "b-good-nemlendirici-vucut-kremi-atopik-ciltler-bebek-ve-cocuk-150-ml",
-        "brand": "b-good",
-        "price": 340.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d37ca02d-ef24-4ca8-8011-1161ff3478c9/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Vücut Kremi",
-          "Atopik ve Kuru Cilt",
-          "Atopik Cilt Bakımı"
         ],
         "stock": 1
       }
@@ -45159,7 +44844,7 @@
           "Selenyum",
           "Antioksidanlar"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Orzax Ocean Selenyum 200 mcg Yüksek Doz 60 Tablet",
@@ -45595,7 +45280,7 @@
           "Hamilelik ve Emzirme",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 9
+        "stock": 7
       },
       {
         "name": "Osende 2M Ağızda Dağılan Tablet Metilfolat Metilkobalamin Takviyesi 30 Tablet",
@@ -45611,7 +45296,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 10
+        "stock": 9
       },
       {
         "name": "Solgar Folate (As Metafolin) 400 mcg Tablet Folat Takviyesi 50 Tablet",
@@ -45700,7 +45385,7 @@
           "Pikolinat (Picolinate)",
           "Çinko"
         ],
-        "stock": 46
+        "stock": 45
       },
       {
         "name": "Orzax Ocean Picozinc Çinko Takviyesi Yüksek Emilim 30 Tablet",
@@ -45910,22 +45595,6 @@
           "CLA (Konjuge Linoleik Asit)"
         ],
         "stock": 1
-      }
-    ],
-    "Glukomannan (Konjak)": [
-      {
-        "name": "Orzax Ocean Formera Glukomannan ve CLA İçeren Takviye Edici Gıda Seti 60 Kapsül + 30 Tüp",
-        "slug": "orzax-ocean-formera-takviye-edici-gida-seti-60-kapsul-30-tup",
-        "brand": "Orzax",
-        "price": 1486.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c2303d71-5c45-4ddd-8843-fc726a0db537/image_1950.webp",
-        "cats": [
-          "CLA (Konjuge Linoleik Asit)",
-          "Yeşil Çay Ekstresi",
-          "Glukomannan (Konjak)"
-        ],
-        "stock": 2
       }
     ],
     "Regl Dönemi": [
@@ -46470,36 +46139,6 @@
           "Vitaminler"
         ],
         "stock": 5
-      },
-      {
-        "name": "Pharmaton 50+ Multivitamin ve Mineral Omega 3 Takviyesi 30 Kapsül",
-        "slug": "pharmaton-50-plus-multivitamin-ve-mineral-omega-3-takviyesi-30-kapsul",
-        "brand": "Pharmaton",
-        "price": 1086.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b29dda94-2421-47d6-8af4-3c3321272db6/image_1950.webp",
-        "cats": [
-          "50 Yaş Üstü",
-          "Omega 3",
-          "50+ Multivitamin"
-        ],
-        "stock": 5
-      }
-    ],
-    "50+ Multivitamin": [
-      {
-        "name": "Pharmaton 50+ Multivitamin ve Mineral Omega 3 Takviyesi 30 Kapsül",
-        "slug": "pharmaton-50-plus-multivitamin-ve-mineral-omega-3-takviyesi-30-kapsul",
-        "brand": "Pharmaton",
-        "price": 1086.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b29dda94-2421-47d6-8af4-3c3321272db6/image_1950.webp",
-        "cats": [
-          "50 Yaş Üstü",
-          "Omega 3",
-          "50+ Multivitamin"
-        ],
-        "stock": 5
       }
     ],
     "Zencefil": [
@@ -46738,54 +46377,6 @@
         "stock": 1
       }
     ],
-    "Bebek Diş Macunu": [
-      {
-        "name": "ROCS Çocuk Diş Macunu 35 ml 0-3 Elma Püresi",
-        "slug": "rocs-cocuk-dis-macunu-35-ml-0-3-elma-puresi",
-        "brand": "Rocs",
-        "price": 284.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/33ec9d6c-6f33-48f1-bf07-845edce34694/image_1950.webp",
-        "cats": [
-          "Diş Macunu",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Rocs Baby Ihlamur Aromalı Bebek Diş Macunu 0-3 Yaş 35 ml",
-        "slug": "rocs-baby-ihlamur-aromali-bebek-dis-macunu",
-        "brand": "Rocs",
-        "price": 328.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8f85f0c6-a775-4384-9d72-d38da54803e1/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Rocs Baby Papatya Aromalı Bebek Diş Macunu",
-        "slug": "rocs-baby-papatya-aromali-bebek-dis-macunu",
-        "brand": "Rocs",
-        "price": 266.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8cd37393-2a0a-4037-ab77-9488930b6801/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 2
-      }
-    ],
     "Bebek Ağız ve Diş Bakımı": [
       {
         "name": "ROCS Çocuk Diş Macunu 35 ml 0-3 Papatya",
@@ -46816,21 +46407,7 @@
           "Diş Bakımı",
           "Bebek Diş Bakımı"
         ],
-        "stock": 5
-      },
-      {
-        "name": "Rocs Baby Elma Püresi Tadında 0-3 Yaş Diş Macunu 45 g",
-        "slug": "rocs-baby-elma-puresi-tadinda-0-3-yas-dis-macunu-45-g",
-        "brand": "Rocs",
-        "price": 308.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/75a614b1-cae3-4360-ae2d-148739e6802d/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı"
-        ],
-        "stock": 1
+        "stock": 4
       },
       {
         "name": "Rocs Baby Ihlamur Aromalı Bebek Diş Macunu 0-3 Yaş 35 ml",
@@ -46847,65 +46424,6 @@
           "Bebek Diş Bakımı"
         ],
         "stock": 1
-      },
-      {
-        "name": "Rocs Baby Papatya Aromalı Bebek Diş Macunu",
-        "slug": "rocs-baby-papatya-aromali-bebek-dis-macunu",
-        "brand": "Rocs",
-        "price": 266.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8cd37393-2a0a-4037-ab77-9488930b6801/image_1950.webp",
-        "cats": [
-          "Bebek Ağız ve Diş Bakımı",
-          "Diş Macunu",
-          "Diş Bakımı",
-          "Bebek Diş Macunu",
-          "Bebek Diş Bakımı"
-        ],
-        "stock": 2
-      }
-    ],
-    "Dezenfektan ve Kolonya": [
-      {
-        "name": "Rebul Kolonya 50 ml",
-        "slug": "rebul-kolonya-50-ml",
-        "brand": "Rebul",
-        "price": 80.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8820099-b047-4806-acb4-aaf102d102e5/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kişisel Bakım",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Selin Kolonya Pet Şişe Limon 200 ml",
-        "slug": "selin-kolonya-pet-sise-limon-200-ml",
-        "brand": "Selin",
-        "price": 115.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f8e3b528-4fd4-4237-95e8-fc4c58f3602c/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kişisel Bakım",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 2
-      },
-      {
-        "name": "Selin Kolonya Pet Şişe Limon 400 ml",
-        "slug": "selin-kolonya-pet-sise-limon-400-ml",
-        "brand": "Selin",
-        "price": 163.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c63b1d6f-d3f4-4c6d-a318-8580fdba3321/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 5
       }
     ],
     "Bebek Diş Fırçası": [
@@ -46923,7 +46441,25 @@
           "Diş Bakımı",
           "Bebek Diş Bakımı"
         ],
-        "stock": 5
+        "stock": 4
+      }
+    ],
+    "Bebek Diş Macunu": [
+      {
+        "name": "Rocs Baby Ihlamur Aromalı Bebek Diş Macunu 0-3 Yaş 35 ml",
+        "slug": "rocs-baby-ihlamur-aromali-bebek-dis-macunu",
+        "brand": "Rocs",
+        "price": 328.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/8f85f0c6-a775-4384-9d72-d38da54803e1/image_1950.webp",
+        "cats": [
+          "Bebek Ağız ve Diş Bakımı",
+          "Diş Macunu",
+          "Diş Bakımı",
+          "Bebek Diş Macunu",
+          "Bebek Diş Bakımı"
+        ],
+        "stock": 1
       }
     ],
     "Genç (Teen)": [
@@ -47277,6 +46813,36 @@
           "Vitaminler"
         ],
         "stock": 2
+      }
+    ],
+    "Kulak Temizleyici": [
+      {
+        "name": "Stepwax Dış Kulak Yolu Temizleme Kiti 8 Saşe",
+        "slug": "stepwax-dis-kulak-yolu-temizleme-kiti-8-sase",
+        "brand": "Stepwax",
+        "price": 632.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9159839c-2a38-4f17-8f51-b545d8710276/image_1950.webp",
+        "cats": [
+          "Kulak Temizleyici",
+          "Kulak Kiri Yumuşatıcı"
+        ],
+        "stock": 1
+      }
+    ],
+    "Kulak Kiri Yumuşatıcı": [
+      {
+        "name": "Stepwax Dış Kulak Yolu Temizleme Kiti 8 Saşe",
+        "slug": "stepwax-dis-kulak-yolu-temizleme-kiti-8-sase",
+        "brand": "Stepwax",
+        "price": 632.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9159839c-2a38-4f17-8f51-b545d8710276/image_1950.webp",
+        "cats": [
+          "Kulak Temizleyici",
+          "Kulak Kiri Yumuşatıcı"
+        ],
+        "stock": 1
       }
     ],
     "Sigara Filtresi ve Ağızlık": [
@@ -48633,22 +48199,6 @@
         "stock": 1
       }
     ],
-    "Çocuk Macunu": [
-      {
-        "name": "Zühre Ana Kids Çocuk Macunu 240 gr",
-        "slug": "zuhre-ana-kids-cocuk-macunu-240-gr",
-        "brand": "Zühre Ana",
-        "price": 441.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f1670606-73ea-46c0-b543-59b0af732415/image_1950.webp",
-        "cats": [
-          "Multivitamin",
-          "Çocuk Vitaminleri",
-          "Çocuk Macunu"
-        ],
-        "stock": 1
-      }
-    ],
     "Aserola": [
       {
         "name": "İmuneks Farma İmuneks-Ş Sıvı Beta Glukan Aserola Takviyesi 150 ml",
@@ -48666,9 +48216,9 @@
     ]
   },
   "stats": {
-    "total_products": 3432,
-    "total_categories": 507,
-    "generated": "2026-12-09 19:00",
+    "total_products": 3400,
+    "total_categories": 508,
+    "generated": "2026-12-10 19:00",
     "source": "ikas_api_live"
   }
 }
