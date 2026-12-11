@@ -3432,7 +3432,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "İmunol Sambucus Sıvı Form, Kara Mürver, C Vitamini, Çinko ve Üzüm Çekirdeği 150 ml",
@@ -5874,7 +5874,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 20
+        "stock": 19
       },
       {
         "name": "Orzax Ocean Vitamin C 1000 mg 30 Tablet",
@@ -11793,7 +11793,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "CeraVe Hydrating Cleanser 1 Lt",
@@ -16207,7 +16207,7 @@
           "K2 Vitamini",
           "D Vitamini"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Nutraxin Vitals Vitamin D3K2 Tablet, 120 Tablet",
@@ -16581,7 +16581,7 @@
           "K2 Vitamini",
           "D Vitamini"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Nutraxin Vitals Vitamin D3K2 Tablet, 120 Tablet",
@@ -24672,7 +24672,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "CeraVe Hydrating Cleanser 1 Lt",
@@ -25793,7 +25793,7 @@
           "Yüz Bakımı",
           "Temizleme Jeli"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "CeraVe Akneye Eğilimli Cilt Temizleyici 236 ml",
@@ -32459,7 +32459,7 @@
           "K2 Vitamini",
           "D Vitamini"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Ocean Extramag 120 Tablet",
@@ -34403,7 +34403,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 20
+        "stock": 19
       },
       {
         "name": "Peptiline Kapsül, Kollajen Peptit, Krill Yaği, Astaksantin, Buğday Yaği, E Vitamini, C Vitamini ve Omega 3 İçeren Takviye Edici Gıda 60 Kapsül",
@@ -45438,7 +45438,7 @@
           "Regl Dönemi",
           "İnositol (Myo & D-Chiro)"
         ],
-        "stock": 41
+        "stock": 40
       }
     ],
     "İnositol (Myo & D-Chiro)": [
@@ -45453,7 +45453,7 @@
           "Regl Dönemi",
           "İnositol (Myo & D-Chiro)"
         ],
-        "stock": 41
+        "stock": 40
       },
       {
         "name": "Proceive F Saşe İnositol Koenzim Q10 Glutatyon Vitamin Mineral Takviyesi 30 Saşe",
@@ -48004,7 +48004,7 @@
   "stats": {
     "total_products": 3385,
     "total_categories": 505,
-    "generated": "2026-12-11 12:25",
+    "generated": "2026-12-11 15:00",
     "source": "ikas_api_live"
   }
 }
