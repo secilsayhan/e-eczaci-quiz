@@ -1503,7 +1503,7 @@
           "Vitaminler",
           "B Vitaminleri"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "New Life C 1000 Plus D Vitamini, Çinko, Selenyum 30 Tablet",
@@ -1689,7 +1689,7 @@
           "Vitamin ve Takviye",
           "Demir"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Nutraxin Koenzim Q10 30 Kapsül",
@@ -2244,7 +2244,7 @@
           "Vitamin ve Takviye",
           "Ginseng"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "Ocean Passiflora Kapsül 30 Kapsül",
@@ -5674,7 +5674,7 @@
           "Çok Satanlar",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 19
+        "stock": 18
       },
       {
         "name": "Ocean Daily One Energy Tablet Ginseng Multivitamin ve Mineral İçeren Takviye Edici Gıda 30 Tablet",
@@ -5780,7 +5780,7 @@
           "C Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 16
+        "stock": 15
       },
       {
         "name": "Orzax Ocean D3K2 Damla 2'li Paket",
@@ -5834,7 +5834,7 @@
           "Magnezyum L-Treonat",
           "B6 Vitamini"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Orzax Ocean Magnezyum Complex, Magnezyum, Vitamin B6 60 Tablet",
@@ -5848,7 +5848,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 95
+        "stock": 94
       },
       {
         "name": "Orzax Ocean Plus Yüksek EPA DHA Balık Yağı 50 Kapsül",
@@ -6469,7 +6469,7 @@
           "Vitaminler",
           "B Vitaminleri"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Nutraxin Vitals B12 Sublingual 60 Tablet",
@@ -6522,7 +6522,7 @@
         "cats": [
           "B12 Vitamini"
         ],
-        "stock": 9
+        "stock": 8
       },
       {
         "name": "Orzax Ocean Methyl B12 500 mcg Dilaltı Sprey 5 ml",
@@ -7200,18 +7200,6 @@
           "Beta Glukan"
         ],
         "stock": 5
-      },
-      {
-        "name": "Solgar Kangavites Multivitamin & Mineral 60 Tablet",
-        "slug": "solgar-kangavites-multivitamin-mineral-60-tablet",
-        "brand": "Solgar",
-        "price": 684.5,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ca9868fe-4dcf-4a21-8474-87ba48fd8d86/image_1950.webp",
-        "cats": [
-          "Multivitamin"
-        ],
-        "stock": 1
       },
       {
         "name": "Solgar VM-75 Multivitamin 60 Tablet",
@@ -8620,7 +8608,7 @@
           "C Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 16
+        "stock": 15
       },
       {
         "name": "Orzax Efervit Vit C 20 Efervesan Tablet",
@@ -20083,7 +20071,7 @@
           "Vitamin ve Takviye",
           "Demir"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Ocean Microfer Demir ve C Vitamini İçeren Takviye Edici Gıda 60 Kapsül",
@@ -29451,7 +29439,7 @@
           "Çok Satanlar",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 19
+        "stock": 18
       },
       {
         "name": "Sjømann’s Biotin 3000 Çiğnenebilir Jel 30 Adet",
@@ -30505,7 +30493,7 @@
           "Vitaminler",
           "B Vitaminleri"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "New Life C 1000 Plus D Vitamini, Çinko, Selenyum 30 Tablet",
@@ -32624,7 +32612,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 95
+        "stock": 94
       },
       {
         "name": "Primroya Tablet Primroz Yağı Magnezyum Şerbetçiotu Pasiflora Takviyesi 30 Tablet",
@@ -35195,7 +35183,7 @@
           "Vitamin ve Takviye",
           "Ginseng"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "Pharmaton Vitality Ginseng İçeren Multivitamin 30 Tablet",
@@ -40321,7 +40309,7 @@
           "Magnezyum L-Treonat",
           "B6 Vitamini"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Orzax Ocean Magnezyum Complex, Magnezyum, Vitamin B6 60 Tablet",
@@ -40335,7 +40323,7 @@
           "Çok Satanlar",
           "B6 Vitamini"
         ],
-        "stock": 95
+        "stock": 94
       },
       {
         "name": "Solgar Magnezyum B6 Vitamini 100 Tablet",
@@ -42317,7 +42305,7 @@
           "Magnezyum L-Treonat",
           "B6 Vitamini"
         ],
-        "stock": 11
+        "stock": 10
       }
     ],
     "Magnezyum Sitrat": [
@@ -43380,7 +43368,7 @@
           "Vitaminler",
           "B Vitaminleri"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Nutrafarm Medobyo Complex W Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
@@ -48014,9 +48002,9 @@
     ]
   },
   "stats": {
-    "total_products": 3386,
+    "total_products": 3385,
     "total_categories": 505,
-    "generated": "2026-12-11 07:11",
+    "generated": "2026-12-11 12:25",
     "source": "ikas_api_live"
   }
 }
