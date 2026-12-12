@@ -14511,7 +14511,7 @@
           "Silikon Damaklı Emzik",
           "Emzik"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "6-18 Ay": [
@@ -14612,7 +14612,7 @@
           "Silikon Damaklı Emzik",
           "Emzik"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Terleme ve Koku Önleyici": [
@@ -30131,7 +30131,7 @@
           "Göğüs Ucu Koruyucu",
           "Medikal Ürünler"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Zade Vital Nigefix Nazal Sprey 15 ml",
@@ -47611,7 +47611,7 @@
           "Silikon Damaklı Emzik",
           "Emzik"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Göğüs Ucu Koruyucu": [
@@ -47626,7 +47626,7 @@
           "Göğüs Ucu Koruyucu",
           "Medikal Ürünler"
         ],
-        "stock": 11
+        "stock": 10
       }
     ],
     "Kulak Bakımı": [
@@ -47720,7 +47720,7 @@
         "name": "Wee Tirle Süt Pompası 902",
         "slug": "wee-tirle-sut-pompasi-902",
         "brand": "Wee",
-        "price": 416.0,
+        "price": 488.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/6d836f21-c6dc-4ff6-8045-462c71df7864/image_1950.webp",
         "cats": [
@@ -47834,7 +47834,7 @@
   "stats": {
     "total_products": 3373,
     "total_categories": 509,
-    "generated": "2026-12-12 15:00",
+    "generated": "2026-12-13 01:23",
     "source": "ikas_api_live"
   }
 }
