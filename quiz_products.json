@@ -4347,7 +4347,7 @@
           "Probiyotik ve Prebiyotikler",
           "Probiyotik"
         ],
-        "stock": 16
+        "stock": 15
       },
       {
         "name": "Bigflor Probiyotik Kapsül 30 Kapsül",
@@ -9360,7 +9360,7 @@
           "Topuk Çatlak Kremi",
           "Vücut Bakımı"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Life Touch El Ayak Tırnak Bakım Yağı 50 ml",
@@ -12177,7 +12177,7 @@
           "Yüz Bakımı",
           "Hassas Cilt"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Orzax SHINIQ Anti-Redness Care Hassas Ciltler İçin Bakım Kremi",
@@ -14908,7 +14908,7 @@
           "Probiyotik ve Prebiyotikler",
           "Probiyotik"
         ],
-        "stock": 16
+        "stock": 15
       }
     ],
     "Probiyotik": [
@@ -14924,7 +14924,7 @@
           "Probiyotik ve Prebiyotikler",
           "Probiyotik"
         ],
-        "stock": 16
+        "stock": 15
       },
       {
         "name": "Bigflor Probiyotik Saşe, Probiyotik Mikroorganizma İçeren Takviye Edici Gıda 10 Saşe",
@@ -18344,7 +18344,7 @@
           "Yüz Bakımı",
           "Hassas Cilt"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Veet Tüy Dökücü Krem Hassas Promo 200 ml",
@@ -19038,6 +19038,19 @@
           "Nemlendiriciler"
         ],
         "stock": 1
+      },
+      {
+        "name": "Mustela Stelatopia Emollient Yüz Kremi 40 ml",
+        "slug": "mustela-stelatopia-emollient-yuz-kremi-40-ml",
+        "brand": "Mustela",
+        "price": 899.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/721180a5-eb9e-4ff1-b8f6-d01b66a9707a/image_1950.webp",
+        "cats": [
+          "Nemlendirici Yüz Kremi",
+          "Yüz Kremi"
+        ],
+        "stock": 3
       }
     ],
     "SPF’li Nemlendirici": [
@@ -31724,7 +31737,7 @@
           "Topuk Çatlak Kremi",
           "Vücut Bakımı"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Neutrogena Topuk Çatlak Kremi 50 ml",
@@ -33207,7 +33220,7 @@
           "Topuk Çatlak Kremi",
           "Vücut Bakımı"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Ayak Bakımı": [
@@ -44133,6 +44146,19 @@
           "Nemlendirici Yüz Kremi"
         ],
         "stock": 5
+      },
+      {
+        "name": "Mustela Stelatopia Emollient Yüz Kremi 40 ml",
+        "slug": "mustela-stelatopia-emollient-yuz-kremi-40-ml",
+        "brand": "Mustela",
+        "price": 899.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/721180a5-eb9e-4ff1-b8f6-d01b66a9707a/image_1950.webp",
+        "cats": [
+          "Nemlendirici Yüz Kremi",
+          "Yüz Kremi"
+        ],
+        "stock": 3
       }
     ],
     "Göğüs Balsamı": [
@@ -47832,9 +47858,9 @@
     ]
   },
   "stats": {
-    "total_products": 3373,
+    "total_products": 3375,
     "total_categories": 509,
-    "generated": "2026-12-13 01:23",
+    "generated": "2026-12-13 10:52",
     "source": "ikas_api_live"
   }
 }
