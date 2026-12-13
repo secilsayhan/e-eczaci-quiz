@@ -1666,19 +1666,6 @@
         "stock": 4
       },
       {
-        "name": "Nutraxin Iron Max 3'lü Paket 90",
-        "slug": "nutraxin-iron-max-3lu-paket-90",
-        "brand": "Nutraxin",
-        "price": 873.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/29db5385-7391-4a26-8a40-b400e99d8acc/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Demir"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Nutraxin Koenzim Q10 30 Kapsül",
         "slug": "nutraxin-koenzim-q10-30-kapsul",
         "brand": "Nutraxin",
@@ -5618,7 +5605,7 @@
           "Çok Satanlar",
           "Erkek Multivitamin"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "Nutraxin Vitals Omega 3 Balık Yağı 2000 mg 60 Yumuşak Kapsül",
@@ -8553,7 +8540,7 @@
           "Çok Satanlar",
           "Erkek Multivitamin"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "Ocean Efervit C Vitamini 20 Efervesan Tablet 2'li Paket",
@@ -13287,7 +13274,7 @@
           "SPF 50+",
           "Güneş Kremi"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Capicade Sun Krem Hassas Tinted SPF 50 50 ml",
@@ -20033,19 +20020,6 @@
         "stock": 5
       },
       {
-        "name": "Nutraxin Iron Max 3'lü Paket 90",
-        "slug": "nutraxin-iron-max-3lu-paket-90",
-        "brand": "Nutraxin",
-        "price": 873.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/29db5385-7391-4a26-8a40-b400e99d8acc/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Demir"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Ocean Microfer Demir ve C Vitamini İçeren Takviye Edici Gıda 60 Kapsül",
         "slug": "ocean-microfer-kapsul-mikroenkapsule-demir-ve-c-vitamini-iceren",
         "brand": "Orzax",
@@ -25251,7 +25225,7 @@
           "SPF 50+",
           "Güneş Kremi"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Capicade Sun Krem Çocuk SPF 50+ 100 ml",
@@ -39553,7 +39527,7 @@
           "Çok Satanlar",
           "Erkek Multivitamin"
         ],
-        "stock": 7
+        "stock": 6
       },
       {
         "name": "Proceive M Saşe L-Karnitin L-Arjinin Koenzim Q10 Ginseng Vitamin Mineral Takviyesi 30 Saşe",
@@ -47858,9 +47832,9 @@
     ]
   },
   "stats": {
-    "total_products": 3375,
+    "total_products": 3373,
     "total_categories": 509,
-    "generated": "2026-12-13 11:01",
+    "generated": "2026-12-13 15:08",
     "source": "ikas_api_live"
   }
 }
