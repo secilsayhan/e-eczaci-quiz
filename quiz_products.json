@@ -2708,7 +2708,7 @@
           "Vitaminler",
           "B Vitaminleri"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Psyllium Husks 500 mg 200 Kapsül",
@@ -2856,7 +2856,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Solgar Vitamin E 268 mg (400 IU) 50 Kapsül",
@@ -5991,7 +5991,7 @@
           "Vitaminler",
           "B Vitaminleri"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Metilkobalamin B12 1000 mcg Dilaltı 30 Tablet",
@@ -16248,7 +16248,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "VeNatura D3K2 Damla 20 ml",
@@ -21082,18 +21082,6 @@
       },
       {
         "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
-        "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml",
-        "brand": "Vichy",
-        "price": 1914.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c6a1836b-58a7-48e3-8a56-30713daa1f28/image_1950.webp",
-        "cats": [
-          "Dökülme Karşıtı"
-        ],
-        "stock": 14
-      },
-      {
-        "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
         "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml-2",
         "brand": "Vichy",
         "price": 1849.9,
@@ -21103,6 +21091,18 @@
           "Dökülme Karşıtı"
         ],
         "stock": 6
+      },
+      {
+        "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
+        "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml",
+        "brand": "Vichy",
+        "price": 1914.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c6a1836b-58a7-48e3-8a56-30713daa1f28/image_1950.webp",
+        "cats": [
+          "Dökülme Karşıtı"
+        ],
+        "stock": 14
       },
       {
         "name": "Vichy Dercos Neogenic Saç Yoğunlaştırıcı Şampuan 400 ml",
@@ -26711,7 +26711,7 @@
           "Çok Satanlar",
           "En Yeniler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Nutraxin Vitamin B12 Sprey 15 ml",
@@ -28922,7 +28922,7 @@
           "Magnezyum",
           "Çok Satanlar"
         ],
-        "stock": 5
+        "stock": 3
       },
       {
         "name": "Nutraxin Vitals Mens Multi Vitamin Complex Tablet 60 Tablet",
@@ -28950,7 +28950,7 @@
           "Çok Satanlar",
           "En Yeniler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Ocean Daily One Energy Tablet Ginseng Multivitamin ve Mineral İçeren Takviye Edici Gıda 30 Tablet",
@@ -29672,6 +29672,19 @@
         "stock": 10
       },
       {
+        "name": "Wee Göğüs Pompası Manuel 752",
+        "slug": "wee-gogus-pompasi-manuel-752",
+        "brand": "Wee",
+        "price": 604.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ffd5e0cd-3561-4369-bc1b-d9c3c6ded705/image_1950.webp",
+        "cats": [
+          "Manuel Göğüs Pompası",
+          "Medikal Ürünler"
+        ],
+        "stock": 2
+      },
+      {
         "name": "Zade Vital Nigefix Nazal Sprey 15 ml",
         "slug": "zade-vital-nigefix-nazal-sprey-15-ml",
         "brand": "Zade Vital",
@@ -30129,7 +30142,7 @@
           "Vitaminler",
           "B Vitaminleri"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Quercetin Complex with Ester-C Plus 50 Kapsül",
@@ -30186,7 +30199,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Solgar Vitamin E 268 mg (400 IU) 50 Kapsül",
@@ -31800,7 +31813,7 @@
           "Magnezyum",
           "Çok Satanlar"
         ],
-        "stock": 5
+        "stock": 3
       },
       {
         "name": "Nutraxin Vitals Daily Magnesium Tablet D3 Vitamini K2 Vitamini Magnezyum ve Vitamin B6 İçeren Takviye Edici Gıda 60 Tablet",
@@ -33488,7 +33501,7 @@
           "Çok Satanlar",
           "En Yeniler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Nutrof Total Balık Yağı Lutein Resveratrol Zeaksantin D3 Vitamini Takviyesi 30 Kapsül",
@@ -42234,19 +42247,6 @@
         "stock": 7
       },
       {
-        "name": "Zade Vital Black Cumin Oil Yumuşak Kapsül 60 Kapsül",
-        "slug": "zade-vital-black-cumin-oil-yumusak-kapsul-60-kapsul",
-        "brand": "Zade Vital",
-        "price": 458.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8376a2b-bc85-4f4b-b6a1-63eff1e06bb2/image_1950.webp",
-        "cats": [
-          "Çörek Otu Yağı",
-          "Çörek Otu (Black Cumin)"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Zade Vital Omega Çörek Otu Yağı 150 ml",
         "slug": "zade-vital-omega-corek-otu-yagi-150-ml",
         "brand": "Zade Vital",
@@ -42286,19 +42286,6 @@
           "Çörek Otu (Black Cumin)"
         ],
         "stock": 7
-      },
-      {
-        "name": "Zade Vital Black Cumin Oil Yumuşak Kapsül 60 Kapsül",
-        "slug": "zade-vital-black-cumin-oil-yumusak-kapsul-60-kapsul",
-        "brand": "Zade Vital",
-        "price": 458.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8376a2b-bc85-4f4b-b6a1-63eff1e06bb2/image_1950.webp",
-        "cats": [
-          "Çörek Otu Yağı",
-          "Çörek Otu (Black Cumin)"
-        ],
-        "stock": 1
       }
     ],
     "Berberin (Kadın Tuzluğu)": [
@@ -42725,7 +42712,7 @@
           "Vitaminler",
           "B Vitaminleri"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Vitamin B1 Thiamin 100 mg Kapsül 100 Kapsül",
@@ -47421,6 +47408,33 @@
         "stock": 10
       }
     ],
+    "Manuel Göğüs Pompası": [
+      {
+        "name": "Wee Göğüs Pompası Manuel 752",
+        "slug": "wee-gogus-pompasi-manuel-752",
+        "brand": "Wee",
+        "price": 604.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/ffd5e0cd-3561-4369-bc1b-d9c3c6ded705/image_1950.webp",
+        "cats": [
+          "Manuel Göğüs Pompası",
+          "Medikal Ürünler"
+        ],
+        "stock": 2
+      },
+      {
+        "name": "Wee Tirle Süt Pompası 902",
+        "slug": "wee-tirle-sut-pompasi-902",
+        "brand": "Wee",
+        "price": 488.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/6d836f21-c6dc-4ff6-8045-462c71df7864/image_1950.webp",
+        "cats": [
+          "Manuel Göğüs Pompası"
+        ],
+        "stock": 1
+      }
+    ],
     "Kulak Bakımı": [
       {
         "name": "Wee Kulak Çubuğu Bebek Emniyetli 60'lı 894",
@@ -47503,20 +47517,6 @@
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d52cb981-2765-4167-949f-344cfb5ba1b8/image_1950.webp",
         "cats": [
           "Süt Saklama Poşeti"
-        ],
-        "stock": 1
-      }
-    ],
-    "Manuel Göğüs Pompası": [
-      {
-        "name": "Wee Tirle Süt Pompası 902",
-        "slug": "wee-tirle-sut-pompasi-902",
-        "brand": "Wee",
-        "price": 488.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/6d836f21-c6dc-4ff6-8045-462c71df7864/image_1950.webp",
-        "cats": [
-          "Manuel Göğüs Pompası"
         ],
         "stock": 1
       }
@@ -47626,7 +47626,7 @@
   "stats": {
     "total_products": 3358,
     "total_categories": 506,
-    "generated": "2026-12-14 16:21",
+    "generated": "2026-12-14 19:15",
     "source": "ikas_api_live"
   }
 }
