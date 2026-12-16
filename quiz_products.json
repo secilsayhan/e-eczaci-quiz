@@ -23495,20 +23495,6 @@
         "stock": 1
       },
       {
-        "name": "Rebul Kolonya 50 ml",
-        "slug": "rebul-kolonya-50-ml",
-        "brand": "Rebul",
-        "price": 80.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8820099-b047-4806-acb4-aaf102d102e5/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kişisel Bakım",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 2
-      },
-      {
         "name": "Rocs Kids Diş Macunu 4-7 Yaş Çilek Aromalı",
         "slug": "rocs-kids-dis-macunu-4-7-yas-cilek-aromali",
         "brand": "Rocs",
@@ -35981,20 +35967,6 @@
         "stock": 1
       },
       {
-        "name": "Rebul Kolonya 50 ml",
-        "slug": "rebul-kolonya-50-ml",
-        "brand": "Rebul",
-        "price": 80.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8820099-b047-4806-acb4-aaf102d102e5/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kişisel Bakım",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 2
-      },
-      {
         "name": "Selin Kolonya Pet Şişe Limon 200 ml",
         "slug": "selin-kolonya-pet-sise-limon-200-ml",
         "brand": "Selin",
@@ -36049,20 +36021,6 @@
           "Dezenfektan ve Kolonya"
         ],
         "stock": 1
-      },
-      {
-        "name": "Rebul Kolonya 50 ml",
-        "slug": "rebul-kolonya-50-ml",
-        "brand": "Rebul",
-        "price": 80.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8820099-b047-4806-acb4-aaf102d102e5/image_1950.webp",
-        "cats": [
-          "Kolonya",
-          "Kişisel Bakım",
-          "Dezenfektan ve Kolonya"
-        ],
-        "stock": 2
       },
       {
         "name": "Selin Kolonya Pet Şişe Limon 200 ml",
@@ -43574,19 +43532,6 @@
         "stock": 1
       },
       {
-        "name": "Oral-B Satin Tape Mint Naneli Diş İpi",
-        "slug": "oral-b-satin-tape-mint-naneli-dis-ipi",
-        "brand": "Oral-B",
-        "price": 258.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/a96076a9-2a8b-4311-98ed-47d2ad60424c/image_1950.webp",
-        "cats": [
-          "Diş İpi",
-          "Diş Bandı (Tape)"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Oral-B Super Floss Diş İpi (50 adet)",
         "slug": "oral-b-super-floss-dis-ipi-30-adet",
         "brand": "Oral-B",
@@ -45227,21 +45172,6 @@
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4f4eb376-ecd0-4e08-bdc2-353d0ef5528d/image_1950.webp",
         "cats": [
           "Orta Sertlik"
-        ],
-        "stock": 1
-      }
-    ],
-    "Diş Bandı (Tape)": [
-      {
-        "name": "Oral-B Satin Tape Mint Naneli Diş İpi",
-        "slug": "oral-b-satin-tape-mint-naneli-dis-ipi",
-        "brand": "Oral-B",
-        "price": 258.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/a96076a9-2a8b-4311-98ed-47d2ad60424c/image_1950.webp",
-        "cats": [
-          "Diş İpi",
-          "Diş Bandı (Tape)"
         ],
         "stock": 1
       }
@@ -47952,9 +47882,9 @@
     ]
   },
   "stats": {
-    "total_products": 3382,
-    "total_categories": 507,
-    "generated": "2026-12-16 11:00",
+    "total_products": 3377,
+    "total_categories": 506,
+    "generated": "2026-12-16 15:26",
     "source": "ikas_api_live"
   }
 }
