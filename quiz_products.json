@@ -159,6 +159,22 @@
           "Serum"
         ],
         "stock": 1
+      },
+      {
+        "name": "Vichy Liftactiv B3 Leke Karşıtı Spf 50 Gündüz Kremi",
+        "slug": "vichy-liftactiv-b3-leke-karsiti-spf-50-gunduz-kremi",
+        "brand": "Vichy",
+        "price": 2865.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2c30135b-f19e-4075-b9ee-64e15bcc547f/image_1950.webp",
+        "cats": [
+          "Cilt Bakımı",
+          "Gündüz Kremi",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "SPF’li Nemlendirici"
+        ],
+        "stock": 1
       }
     ],
     "Temizleyici": [
@@ -218,7 +234,7 @@
         "name": "Bioderma Sebium Foaming Gel 500 ml",
         "slug": "bioderma-sebium-foaming-gel-500-ml",
         "brand": "Bioderma",
-        "price": 1094.0,
+        "price": 1099.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/e24496b2-0cc9-4475-aafe-bb036987c8b7/image_1950.webp",
         "cats": [
@@ -688,7 +704,7 @@
         "name": "Bee Garden Çam Kozalağı Şurubu 500 ml",
         "slug": "bee-garden-cam-kozalagi-surubu-500-ml",
         "brand": "Bee Garden",
-        "price": 492.0,
+        "price": 565.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2bcd6852-7390-4162-a184-5029318ed709/image_1950.webp",
         "cats": [
@@ -701,7 +717,7 @@
         "name": "Bee&You Phenolix-30 Oral Damla 30 ml",
         "slug": "bee-you-phenolix-30-oral-damla-30-ml",
         "brand": "Bee & You",
-        "price": 448.0,
+        "price": 462.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4c4130c7-19be-4c09-bcbe-2a3549a942e7/image_1950.webp",
         "cats": [
@@ -713,7 +729,7 @@
         "name": "Bee&You Phenolix-60 Oral Damla 30 ml",
         "slug": "bee-you-phenolix-60-oral-damla-30-ml",
         "brand": "Bee & You",
-        "price": 519.0,
+        "price": 536.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2b1bb5ca-0eb0-4c0b-9186-f8b25ed06d93/image_1950.webp",
         "cats": [
@@ -1654,7 +1670,7 @@
           "Magnezyum",
           "Vitamin ve Takviye"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "Newvit Demir Damla 100 ml",
@@ -2432,18 +2448,6 @@
           "Koenzim Q10",
           "Vitamin ve Takviye",
           "Antioksidanlar"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Osteo Bi-Flex 5-Loxin Advanced Tablet Glukozamin Kondroitin MSM Boswellia Ekstresi İçeren Takviye Edici Gıda 120 Tablet",
-        "slug": "osteo-bi-flex-5-loxin-advanced-glukozamin-kondroitin-msm-120-tablet",
-        "brand": "Osteo Bi-Flex",
-        "price": 1598.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/212cc73e-b71a-4ae9-a65d-4572b134e281/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye"
         ],
         "stock": 1
       },
@@ -4307,7 +4311,7 @@
           "Vitaminler",
           "Hamile Vitamini"
         ],
-        "stock": 12
+        "stock": 11
       },
       {
         "name": "Elenatal 3 Kapsül Multivitamin Mineral Lutein ve Omega 3 Takviyesi 30 Kapsül",
@@ -4439,7 +4443,7 @@
           "Magnezyum",
           "Vitamin ve Takviye"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "Newvit Demir Damla 100 ml",
@@ -5057,7 +5061,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 33
+        "stock": 29
       },
       {
         "name": "Redoxon Kids Çiğnenebilir C Vitamini D Vitamini Çinko Takviyesi 60 Tablet",
@@ -5408,7 +5412,7 @@
         "cats": [
           "Anne ve Bebek"
         ],
-        "stock": 121
+        "stock": 112
       },
       {
         "name": "Mustela Bebek Yağı 100 ml",
@@ -5758,7 +5762,7 @@
         "cats": [
           "B12 Vitamini"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "LIGONE B12 Çiğneme Tableti, 30 Tablet",
@@ -6221,7 +6225,7 @@
           "Vitaminler",
           "Hamile Vitamini"
         ],
-        "stock": 12
+        "stock": 11
       },
       {
         "name": "Elenatal 3 Kapsül Multivitamin Mineral Lutein ve Omega 3 Takviyesi 30 Kapsül",
@@ -6555,7 +6559,7 @@
           "Omega 3",
           "Folik Asit (B9 Vitamini)"
         ],
-        "stock": 2
+        "stock": 3
       },
       {
         "name": "Sambuvit-B Multivitamin Multimineral Beta Glukan Kara Mürver Takviyesi 250 ml Şişe",
@@ -6950,7 +6954,7 @@
         "name": "Baybay Immun Sıvı Kekik ve C Vitamini Takviyesi 150 ml",
         "slug": "baybay-immun-sivi-kekik-ve-c-vitamini-takviyesi-150-ml",
         "brand": "Baybay",
-        "price": 565.0,
+        "price": 610.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/80e927bc-a4d8-4419-aedd-fc9942d43794/image_1950.webp",
         "cats": [
@@ -7652,7 +7656,7 @@
           "Kara Mürver (Sambucus)",
           "B5 Vitamini (Pantotenik Asit)"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Sambuvit-B Multivitamin Multimineral Beta Glukan Kara Mürver Takviyesi 250 ml Şişe",
@@ -7718,7 +7722,7 @@
         "name": "Baybay Immun Sıvı Kekik ve C Vitamini Takviyesi 150 ml",
         "slug": "baybay-immun-sivi-kekik-ve-c-vitamini-takviyesi-150-ml",
         "brand": "Baybay",
-        "price": 565.0,
+        "price": 610.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/80e927bc-a4d8-4419-aedd-fc9942d43794/image_1950.webp",
         "cats": [
@@ -8049,7 +8053,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 33
+        "stock": 29
       },
       {
         "name": "Redoxon Kids Çiğnenebilir C Vitamini D Vitamini Çinko Takviyesi 60 Tablet",
@@ -8437,7 +8441,7 @@
         "name": "Ayak Spreyi Duransol 50 ml",
         "slug": "ayak-spreyi-duransol-50-ml",
         "brand": "Duransol",
-        "price": 344.0,
+        "price": 379.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bea828d0-a471-41cd-8aea-848a15f44a9f/image_1950.webp",
         "cats": [
@@ -10406,7 +10410,7 @@
         "name": "Aseton Lux 115 ml",
         "slug": "aseton-lux-115-ml",
         "brand": "Lux",
-        "price": 156.0,
+        "price": 179.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b4656974-0882-43a4-84fd-b87a69c51c54/image_1950.webp",
         "cats": [
@@ -10421,7 +10425,7 @@
         "name": "Aseton Lux 115 ml",
         "slug": "aseton-lux-115-ml",
         "brand": "Lux",
-        "price": 156.0,
+        "price": 179.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b4656974-0882-43a4-84fd-b87a69c51c54/image_1950.webp",
         "cats": [
@@ -10504,7 +10508,7 @@
         "name": "Avene Ultra Fluid Oil Control SPF50+ 50 ml",
         "slug": "avene-ultra-fluid-oil-control-spf50-plus-50-ml",
         "brand": "Avene",
-        "price": 925.0,
+        "price": 979.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/774da393-4fe6-46d6-b390-00c832b4db70/image_1950.webp",
         "cats": [
@@ -10589,7 +10593,7 @@
         "name": "Bioderma Atoderm Intensive Yatıştırıcı Balsam 200 ml",
         "slug": "bioderma-atoderm-intensive-yatistirici-balsam-200-ml",
         "brand": "Bioderma",
-        "price": 1709.0,
+        "price": 1801.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/28f83e89-91ed-4333-a7a8-b74bb95f165c/image_1950.webp",
         "cats": [
@@ -11099,7 +11103,7 @@
           "Yüz Bakımı",
           "Günlük Bakım"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Capicade Gece Bakım Serumu 30 ml",
@@ -12415,7 +12419,7 @@
         "name": "Avene Ultra Fluid Oil Control SPF50+ 50 ml",
         "slug": "avene-ultra-fluid-oil-control-spf50-plus-50-ml",
         "brand": "Avene",
-        "price": 925.0,
+        "price": 979.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/774da393-4fe6-46d6-b390-00c832b4db70/image_1950.webp",
         "cats": [
@@ -12429,7 +12433,7 @@
         "name": "Avene Ultra Fluid Oil Control SPF50+ 50 ml",
         "slug": "avene-ultra-fluid-oil-control-spf50-plus-50-ml",
         "brand": "Avene",
-        "price": 925.0,
+        "price": 979.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/774da393-4fe6-46d6-b390-00c832b4db70/image_1950.webp",
         "cats": [
@@ -12877,7 +12881,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -13075,13 +13079,13 @@
         "name": "La Roche Posay Anthelios UVmune 400 Invisible Fluid Spf 50 ml",
         "slug": "la-roche-posay-anthelios-uvmune-400-invisible-fluid-spf-50-ml",
         "brand": "La Roche-Posay",
-        "price": 1191.0,
+        "price": 1164.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/25570479-71fd-4082-8ac7-14beeb46fcc1/image_1950.webp",
         "cats": [
           "SPF 50+"
         ],
-        "stock": 1
+        "stock": 3
       },
       {
         "name": "La Roche Posay Anthelios XL Ultra Light Sprey Güneş Kremi SPF50+ 200 ml",
@@ -13528,6 +13532,22 @@
         "stock": 2
       },
       {
+        "name": "Vichy Liftactiv B3 Leke Karşıtı Spf 50 Gündüz Kremi",
+        "slug": "vichy-liftactiv-b3-leke-karsiti-spf-50-gunduz-kremi",
+        "brand": "Vichy",
+        "price": 2865.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2c30135b-f19e-4075-b9ee-64e15bcc547f/image_1950.webp",
+        "cats": [
+          "Cilt Bakımı",
+          "Gündüz Kremi",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "SPF’li Nemlendirici"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Vichy Mineral 89 Spf 50+ Nemlendirici ve Koruyucu Gündüz Kremi",
         "slug": "vichy-mineral-89-spf-50-plus-nemlendirici-ve-koruyucu-gunduz-kremi",
         "brand": "Vichy",
@@ -13855,6 +13875,22 @@
           "SPF 50+",
           "SPF 50+",
           "Leke Karşıtı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Vichy Liftactiv B3 Leke Karşıtı Spf 50 Gündüz Kremi",
+        "slug": "vichy-liftactiv-b3-leke-karsiti-spf-50-gunduz-kremi",
+        "brand": "Vichy",
+        "price": 2865.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2c30135b-f19e-4075-b9ee-64e15bcc547f/image_1950.webp",
+        "cats": [
+          "Cilt Bakımı",
+          "Gündüz Kremi",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "SPF’li Nemlendirici"
         ],
         "stock": 1
       }
@@ -14843,7 +14879,7 @@
         "name": "Ayak Spreyi Duransol 50 ml",
         "slug": "ayak-spreyi-duransol-50-ml",
         "brand": "Duransol",
-        "price": 344.0,
+        "price": 379.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bea828d0-a471-41cd-8aea-848a15f44a9f/image_1950.webp",
         "cats": [
@@ -14873,7 +14909,7 @@
         "name": "Ayak Spreyi Duransol 50 ml",
         "slug": "ayak-spreyi-duransol-50-ml",
         "brand": "Duransol",
-        "price": 344.0,
+        "price": 379.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bea828d0-a471-41cd-8aea-848a15f44a9f/image_1950.webp",
         "cats": [
@@ -15325,7 +15361,7 @@
         "name": "Balen Enginar Ekstraktı Plus Takviye Edici Gıda 100 Kapsül",
         "slug": "balen-enginar-ekstrakti-plus-takviye-edici-gida-100-kapsul",
         "brand": "Balen",
-        "price": 623.0,
+        "price": 661.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/dc48febf-71cd-4ab7-9062-354283edfa95/image_1950.webp",
         "cats": [
@@ -15410,7 +15446,7 @@
         "name": "Baybay Immun Sıvı Kekik ve C Vitamini Takviyesi 150 ml",
         "slug": "baybay-immun-sivi-kekik-ve-c-vitamini-takviyesi-150-ml",
         "brand": "Baybay",
-        "price": 565.0,
+        "price": 610.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/80e927bc-a4d8-4419-aedd-fc9942d43794/image_1950.webp",
         "cats": [
@@ -15564,7 +15600,7 @@
         "name": "Bee&You Phenolix-60 Oral Damla 30 ml",
         "slug": "bee-you-phenolix-60-oral-damla-30-ml",
         "brand": "Bee & You",
-        "price": 519.0,
+        "price": 536.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2b1bb5ca-0eb0-4c0b-9186-f8b25ed06d93/image_1950.webp",
         "cats": [
@@ -15647,7 +15683,7 @@
         "name": "Bee Garden Çam Kozalağı Şurubu 500 ml",
         "slug": "bee-garden-cam-kozalagi-surubu-500-ml",
         "brand": "Bee Garden",
-        "price": 492.0,
+        "price": 565.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2bcd6852-7390-4162-a184-5029318ed709/image_1950.webp",
         "cats": [
@@ -17016,7 +17052,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 33
+        "stock": 29
       },
       {
         "name": "Redoxon Kids Çiğnenebilir C Vitamini D Vitamini Çinko Takviyesi 60 Tablet",
@@ -18393,6 +18429,20 @@
         "stock": 1
       },
       {
+        "name": "Vichy Liftactiv B3 Retinol Gece Kremi Leke ve Kırışıklık Karşıtı 50 ml",
+        "slug": "vichy-liftactiv-b3-retinol-gece-kremi-leke-ve-kirisiklik-karsiti-50-ml",
+        "brand": "Vichy",
+        "price": 2940.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/18bc5c2a-4431-4e40-9327-0c980b38cebf/image_1950.webp",
+        "cats": [
+          "Gece Kremi",
+          "Retinol İçeren Ürünler",
+          "Retinol"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Vichy Liftactiv Collagen Specialist Gece Kremi 50 ml",
         "slug": "vichy-liftactiv-collagen-specialist-gece-kremi-50-ml",
         "brand": "Vichy",
@@ -18461,7 +18511,7 @@
           "Yüz Kremi",
           "SPF’li Nemlendirici"
         ],
-        "stock": 1
+        "stock": 4
       },
       {
         "name": "Bioderma Sensibio Defensive Cream",
@@ -18810,7 +18860,7 @@
         "name": "Bioderma Atoderm Intensive Yatıştırıcı Balsam 200 ml",
         "slug": "bioderma-atoderm-intensive-yatistirici-balsam-200-ml",
         "brand": "Bioderma",
-        "price": 1709.0,
+        "price": 1801.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/28f83e89-91ed-4333-a7a8-b74bb95f165c/image_1950.webp",
         "cats": [
@@ -19160,7 +19210,7 @@
         "name": "Bioderma Atoderm Intensive Yatıştırıcı Balsam 200 ml",
         "slug": "bioderma-atoderm-intensive-yatistirici-balsam-200-ml",
         "brand": "Bioderma",
-        "price": 1709.0,
+        "price": 1801.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/28f83e89-91ed-4333-a7a8-b74bb95f165c/image_1950.webp",
         "cats": [
@@ -19297,7 +19347,7 @@
           "Yüz Kremi",
           "SPF’li Nemlendirici"
         ],
-        "stock": 1
+        "stock": 4
       },
       {
         "name": "Mustela Hydra Bebe Nemlendirici Yüz Kremi 40 ml",
@@ -19354,7 +19404,7 @@
           "Yüz Kremi",
           "SPF’li Nemlendirici"
         ],
-        "stock": 1
+        "stock": 4
       },
       {
         "name": "Bioderma Hydrabio Perfecteur SPF30",
@@ -19426,6 +19476,22 @@
           "SPF’li Nemlendirici"
         ],
         "stock": 3
+      },
+      {
+        "name": "Vichy Liftactiv B3 Leke Karşıtı Spf 50 Gündüz Kremi",
+        "slug": "vichy-liftactiv-b3-leke-karsiti-spf-50-gunduz-kremi",
+        "brand": "Vichy",
+        "price": 2865.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2c30135b-f19e-4075-b9ee-64e15bcc547f/image_1950.webp",
+        "cats": [
+          "Cilt Bakımı",
+          "Gündüz Kremi",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "SPF’li Nemlendirici"
+        ],
+        "stock": 1
       },
       {
         "name": "Vichy Mineral 89 Spf 50+ Nemlendirici ve Koruyucu Gündüz Kremi",
@@ -19820,7 +19886,7 @@
         "name": "Bioderma Cicabio Lip Repair Dudak Bakım Kremi 10 ml",
         "slug": "bioderma-cicabio-lip-repair-dudak-bakim-kremi-10-ml",
         "brand": "Bioderma",
-        "price": 786.0,
+        "price": 832.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/19e3aeb9-5ad4-4e4c-ab6e-50f9d89bf786/image_1950.webp",
         "cats": [
@@ -19878,7 +19944,7 @@
         "name": "Blistex Lip Çatlak SPF10",
         "slug": "blistex-lip-catlak-spf10",
         "brand": "Blistex",
-        "price": 295.0,
+        "price": 307.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2e106fc1-2e42-4277-845e-19e3878918ac/image_1950.webp",
         "cats": [
@@ -19997,7 +20063,7 @@
         "name": "Bioderma Cicabio Lip Repair Dudak Bakım Kremi 10 ml",
         "slug": "bioderma-cicabio-lip-repair-dudak-bakim-kremi-10-ml",
         "brand": "Bioderma",
-        "price": 786.0,
+        "price": 832.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/19e3aeb9-5ad4-4e4c-ab6e-50f9d89bf786/image_1950.webp",
         "cats": [
@@ -20105,7 +20171,7 @@
         "name": "Bioderma Cicabio Lip Repair Dudak Bakım Kremi 10 ml",
         "slug": "bioderma-cicabio-lip-repair-dudak-bakim-kremi-10-ml",
         "brand": "Bioderma",
-        "price": 786.0,
+        "price": 832.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/19e3aeb9-5ad4-4e4c-ab6e-50f9d89bf786/image_1950.webp",
         "cats": [
@@ -20336,7 +20402,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -20706,7 +20772,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -23891,7 +23957,7 @@
         "name": "Bioderma Atoderm Intensive Yatıştırıcı Balsam 200 ml",
         "slug": "bioderma-atoderm-intensive-yatistirici-balsam-200-ml",
         "brand": "Bioderma",
-        "price": 1709.0,
+        "price": 1801.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/28f83e89-91ed-4333-a7a8-b74bb95f165c/image_1950.webp",
         "cats": [
@@ -25746,7 +25812,7 @@
         "name": "Bioderma Matricium Cilt Yenileyici Bakım Kapsülü 30x1 ml",
         "slug": "bioderma-matricium-cilt-yenileyici-bakim-kapsulu-30x1-ml",
         "brand": "Bioderma",
-        "price": 3677.0,
+        "price": 4156.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/3de80002-5e66-455e-b718-6f8740d8cbf9/image_1950.webp",
         "cats": [
@@ -27486,7 +27552,7 @@
         "name": "Bioderma Sebium Foaming Gel 500 ml",
         "slug": "bioderma-sebium-foaming-gel-500-ml",
         "brand": "Bioderma",
-        "price": 1094.0,
+        "price": 1099.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/e24496b2-0cc9-4475-aafe-bb036987c8b7/image_1950.webp",
         "cats": [
@@ -28483,7 +28549,7 @@
           "Biotin (B7 Vitamini)",
           "B Vitaminleri"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Nutrafarm Medobyocomplex-M Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
@@ -29700,7 +29766,7 @@
         "name": "Blistex Lip Çatlak SPF10",
         "slug": "blistex-lip-catlak-spf10",
         "brand": "Blistex",
-        "price": 295.0,
+        "price": 307.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2e106fc1-2e42-4277-845e-19e3878918ac/image_1950.webp",
         "cats": [
@@ -30016,7 +30082,7 @@
           "Vitaminler",
           "Hamile Vitamini"
         ],
-        "stock": 12
+        "stock": 11
       },
       {
         "name": "Elenatal 3 Kapsül Multivitamin Mineral Lutein ve Omega 3 Takviyesi 30 Kapsül",
@@ -30627,7 +30693,7 @@
         "name": "Canderel Tablet 100 Tablet",
         "slug": "canderel-tablet-100-tablet",
         "brand": "Canderel",
-        "price": 228.0,
+        "price": 230.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7a7a6112-dc06-481b-a819-41cc2e72ea19/image_1950.webp",
         "cats": [
@@ -30967,7 +31033,7 @@
           "Kara Mürver (Sambucus)",
           "B5 Vitamini (Pantotenik Asit)"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Günlük Bakım": [
@@ -30982,7 +31048,7 @@
           "Yüz Bakımı",
           "Günlük Bakım"
         ],
-        "stock": 11
+        "stock": 10
       },
       {
         "name": "Capicade Gündüz Bakım Kremi 30 ml",
@@ -31836,7 +31902,7 @@
           "Magnezyum Bisglisinat",
           "B6 Vitamini"
         ],
-        "stock": 41
+        "stock": 39
       },
       {
         "name": "GoodDay Magnesium Plus Magnezyum Malat Saşe 30 Saşe",
@@ -32054,7 +32120,7 @@
           "Magnezyum",
           "Vitamin ve Takviye"
         ],
-        "stock": 37
+        "stock": 36
       },
       {
         "name": "Newday Magnezyum Complex Kapsül Takviye Edici Gıda 60 Kapsül",
@@ -32792,6 +32858,20 @@
         "stock": 5
       },
       {
+        "name": "Vichy Liftactiv B3 Retinol Gece Kremi Leke ve Kırışıklık Karşıtı 50 ml",
+        "slug": "vichy-liftactiv-b3-retinol-gece-kremi-leke-ve-kirisiklik-karsiti-50-ml",
+        "brand": "Vichy",
+        "price": 2940.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/18bc5c2a-4431-4e40-9327-0c980b38cebf/image_1950.webp",
+        "cats": [
+          "Gece Kremi",
+          "Retinol İçeren Ürünler",
+          "Retinol"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Vichy Liftactiv Retinol Serum",
         "slug": "vichy-liftactiv-retinol-serum",
         "brand": "Vichy",
@@ -32929,6 +33009,20 @@
           "Retinol"
         ],
         "stock": 5
+      },
+      {
+        "name": "Vichy Liftactiv B3 Retinol Gece Kremi Leke ve Kırışıklık Karşıtı 50 ml",
+        "slug": "vichy-liftactiv-b3-retinol-gece-kremi-leke-ve-kirisiklik-karsiti-50-ml",
+        "brand": "Vichy",
+        "price": 2940.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/18bc5c2a-4431-4e40-9327-0c980b38cebf/image_1950.webp",
+        "cats": [
+          "Gece Kremi",
+          "Retinol İçeren Ürünler",
+          "Retinol"
+        ],
+        "stock": 1
       },
       {
         "name": "Vichy Liftactiv Retinol Serum",
@@ -33436,7 +33530,7 @@
           "Vitaminler",
           "Hamile Vitamini"
         ],
-        "stock": 12
+        "stock": 11
       },
       {
         "name": "Elenatal 3 Kapsül Multivitamin Mineral Lutein ve Omega 3 Takviyesi 30 Kapsül",
@@ -33565,7 +33659,7 @@
         "cats": [
           "Omega 3"
         ],
-        "stock": 44
+        "stock": 45
       },
       {
         "name": "Möller's Omega 3 Balık Yağı Tutti Frutti Aromalı 150 ml",
@@ -34086,7 +34180,7 @@
           "Omega 3",
           "Folik Asit (B9 Vitamini)"
         ],
-        "stock": 2
+        "stock": 3
       },
       {
         "name": "Resvega Kapsül Resveratrol Balık Yağı Lutein Zeaksantin D Vitamini Takviyesi 60 Kapsül",
@@ -34695,7 +34789,7 @@
           "Biotin (B7 Vitamini)",
           "B Vitaminleri"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Nutrafarm Medobyocomplex-M Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
@@ -35991,7 +36085,7 @@
           "Kolonya",
           "Dezenfektan ve Kolonya"
         ],
-        "stock": 4
+        "stock": 3
       },
       {
         "name": "Selin Kolonya Sprey Limon 150 ml",
@@ -36047,7 +36141,7 @@
           "Kolonya",
           "Dezenfektan ve Kolonya"
         ],
-        "stock": 4
+        "stock": 3
       }
     ],
     "Bebek Losyonu": [
@@ -37806,7 +37900,7 @@
           "Omega 3",
           "Folik Asit (B9 Vitamini)"
         ],
-        "stock": 2
+        "stock": 3
       },
       {
         "name": "Solgar Folasin Folik Asit 400 mcg Takviyesi 100 Tablet",
@@ -37926,7 +38020,7 @@
           "Vitaminler",
           "Hamile Vitamini"
         ],
-        "stock": 12
+        "stock": 11
       },
       {
         "name": "Elenatal 3 Kapsül Multivitamin Mineral Lutein ve Omega 3 Takviyesi 30 Kapsül",
@@ -39733,7 +39827,7 @@
           "Magnezyum Bisglisinat",
           "B6 Vitamini"
         ],
-        "stock": 41
+        "stock": 39
       },
       {
         "name": "GoodDay Magnesium Plus Magnezyum Sitrat Tablet (P5P) 30 Tablet",
@@ -41811,7 +41905,7 @@
           "Magnezyum Bisglisinat",
           "B6 Vitamini"
         ],
-        "stock": 41
+        "stock": 39
       },
       {
         "name": "GoodDay Magnesium Plus S/G Kapsül Magnezyum ve P5P 30 Kapsül",
@@ -42939,7 +43033,7 @@
           "Biotin (B7 Vitamini)",
           "B Vitaminleri"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Nutrafarm Medobyocomplex-M Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
@@ -44687,7 +44781,7 @@
         "cats": [
           "Dudak Balmı ve Stick"
         ],
-        "stock": 4
+        "stock": 3
       }
     ],
     "Nemlendirici Kremler": [
@@ -47195,6 +47289,22 @@
     ],
     "Gündüz Kremi": [
       {
+        "name": "Vichy Liftactiv B3 Leke Karşıtı Spf 50 Gündüz Kremi",
+        "slug": "vichy-liftactiv-b3-leke-karsiti-spf-50-gunduz-kremi",
+        "brand": "Vichy",
+        "price": 2865.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/2c30135b-f19e-4075-b9ee-64e15bcc547f/image_1950.webp",
+        "cats": [
+          "Cilt Bakımı",
+          "Gündüz Kremi",
+          "SPF 50+",
+          "Leke Karşıtı",
+          "SPF’li Nemlendirici"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Vichy Liftactiv Collagen Specialist 50 ml",
         "slug": "vichy-liftactiv-collagen-specialist-50-ml",
         "brand": "Vichy",
@@ -47882,9 +47992,9 @@
     ]
   },
   "stats": {
-    "total_products": 3377,
+    "total_products": 3384,
     "total_categories": 506,
-    "generated": "2026-12-16 15:26",
+    "generated": "2026-12-16 19:30",
     "source": "ikas_api_live"
   }
 }
