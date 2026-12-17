@@ -193,19 +193,6 @@
         "stock": 5
       },
       {
-        "name": "Bioderma Pigmentbio Foaming Cream 200 ml",
-        "slug": "bioderma-pigmentbio-foaming-cream-500-ml",
-        "brand": "Bioderma",
-        "price": 901.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1332fa28-46cb-41d8-8a1c-3154db8b838f/image_1950.webp",
-        "cats": [
-          "Temizleme Köpüğü",
-          "Temizleyici"
-        ],
-        "stock": 6
-      },
-      {
         "name": "Bioderma Pigmentbio Foaming Crem 500 ml",
         "slug": "bioderma-pigmentbio-foaming-crem-500-ml",
         "brand": "Bioderma",
@@ -2101,21 +2088,6 @@
         "stock": 2
       },
       {
-        "name": "Ocean Extramag Bisglisinat 60 Tablet",
-        "slug": "ocean-extramag-bisglisinat-60-tablet",
-        "brand": "Ocean",
-        "price": 654.5,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1cc201eb-f317-4ed2-a3e9-3f66c230dce1/image_1950.webp",
-        "cats": [
-          "Mineraller",
-          "Magnezyum",
-          "Vitamin ve Takviye",
-          "En Yeniler"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Ocean Extramag Malat 60 Tablet",
         "slug": "ocean-extramag-malat-60-tablet",
         "brand": "Ocean",
@@ -2448,18 +2420,6 @@
           "Koenzim Q10",
           "Vitamin ve Takviye",
           "Antioksidanlar"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Osteo Bi-Flex 5-Loxin Advanced Tablet Glukozamin Kondroitin MSM Boswellia Ekstresi İçeren Takviye Edici Gıda 120 Tablet",
-        "slug": "osteo-bi-flex-5-loxin-advanced-glukozamin-kondroitin-msm-120-tablet",
-        "brand": "Osteo Bi-Flex",
-        "price": 1598.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/212cc73e-b71a-4ae9-a65d-4572b134e281/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye"
         ],
         "stock": 1
       },
@@ -4509,21 +4469,6 @@
           "Vitamin ve Takviye"
         ],
         "stock": 2
-      },
-      {
-        "name": "Ocean Extramag Bisglisinat 60 Tablet",
-        "slug": "ocean-extramag-bisglisinat-60-tablet",
-        "brand": "Ocean",
-        "price": 654.5,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1cc201eb-f317-4ed2-a3e9-3f66c230dce1/image_1950.webp",
-        "cats": [
-          "Mineraller",
-          "Magnezyum",
-          "Vitamin ve Takviye",
-          "En Yeniler"
-        ],
-        "stock": 1
       },
       {
         "name": "Ocean Extramag Malat 60 Tablet",
@@ -22394,18 +22339,6 @@
       },
       {
         "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
-        "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml-2",
-        "brand": "Vichy",
-        "price": 1849.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c6a1836b-58a7-48e3-8a56-30713daa1f28/image_1950.webp",
-        "cats": [
-          "Dökülme Karşıtı"
-        ],
-        "stock": 6
-      },
-      {
-        "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
         "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml",
         "brand": "Vichy",
         "price": 1914.0,
@@ -22415,6 +22348,18 @@
           "Dökülme Karşıtı"
         ],
         "stock": 14
+      },
+      {
+        "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
+        "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml-2",
+        "brand": "Vichy",
+        "price": 1849.9,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c6a1836b-58a7-48e3-8a56-30713daa1f28/image_1950.webp",
+        "cats": [
+          "Dökülme Karşıtı"
+        ],
+        "stock": 6
       },
       {
         "name": "Vichy Dercos Neogenic Saç Yoğunlaştırıcı Şampuan 400 ml",
@@ -27551,21 +27496,6 @@
         "stock": 9
       },
       {
-        "name": "Ocean Extramag Bisglisinat 60 Tablet",
-        "slug": "ocean-extramag-bisglisinat-60-tablet",
-        "brand": "Ocean",
-        "price": 654.5,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1cc201eb-f317-4ed2-a3e9-3f66c230dce1/image_1950.webp",
-        "cats": [
-          "Mineraller",
-          "Magnezyum",
-          "Vitamin ve Takviye",
-          "En Yeniler"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Ocean Extramag Migra 60 Tablet",
         "slug": "ocean-extramag-migra-60-tablet",
         "brand": "Ocean",
@@ -27956,19 +27886,6 @@
       }
     ],
     "Temizleme Köpüğü": [
-      {
-        "name": "Bioderma Pigmentbio Foaming Cream 200 ml",
-        "slug": "bioderma-pigmentbio-foaming-cream-500-ml",
-        "brand": "Bioderma",
-        "price": 901.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1332fa28-46cb-41d8-8a1c-3154db8b838f/image_1950.webp",
-        "cats": [
-          "Temizleme Köpüğü",
-          "Temizleyici"
-        ],
-        "stock": 6
-      },
       {
         "name": "Bioderma Sebium Foaming Gel 500 ml",
         "slug": "bioderma-sebium-foaming-gel-500-ml",
@@ -31590,7 +31507,7 @@
         "cats": [
           "Alfa Lipoik Asit"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "LIGONE R-Alfa Lipoik Asit ve Koenzim Q10 Kapsül, 60 Kapsül",
@@ -32614,21 +32531,6 @@
           "Vitamin ve Takviye"
         ],
         "stock": 2
-      },
-      {
-        "name": "Ocean Extramag Bisglisinat 60 Tablet",
-        "slug": "ocean-extramag-bisglisinat-60-tablet",
-        "brand": "Ocean",
-        "price": 654.5,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/1cc201eb-f317-4ed2-a3e9-3f66c230dce1/image_1950.webp",
-        "cats": [
-          "Mineraller",
-          "Magnezyum",
-          "Vitamin ve Takviye",
-          "En Yeniler"
-        ],
-        "stock": 1
       },
       {
         "name": "Ocean Extramag Fibra Tablet, Magnezyum ve B Vitaminleri, 60 Tablet",
@@ -38693,18 +38595,6 @@
           "Synbiyotik"
         ],
         "stock": 5
-      },
-      {
-        "name": "NBL Probiotic Gold Probiyotik Lif Vitamin Takviyesi 20 Poşet",
-        "slug": "nbl-probiotic-gold-probiyotik-lif-vitamin-takviyesi-20-poset",
-        "brand": "NBL",
-        "price": 772.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/17b25b06-9513-4aba-a7b3-0d56140deb53/image_1950.webp",
-        "cats": [
-          "Synbiyotik"
-        ],
-        "stock": 1
       },
       {
         "name": "Ntbiotic Kapsül Probiyotik Mikroorganizma ve İnülin Takviyesi 90 Kapsül",
@@ -48240,9 +48130,9 @@
     ]
   },
   "stats": {
-    "total_products": 3402,
+    "total_products": 3394,
     "total_categories": 507,
-    "generated": "2026-12-17 08:26",
+    "generated": "2026-12-17 11:29",
     "source": "ikas_api_live"
   }
 }
