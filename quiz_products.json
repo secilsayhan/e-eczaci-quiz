@@ -11993,7 +11993,7 @@
           "Pişik Kremi",
           "Bariyer Krem"
         ],
-        "stock": 10
+        "stock": 7
       },
       {
         "name": "Resverol Barrier Cream 50 ml",
@@ -17367,7 +17367,7 @@
           "Pişik Kremi",
           "Bariyer Krem"
         ],
-        "stock": 10
+        "stock": 7
       },
       {
         "name": "Popolin Pişik Kremi 40 gr Bebek Pişik Önleyici",
@@ -17604,7 +17604,7 @@
           "Pişik Kremi",
           "Bariyer Krem"
         ],
-        "stock": 10
+        "stock": 7
       },
       {
         "name": "Orzax SHINIQ RP Onarıcı ve Koruyucu Bakım Kremi SPF 50+ 40 ml",
@@ -34496,7 +34496,7 @@
         "cats": [
           "Omega 3"
         ],
-        "stock": 13
+        "stock": 11
       },
       {
         "name": "Nordic Bork Omega-3 Kapsül 30 Kapsül",
@@ -48040,7 +48040,7 @@
   "stats": {
     "total_products": 3387,
     "total_categories": 506,
-    "generated": "2026-12-24 11:13",
+    "generated": "2026-12-24 15:03",
     "source": "ikas_api_live"
   }
 }
