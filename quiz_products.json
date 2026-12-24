@@ -228,7 +228,7 @@
           "Temizleme Köpüğü",
           "Temizleyici"
         ],
-        "stock": 26
+        "stock": 24
       },
       {
         "name": "Bioderma Sebium Foaming Gel Active 200 ml",
@@ -2339,7 +2339,7 @@
         "cats": [
           "Vitamin ve Takviye"
         ],
-        "stock": 20
+        "stock": 19
       },
       {
         "name": "Orzax İmunol Complex 30 Kapsül",
@@ -2802,7 +2802,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Solgar Vitamin E 268 mg (400 IU) 50 Kapsül",
@@ -3500,7 +3500,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 12
+        "stock": 11
       },
       {
         "name": "Naturalnest Immy Kara Mürver Beta Glukan C Vitamini Çinko Şurup 150 ml",
@@ -3656,7 +3656,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Sambucol Plus Efervesan Tablet 10 Tablet",
@@ -3717,6 +3717,18 @@
         "stock": 2
       },
       {
+        "name": "VeNatura Çinko 15 mg 60 Kapsül",
+        "slug": "venatura-cinko-15-mg-60-kapsul",
+        "brand": "VeNatura",
+        "price": 329.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/099600a3-8d25-4f7a-b7bc-d7ac580c2e55/image_1950.webp",
+        "cats": [
+          "Çinko"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Velavit V-Biotin Plus Çinko Selenyum 60 Tablet",
         "slug": "velavit-v-biotin-plus-cinko-selenyum-60-tablet",
         "brand": "Velavit",
@@ -3754,7 +3766,7 @@
           "Çinko",
           "Bakır"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Vitabiotics Osteocare Original Tablet 30 Tablet",
@@ -3798,7 +3810,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 4
+        "stock": 3
       },
       {
         "name": "Youplus Pro Vit C Zn Propolis Efervesan Tablet 15 Tablet",
@@ -3884,7 +3896,7 @@
           "Oral Sprey",
           "Aft ve Ağız Yarası Bakımı"
         ],
-        "stock": 42
+        "stock": 33
       },
       {
         "name": "Bee ve You Phenolix-B Oral Sprey Propolis Takviyesi 30 ml",
@@ -3926,7 +3938,7 @@
           "Oral Sprey",
           "Aft ve Ağız Yarası Bakımı"
         ],
-        "stock": 42
+        "stock": 33
       }
     ],
     "Arayüz Fırçası": [
@@ -4082,7 +4094,7 @@
         "cats": [
           "Arayüz Fırçası"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "TePe T118 Angle Arayüz Fırçası Turuncu 0,45 mm 6'lı",
@@ -4416,7 +4428,7 @@
           "Çocuk Vitaminleri",
           "Probiyotik"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "Forbiome Minies Probiyotik Damla Bebekler İçin 8 ml",
@@ -5116,7 +5128,7 @@
           "Mineraller",
           "Multivitamin"
         ],
-        "stock": 9
+        "stock": 8
       },
       {
         "name": "Supradyn Efervesan Tablet (Multivitamin Mineral Koenzim Q10) 15 Tablet",
@@ -5144,7 +5156,7 @@
           "Multivitamin",
           "Ginseng"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Venatura Mag BS+Str+P5P+B6 60 Kapsül",
@@ -5357,7 +5369,7 @@
         "cats": [
           "Anne ve Bebek"
         ],
-        "stock": 103
+        "stock": 99
       },
       {
         "name": "Mustela Bebek Yağı 100 ml",
@@ -5803,7 +5815,7 @@
           "Folik Asit (B9 Vitamini)",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 56
+        "stock": 55
       },
       {
         "name": "New Life B12 Plus Methylcobalamin Dilaltı 30 Tablet",
@@ -5902,7 +5914,7 @@
         "name": "Osende 2M Ağızda Dağılan Tablet Metilfolat Metilkobalamin Takviyesi 30 Tablet",
         "slug": "osende-2m-agizda-dagilan-tablet-metilfolat-metilkobalamin-30-tablet",
         "brand": "TAB İlaç",
-        "price": 437.0,
+        "price": 461.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/22b0b7dc-16bc-4706-b92d-2625589620b0/image_1950.webp",
         "cats": [
@@ -5912,7 +5924,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 43
+        "stock": 41
       },
       {
         "name": "Sidefer Kapsül Sukrozomiyal Demir C Vitamini B12 Vitamini Takviyesi 30 Kapsül",
@@ -5951,7 +5963,7 @@
         "cats": [
           "B12 Vitamini"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Solgar Methylcobalamin (Vitamin B12) 1000 mcg 60 Dilaltı Tablet",
@@ -6101,7 +6113,7 @@
         "name": "Osende 2M Ağızda Dağılan Tablet Metilfolat Metilkobalamin Takviyesi 30 Tablet",
         "slug": "osende-2m-agizda-dagilan-tablet-metilfolat-metilkobalamin-30-tablet",
         "brand": "TAB İlaç",
-        "price": 437.0,
+        "price": 461.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/22b0b7dc-16bc-4706-b92d-2625589620b0/image_1950.webp",
         "cats": [
@@ -6111,7 +6123,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 43
+        "stock": 41
       }
     ],
     "Multivitamin": [
@@ -6466,7 +6478,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 63
+        "stock": 56
       },
       {
         "name": "Orzax Ocean Mummy Hamilelik Multivitamin Balık Yağı 30 Kapsül",
@@ -6630,7 +6642,7 @@
           "Mineraller",
           "Multivitamin"
         ],
-        "stock": 9
+        "stock": 8
       },
       {
         "name": "Supradyn Efervesan Tablet (Multivitamin Mineral Koenzim Q10) 15 Tablet",
@@ -6658,7 +6670,7 @@
           "Multivitamin",
           "Ginseng"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Supradyn Kids Çiğnenebilir Multivitamin ve Mineral 60 Adet",
@@ -7098,7 +7110,7 @@
           "Çocuk Vitaminleri",
           "Probiyotik"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "Ligone Kids Beta Glucan Multivitamin Mineral Şurup Çocuklar İçin 150 ml",
@@ -7208,7 +7220,7 @@
           "Demir",
           "Çocuk Vitaminleri"
         ],
-        "stock": 17
+        "stock": 16
       },
       {
         "name": "Orzax Ocean Multi Balık Yağı Şurup Vitamin Mineral 150 ml",
@@ -7222,7 +7234,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 63
+        "stock": 56
       },
       {
         "name": "Plus Kids Sprey, 20ml Şişe",
@@ -7734,7 +7746,7 @@
           "Çocuk Demir",
           "Demir"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Bestlak Oral Damla Bitkisel Ekstreler ve C Vitamini Takviyesi 50 ml",
@@ -7997,7 +8009,7 @@
         "cats": [
           "C Vitamini"
         ],
-        "stock": 7
+        "stock": 5
       },
       {
         "name": "Orzax Ocean Vitamin C 1000 mg 30 Tablet",
@@ -8072,7 +8084,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Resverol Sıvı Resveratrol Vitamin C Kuersetin Takviyesi 150 ml Şişe",
@@ -8725,7 +8737,7 @@
           "Normal Cilt",
           "Vücut Bakımı"
         ],
-        "stock": 8
+        "stock": 6
       },
       {
         "name": "Lapitak Topuk Çatlak Kremi Yoğun Bakım 50 ml",
@@ -8753,19 +8765,6 @@
           "Vücut Bakımı"
         ],
         "stock": 1
-      },
-      {
-        "name": "Med-Cover Bariyer Krem 100 ml",
-        "slug": "med-cover-bariyer-krem-100-ml",
-        "brand": "Med-Cover",
-        "price": 344.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/554f2535-d8ed-4343-aac1-1224abc8c46f/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Bariyer Krem"
-        ],
-        "stock": 5
       },
       {
         "name": "Mustela Bebek Yağı 100 ml",
@@ -10408,6 +10407,20 @@
         "stock": 4
       },
       {
+        "name": "Prozinc Salicade Şampuan Kepek ve Yağlı Saçlar İçin 300 ml",
+        "slug": "prozinc-salicade-sampuan-kepek-ve-yagli-saclar-icin-300-ml",
+        "brand": "Prozinc",
+        "price": 578.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5f5a5296-29cf-45b6-b392-64768a9c945a/image_1950.webp",
+        "cats": [
+          "Kepek Karşıtı",
+          "Salisilik Asit İçeren Ürünler",
+          "Yağlı Saçlar İçin"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Vichy Normaderm Jel 400 ml",
         "slug": "vichy-normaderm-jel-400-ml",
         "brand": "Vichy",
@@ -11498,7 +11511,7 @@
           "Yüz Bakımı",
           "Hassas Cilt"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "La Roche Posay Vitamin C Yüz Temizleme Jeli",
@@ -11956,19 +11969,6 @@
         "stock": 1
       },
       {
-        "name": "Med-Cover Bariyer Krem 100 ml",
-        "slug": "med-cover-bariyer-krem-100-ml",
-        "brand": "Med-Cover",
-        "price": 344.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/554f2535-d8ed-4343-aac1-1224abc8c46f/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Bariyer Krem"
-        ],
-        "stock": 5
-      },
-      {
         "name": "Med-Cover Bariyer Krem Cilt Koruyucu 120 gr",
         "slug": "med-cover-bariyer-krem-cilt-koruyucu-120-gr",
         "brand": "Med-Cover",
@@ -11993,7 +11993,7 @@
           "Pişik Kremi",
           "Bariyer Krem"
         ],
-        "stock": 7
+        "stock": 10
       },
       {
         "name": "Resverol Barrier Cream 50 ml",
@@ -15282,7 +15282,7 @@
           "Çocuk Vitaminleri",
           "Probiyotik"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "Forbiome Minies Probiyotik Damla Bebekler İçin 8 ml",
@@ -15802,7 +15802,7 @@
           "Çok Satanlar",
           "Bitkisel Takviyeler"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Hünnap Alıç Sirkesi Organik Doğal Fermente 250 ml",
@@ -16171,7 +16171,7 @@
         "cats": [
           "Bitkisel Takviyeler"
         ],
-        "stock": 13
+        "stock": 11
       },
       {
         "name": "Profolmix Men Saşe L-Karnitin Vitamin C L-Arjinin Ginseng Koenzim Q10 Vitamin Takviyesi 30 Saşe",
@@ -16963,7 +16963,7 @@
           "D Vitamini",
           "D Vitamini"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "Orzax Ocean D3 Vitamini Sprey 400 IU 20 ml",
@@ -16976,7 +16976,7 @@
           "D Vitamini",
           "D Vitamini"
         ],
-        "stock": 15
+        "stock": 14
       },
       {
         "name": "Orzax Ocean D3 Vitamini Sprey 600 IU 20 ml",
@@ -16988,7 +16988,7 @@
         "cats": [
           "D Vitamini"
         ],
-        "stock": 13
+        "stock": 12
       },
       {
         "name": "Orzax Ocean D3K2 Damla 2'li Paket",
@@ -17083,7 +17083,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Redoxon Kids Çiğnenebilir C Vitamini D Vitamini Çinko Takviyesi 60 Tablet",
@@ -17098,7 +17098,7 @@
           "C Vitamini",
           "Çinko"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Resvega Kapsül Resveratrol Balık Yağı Lutein Zeaksantin D Vitamini Takviyesi 60 Kapsül",
@@ -17198,7 +17198,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "VeNatura D3K2 Damla 20 ml",
@@ -17341,7 +17341,7 @@
         "cats": [
           "Pişik Kremi"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Oksizinc Bebek Pişik Pomadı Çinko %20 40 g",
@@ -17367,7 +17367,7 @@
           "Pişik Kremi",
           "Bariyer Krem"
         ],
-        "stock": 7
+        "stock": 10
       },
       {
         "name": "Popolin Pişik Kremi 40 gr Bebek Pişik Önleyici",
@@ -17604,7 +17604,7 @@
           "Pişik Kremi",
           "Bariyer Krem"
         ],
-        "stock": 7
+        "stock": 10
       },
       {
         "name": "Orzax SHINIQ RP Onarıcı ve Koruyucu Bakım Kremi SPF 50+ 40 ml",
@@ -18614,7 +18614,7 @@
           "Yüz Bakımı",
           "Hassas Cilt"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "La Roche Posay Toleriane Sensitive Riche Kuru Ciltler İçin Nemlendirici Krem 40 ml",
@@ -18684,7 +18684,7 @@
           "Atopik ve Kuru Cilt",
           "Kaşıntı ve Tahriş Bakımı"
         ],
-        "stock": 7
+        "stock": 4
       },
       {
         "name": "Bepanthol Derma Onarıcı Bakım Merhemi 50 gr",
@@ -18715,7 +18715,7 @@
           "Atopik ve Kuru Cilt",
           "Kaşıntı ve Tahriş Bakımı"
         ],
-        "stock": 7
+        "stock": 4
       },
       {
         "name": "Bepanthol Derma Onarıcı Bakım Merhemi 50 gr",
@@ -19176,7 +19176,7 @@
           "Atopik ve Kuru Cilt",
           "Kaşıntı ve Tahriş Bakımı"
         ],
-        "stock": 7
+        "stock": 4
       },
       {
         "name": "Bepanthol Derma Onarıcı Bakım Merhemi 50 gr",
@@ -19882,7 +19882,7 @@
           "Onarıcı",
           "Dudak Kremi"
         ],
-        "stock": 3
+        "stock": 1
       },
       {
         "name": "Bioderma Cicabio Lip Repair Dudak Bakım Kremi 10 ml",
@@ -20046,7 +20046,7 @@
           "Onarıcı",
           "Dudak Kremi"
         ],
-        "stock": 3
+        "stock": 1
       },
       {
         "name": "Bepanthol Güneş Koruyucu Dudak Kremi 4.5 g",
@@ -20295,7 +20295,7 @@
           "Çocuk Demir",
           "Demir"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Bestiron Damla Demir ve C Vitamini Takviyesi 30 ml",
@@ -20310,7 +20310,7 @@
           "Çocuk Demir",
           "Demir"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "NBT Life Endofer Demir Takviyesi 30 Kapsül",
@@ -20460,7 +20460,7 @@
           "Demir",
           "Çocuk Vitaminleri"
         ],
-        "stock": 17
+        "stock": 16
       },
       {
         "name": "Orzax Ocean Microfer Demir Tablet Yetişkinler İçin 30 Tablet",
@@ -20537,7 +20537,7 @@
         "cats": [
           "Demir"
         ],
-        "stock": 21
+        "stock": 19
       },
       {
         "name": "Solgar Gentle Iron Kolay Emilimli Demir 17 mg 90 Kapsül",
@@ -20616,7 +20616,7 @@
           "Çocuk Demir",
           "Demir"
         ],
-        "stock": 1
+        "stock": 2
       },
       {
         "name": "Newvit Demir Oral Damla, Demir Sülfat İçeren Takviye Edici Gıda 50ml Şişe",
@@ -21697,7 +21697,7 @@
           "Saç Bakımı",
           "Dökülme Karşıtı"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Bioxcin Genesis Kuru ve Normal Saçlar İçin Şampuan 3'lü Paket",
@@ -22054,7 +22054,7 @@
           "Saç Bakımı",
           "Dökülme Karşıtı"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Bioxcin Genesis Kuru ve Normal Saçlar İçin Şampuan 3'lü Paket",
@@ -23059,7 +23059,7 @@
           "Yüz Bakımı",
           "Hassas Cilt"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Orzax SHINIQ Anti-Redness Care Hassas Ciltler İçin Bakım Kremi",
@@ -23385,7 +23385,7 @@
           "Yüz Bakımı",
           "Hassas Cilt"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "La Roche-Posay Lipikar Baume Light AP+M 400 ml",
@@ -26369,6 +26369,20 @@
         "stock": 1
       },
       {
+        "name": "Prozinc Salicade Şampuan Kepek ve Yağlı Saçlar İçin 300 ml",
+        "slug": "prozinc-salicade-sampuan-kepek-ve-yagli-saclar-icin-300-ml",
+        "brand": "Prozinc",
+        "price": 578.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5f5a5296-29cf-45b6-b392-64768a9c945a/image_1950.webp",
+        "cats": [
+          "Kepek Karşıtı",
+          "Salisilik Asit İçeren Ürünler",
+          "Yağlı Saçlar İçin"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Prozinc Şampuan Kepekli/Yağlı Saçlar İçin 300 ml",
         "slug": "prozinc-sampuan-kepekli-yagli-saclar-icin-300-ml",
         "brand": "Prozinc",
@@ -27855,7 +27869,7 @@
           "Temizleme Köpüğü",
           "Temizleyici"
         ],
-        "stock": 26
+        "stock": 24
       },
       {
         "name": "Bioderma Sensibio Gel Mousse 500 ml",
@@ -28817,7 +28831,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 12
+        "stock": 11
       },
       {
         "name": "New Life B12 Methyl Plus Metilkobalamin Folik Asit Biotin 60 Tablet",
@@ -28831,13 +28845,13 @@
           "Folik Asit (B9 Vitamini)",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 56
+        "stock": 55
       },
       {
         "name": "Nutrafarm Medobyo Complex W Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
         "slug": "nutrafarm-medobyo-complex-w-kapsul-b-vitaminleri-biotin-60-kapsul",
         "brand": "Nutrafarm",
-        "price": 733.0,
+        "price": 748.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/61f0e055-ed5b-4a2e-b270-d2e3d4262733/image_1950.webp",
         "cats": [
@@ -28845,7 +28859,7 @@
           "Biotin (B7 Vitamini)",
           "B Vitaminleri"
         ],
-        "stock": 6
+        "stock": 11
       },
       {
         "name": "Nutrafarm Medobyocomplex-M Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
@@ -28971,7 +28985,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 4
+        "stock": 3
       }
     ],
     "Saç Serumları ve Losyonları": [
@@ -29096,6 +29110,20 @@
         "stock": 3
       },
       {
+        "name": "Prozinc Salicade Şampuan Kepek ve Yağlı Saçlar İçin 300 ml",
+        "slug": "prozinc-salicade-sampuan-kepek-ve-yagli-saclar-icin-300-ml",
+        "brand": "Prozinc",
+        "price": 578.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5f5a5296-29cf-45b6-b392-64768a9c945a/image_1950.webp",
+        "cats": [
+          "Kepek Karşıtı",
+          "Salisilik Asit İçeren Ürünler",
+          "Yağlı Saçlar İçin"
+        ],
+        "stock": 1
+      },
+      {
         "name": "Prozinc Şampuan Kepekli/Yağlı Saçlar İçin 300 ml",
         "slug": "prozinc-sampuan-kepekli-yagli-saclar-icin-300-ml",
         "brand": "Prozinc",
@@ -29161,7 +29189,7 @@
           "Normal Cilt",
           "Vücut Bakımı"
         ],
-        "stock": 8
+        "stock": 6
       },
       {
         "name": "Vichy Liftactiv Supreme Normal ve Karma Ciltler İçin Bakım Kremi",
@@ -29415,7 +29443,7 @@
           "Çok Satanlar",
           "Bitkisel Takviyeler"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Koza Sabun Kükürtlü 100 gr",
@@ -29628,7 +29656,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 22
+        "stock": 21
       },
       {
         "name": "Ocean Ultimate Kapsül, Balık Yağı İçeren Takviye Edici Gıda 30 kapsül",
@@ -29761,7 +29789,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 35
+        "stock": 33
       },
       {
         "name": "Orzax Ocean Vitamin C 1000 mg 30 Tablet",
@@ -30303,7 +30331,7 @@
           "Manuel Göğüs Pompası",
           "Medikal Ürünler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Zade Vital Nigefix Nazal Sprey 15 ml",
@@ -30846,7 +30874,7 @@
           "D Vitamini",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Solgar Vitamin E 268 mg (400 IU) 50 Kapsül",
@@ -32321,7 +32349,7 @@
           "Magnezyum",
           "Magnezyum Taurat"
         ],
-        "stock": 14
+        "stock": 15
       },
       {
         "name": "Microbon K Tablet Kalsiyum Magnezyum K Vitamini Takviyesi 30 Tablet",
@@ -32990,7 +33018,7 @@
           "Folik Asit (B9 Vitamini)",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 56
+        "stock": 55
       },
       {
         "name": "Nutraxin Vitals Folik Asit Tablet 100 Tablet",
@@ -33009,7 +33037,7 @@
         "name": "Osende 2M Ağızda Dağılan Tablet Metilfolat Metilkobalamin Takviyesi 30 Tablet",
         "slug": "osende-2m-agizda-dagilan-tablet-metilfolat-metilkobalamin-30-tablet",
         "brand": "TAB İlaç",
-        "price": 437.0,
+        "price": 461.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/22b0b7dc-16bc-4706-b92d-2625589620b0/image_1950.webp",
         "cats": [
@@ -33019,7 +33047,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 43
+        "stock": 41
       },
       {
         "name": "Profolmix Women Saşe Myo-İnositol L-Arjinin Vitamin C Koenzim Q10 Folik Asit Takviyesi 30 Saşe",
@@ -34496,7 +34524,7 @@
         "cats": [
           "Omega 3"
         ],
-        "stock": 11
+        "stock": 12
       },
       {
         "name": "Nordic Bork Omega-3 Kapsül 30 Kapsül",
@@ -34622,7 +34650,7 @@
           "Omega 3",
           "Omega 3"
         ],
-        "stock": 48
+        "stock": 42
       },
       {
         "name": "Ocean Karışık Meyve Aromalı Balık Yağı 150 ml Şişe",
@@ -34635,7 +34663,7 @@
           "Omega 3",
           "Omega 3"
         ],
-        "stock": 48
+        "stock": 42
       },
       {
         "name": "Ocean Limon Aromalı Balık Yağı 150 ml Şişe",
@@ -34676,7 +34704,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 22
+        "stock": 21
       },
       {
         "name": "Ocean Portakal Aromalı Balık Yağı, 150 ml",
@@ -34769,7 +34797,7 @@
           "Çocuk Vitaminleri",
           "Omega 3"
         ],
-        "stock": 63
+        "stock": 56
       },
       {
         "name": "Orzax Ocean Mummy Hamilelik Multivitamin Balık Yağı 30 Kapsül",
@@ -34823,7 +34851,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 35
+        "stock": 33
       },
       {
         "name": "Peptiline Kapsül, Kollajen Peptit, Krill Yaği, Astaksantin, Buğday Yaği, E Vitamini, C Vitamini ve Omega 3 İçeren Takviye Edici Gıda 60 Kapsül",
@@ -35324,7 +35352,7 @@
         "cats": [
           "Tip 2 Kolajen"
         ],
-        "stock": 21
+        "stock": 20
       },
       {
         "name": "Com Romax Glukozamin Kondroitin Kolajen Takviyesi 60 Tablet",
@@ -35417,7 +35445,7 @@
         "name": "Nutrafarm Medobyo Complex W Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
         "slug": "nutrafarm-medobyo-complex-w-kapsul-b-vitaminleri-biotin-60-kapsul",
         "brand": "Nutrafarm",
-        "price": 733.0,
+        "price": 748.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/61f0e055-ed5b-4a2e-b270-d2e3d4262733/image_1950.webp",
         "cats": [
@@ -35425,7 +35453,7 @@
           "Biotin (B7 Vitamini)",
           "B Vitaminleri"
         ],
-        "stock": 6
+        "stock": 11
       },
       {
         "name": "Nutrafarm Medobyocomplex-M Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
@@ -35639,7 +35667,7 @@
           "Multivitamin",
           "Ginseng"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Vitacomplex Multivitamin Multimineral ve Kore Ginsengi Yumuşak Kapsül 30 Kapsül",
@@ -35727,7 +35755,7 @@
           "Çocuk Vitaminleri",
           "Probiyotik"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "Forbiome Minies Probiyotik Damla Bebekler İçin 8 ml",
@@ -35909,7 +35937,7 @@
           "Diş Fırçası",
           "Ultra Yumuşak"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "Oral-B Diş Fırçası Adsensitive Extra Soft",
@@ -36119,7 +36147,7 @@
           "Diş Fırçası",
           "Ultra Yumuşak"
         ],
-        "stock": 15
+        "stock": 13
       }
     ],
     "Ortodontik Diş Fırçası": [
@@ -36136,7 +36164,7 @@
           "Diş Fırçası",
           "Ultra Yumuşak"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "Oral-B Fırça Orthodontic",
@@ -36169,7 +36197,7 @@
           "Diş Fırçası",
           "Ultra Yumuşak"
         ],
-        "stock": 15
+        "stock": 13
       },
       {
         "name": "Oral-B Fırça Orthodontic",
@@ -38234,7 +38262,7 @@
           "İntim Temizleyiciler",
           "Hijyen"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Hamilelik ve Emzirme": [
@@ -38339,7 +38367,7 @@
           "Hamilelik ve Emzirme",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 20
+        "stock": 19
       },
       {
         "name": "Ocean Mummy Yumuşak Kapsül 60 Adet",
@@ -38542,7 +38570,7 @@
         "name": "Osende 2M Ağızda Dağılan Tablet Metilfolat Metilkobalamin Takviyesi 30 Tablet",
         "slug": "osende-2m-agizda-dagilan-tablet-metilfolat-metilkobalamin-30-tablet",
         "brand": "TAB İlaç",
-        "price": 437.0,
+        "price": 461.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/22b0b7dc-16bc-4706-b92d-2625589620b0/image_1950.webp",
         "cats": [
@@ -38552,7 +38580,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 43
+        "stock": 41
       },
       {
         "name": "Profolmix Women Saşe Myo-İnositol L-Arjinin Vitamin C Koenzim Q10 Folik Asit Takviyesi 30 Saşe",
@@ -41805,7 +41833,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 12
+        "stock": 11
       },
       {
         "name": "Ocean Saw Palmetto Kapsül 60 Kapsül",
@@ -41845,7 +41873,7 @@
           "Çinko",
           "Biotin (B7 Vitamini)"
         ],
-        "stock": 4
+        "stock": 3
       }
     ],
     "Likopen": [
@@ -42880,7 +42908,7 @@
           "Mineraller",
           "Multivitamin"
         ],
-        "stock": 9
+        "stock": 8
       },
       {
         "name": "Supradyn Efervesan Tablet (Multivitamin Mineral Koenzim Q10) 15 Tablet",
@@ -43040,6 +43068,19 @@
         "stock": 7
       },
       {
+        "name": "Zade Vital Black Cumin Oil Yumuşak Kapsül 60 Kapsül",
+        "slug": "zade-vital-black-cumin-oil-yumusak-kapsul-60-kapsul",
+        "brand": "Zade Vital",
+        "price": 350.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8376a2b-bc85-4f4b-b6a1-63eff1e06bb2/image_1950.webp",
+        "cats": [
+          "Çörek Otu Yağı",
+          "Çörek Otu (Black Cumin)"
+        ],
+        "stock": 3
+      },
+      {
         "name": "Zade Vital Omega Çörek Otu Yağı 150 ml",
         "slug": "zade-vital-omega-corek-otu-yagi-150-ml",
         "brand": "Zade Vital",
@@ -43079,6 +43120,19 @@
           "Çörek Otu (Black Cumin)"
         ],
         "stock": 7
+      },
+      {
+        "name": "Zade Vital Black Cumin Oil Yumuşak Kapsül 60 Kapsül",
+        "slug": "zade-vital-black-cumin-oil-yumusak-kapsul-60-kapsul",
+        "brand": "Zade Vital",
+        "price": 350.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b8376a2b-bc85-4f4b-b6a1-63eff1e06bb2/image_1950.webp",
+        "cats": [
+          "Çörek Otu Yağı",
+          "Çörek Otu (Black Cumin)"
+        ],
+        "stock": 3
       }
     ],
     "Berberin (Kadın Tuzluğu)": [
@@ -43452,7 +43506,7 @@
         "name": "Nutrafarm Medobyo Complex W Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
         "slug": "nutrafarm-medobyo-complex-w-kapsul-b-vitaminleri-biotin-60-kapsul",
         "brand": "Nutrafarm",
-        "price": 733.0,
+        "price": 748.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/61f0e055-ed5b-4a2e-b270-d2e3d4262733/image_1950.webp",
         "cats": [
@@ -43460,7 +43514,7 @@
           "Biotin (B7 Vitamini)",
           "B Vitaminleri"
         ],
-        "stock": 6
+        "stock": 11
       },
       {
         "name": "Nutrafarm Medobyocomplex-M Kapsül B Vitaminleri Biotin Takviyesi 60 Kapsül",
@@ -43981,7 +44035,7 @@
           "Magnezyum",
           "Magnezyum Taurat"
         ],
-        "stock": 14
+        "stock": 15
       },
       {
         "name": "Newday Magnezyum Complex Kapsül Takviye Edici Gıda 60 Kapsül",
@@ -45130,13 +45184,13 @@
           "Hamilelik ve Emzirme",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 20
+        "stock": 19
       },
       {
         "name": "Osende 2M Ağızda Dağılan Tablet Metilfolat Metilkobalamin Takviyesi 30 Tablet",
         "slug": "osende-2m-agizda-dagilan-tablet-metilfolat-metilkobalamin-30-tablet",
         "brand": "TAB İlaç",
-        "price": 437.0,
+        "price": 461.0,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/22b0b7dc-16bc-4706-b92d-2625589620b0/image_1950.webp",
         "cats": [
@@ -45146,7 +45200,7 @@
           "Hamile Vitamini",
           "Folat (B9 Vitamini)"
         ],
-        "stock": 43
+        "stock": 41
       },
       {
         "name": "Solgar Folate (As Metafolin) 400 mcg Tablet Folat Takviyesi 50 Tablet",
@@ -45886,7 +45940,7 @@
           "İntim Temizleyiciler",
           "Hijyen"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Nemsiz Ciltler": [
@@ -47300,7 +47354,7 @@
           "Çinko",
           "Bakır"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Hindiba": [
@@ -47834,7 +47888,7 @@
           "Manuel Göğüs Pompası",
           "Medikal Ürünler"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Wee Tirle Süt Pompası 902",
@@ -48038,9 +48092,9 @@
     ]
   },
   "stats": {
-    "total_products": 3387,
+    "total_products": 3391,
     "total_categories": 506,
-    "generated": "2026-12-24 15:03",
+    "generated": "2026-12-24 19:07",
     "source": "ikas_api_live"
   }
 }
