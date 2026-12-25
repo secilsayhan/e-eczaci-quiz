@@ -1707,7 +1707,7 @@
           "Vitamin ve Takviye",
           "Demir"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Nutraxin Koenzim Q10 30 Kapsül",
@@ -10191,34 +10191,6 @@
           "Beyazlatıcı"
         ],
         "stock": 2
-      }
-    ],
-    "Arnika Bakımı": [
-      {
-        "name": "Arnica Krem Morluk ve Şişlikler İçin 75 gr",
-        "slug": "arnica-krem-morluk-ve-sislikler-icin-75-gr",
-        "brand": "Arnica",
-        "price": 618.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c612d75d-44c4-4e80-9963-32370201c28b/image_1950.webp",
-        "cats": [
-          "Arnika Bakımı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Bioderma Cicabio Arnica+ Onarıcı Krem 40 ml",
-        "slug": "bioderma-cicabio-arnica-onarici-morluk-ve-sislik-kremi-40-ml",
-        "brand": "Bioderma",
-        "price": 1104.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/527129c8-fe45-4dbf-abd1-b34937c67020/image_1950.webp",
-        "cats": [
-          "Arnika Bakımı",
-          "Yüz Bakımı",
-          "Onarıcı Krem"
-        ],
-        "stock": 4
       }
     ],
     "Sinek Kovucu": [
@@ -20644,7 +20616,7 @@
           "Vitamin ve Takviye",
           "Demir"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Ocean Microfer Demir ve C Vitamini İçeren Takviye Edici Gıda 60 Kapsül",
@@ -25230,6 +25202,22 @@
           "Nemsiz Ciltler"
         ],
         "stock": 2
+      }
+    ],
+    "Arnika Bakımı": [
+      {
+        "name": "Bioderma Cicabio Arnica+ Onarıcı Krem 40 ml",
+        "slug": "bioderma-cicabio-arnica-onarici-morluk-ve-sislik-kremi-40-ml",
+        "brand": "Bioderma",
+        "price": 1104.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/527129c8-fe45-4dbf-abd1-b34937c67020/image_1950.webp",
+        "cats": [
+          "Arnika Bakımı",
+          "Yüz Bakımı",
+          "Onarıcı Krem"
+        ],
+        "stock": 4
       }
     ],
     "Temizleme Kremi": [
@@ -31543,7 +31531,7 @@
           "Tip 1 ve 3 Kolajen",
           "Tablet Kolajen"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Tablet Kolajen": [
@@ -31588,7 +31576,7 @@
           "Tip 1 ve 3 Kolajen",
           "Tablet Kolajen"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Astaksantin": [
@@ -34911,7 +34899,7 @@
           "Koenzim Q10",
           "Omega 3"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Nutraxin Vitals Omega 3 Balık Yağı 2000 mg 60 Yumuşak Kapsül",
@@ -37332,7 +37320,7 @@
           "Tip 1 ve 3 Kolajen",
           "Tablet Kolajen"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Toz Kolajen": [
@@ -43007,7 +42995,7 @@
         "cats": [
           "Turna Yemişi (Cranberry)"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Orzax Ocean Cranberry Turna Yemişi 30 Kapsül",
@@ -43132,7 +43120,7 @@
           "Koenzim Q10",
           "Omega 3"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Ocean Koenzim Q10 100 mg Kapsül 30 Kapsül",
@@ -48588,9 +48576,9 @@
     ]
   },
   "stats": {
-    "total_products": 3427,
+    "total_products": 3426,
     "total_categories": 507,
-    "generated": "2026-12-25 07:07",
+    "generated": "2026-12-25 11:04",
     "source": "ikas_api_live"
   }
 }
