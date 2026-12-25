@@ -2300,7 +2300,7 @@
           "Multivitamin",
           "Vitamin ve Takviye"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Ocean Vision 60 Kapsül",
@@ -6545,7 +6545,7 @@
           "Multivitamin",
           "Vitamin ve Takviye"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Orzax Energy Multivitamin + D3K2 Damla",
@@ -15897,7 +15897,7 @@
           "Çok Satanlar",
           "Bitkisel Takviyeler"
         ],
-        "stock": 22
+        "stock": 23
       },
       {
         "name": "Hünnap Alıç Sirkesi Organik Doğal Fermente 250 ml",
@@ -29721,7 +29721,7 @@
           "Çok Satanlar",
           "Bitkisel Takviyeler"
         ],
-        "stock": 22
+        "stock": 23
       },
       {
         "name": "Koza Sabun Kükürtlü 100 gr",
@@ -48482,7 +48482,7 @@
   "stats": {
     "total_products": 3419,
     "total_categories": 504,
-    "generated": "2026-12-25 15:04",
+    "generated": "2026-12-25 19:00",
     "source": "ikas_api_live"
   }
 }
