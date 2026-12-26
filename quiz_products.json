@@ -2380,19 +2380,6 @@
         "stock": 19
       },
       {
-        "name": "Orzax İmunol Complex 30 Kapsül",
-        "slug": "orzax-imunol-complex-30-kapsul",
-        "brand": "Orzax",
-        "price": 481.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5a9e7ed9-a68a-429e-9e86-5711c4470c34/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Çok Satanlar"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Osende Koenzim QH Kapsül Ubikinol 30 Kapsül",
         "slug": "osende-koenzim-qh-kapsul-ubikinol-30-kapsul",
         "brand": "Osende",
@@ -5938,7 +5925,7 @@
         "cats": [
           "B12 Vitamini"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Nutraxin Vitamin B12 Sprey 15 ml",
@@ -15897,7 +15884,7 @@
           "Çok Satanlar",
           "Bitkisel Takviyeler"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Hünnap Alıç Sirkesi Organik Doğal Fermente 250 ml",
@@ -16629,7 +16616,7 @@
           "K2 Vitamini",
           "D Vitamini"
         ],
-        "stock": 14
+        "stock": 13
       },
       {
         "name": "Sjømann’s Vitamin D3 K2 Çiğnenebilir Jel 30 Adet",
@@ -17138,7 +17125,7 @@
           "K2 Vitamini",
           "D Vitamini"
         ],
-        "stock": 14
+        "stock": 13
       },
       {
         "name": "Osende Vitamin D3 1000 IU Oral Damla, D3 Vitamini İçeren Takviye Edici Gıda 20ml Şişe",
@@ -28712,7 +28699,7 @@
         "cats": [
           "Gözenek Sıkılaştırıcı"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Orzax SHINIQ SB Akne Karşıtı Gözenek Sıkılaştırıcı Tonik 200 ml",
@@ -29721,7 +29708,7 @@
           "Çok Satanlar",
           "Bitkisel Takviyeler"
         ],
-        "stock": 23
+        "stock": 22
       },
       {
         "name": "Koza Sabun Kükürtlü 100 gr",
@@ -30014,7 +30001,7 @@
           "Magnezyum L-Treonat",
           "B6 Vitamini"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Orzax Ocean Magnezyum Complex, Magnezyum, Vitamin B6 60 Tablet",
@@ -30041,7 +30028,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 109
+        "stock": 108
       },
       {
         "name": "Orzax Ocean Saf Balık Yağı Omega 3 EPA DHA 500 mg 60 Kapsül",
@@ -30068,19 +30055,6 @@
           "Çok Satanlar"
         ],
         "stock": 10
-      },
-      {
-        "name": "Orzax İmunol Complex 30 Kapsül",
-        "slug": "orzax-imunol-complex-30-kapsul",
-        "brand": "Orzax",
-        "price": 481.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5a9e7ed9-a68a-429e-9e86-5711c4470c34/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Çok Satanlar"
-        ],
-        "stock": 1
       },
       {
         "name": "Sidefer Kapsül Sukrozomiyal Demir C Vitamini B12 Vitamini Takviyesi 30 Kapsül",
@@ -35105,7 +35079,7 @@
           "Omega 3",
           "Çok Satanlar"
         ],
-        "stock": 109
+        "stock": 108
       },
       {
         "name": "Orzax Ocean Pulse 30 Kapsül",
@@ -40817,7 +40791,7 @@
           "Magnezyum L-Treonat",
           "B6 Vitamini"
         ],
-        "stock": 8
+        "stock": 7
       },
       {
         "name": "Orzax Ocean Magnezyum Complex, Magnezyum, Vitamin B6 60 Tablet",
@@ -42812,7 +42786,7 @@
           "Magnezyum L-Treonat",
           "B6 Vitamini"
         ],
-        "stock": 8
+        "stock": 7
       }
     ],
     "Magnezyum Sitrat": [
@@ -48480,9 +48454,9 @@
     ]
   },
   "stats": {
-    "total_products": 3419,
+    "total_products": 3417,
     "total_categories": 504,
-    "generated": "2026-12-25 19:00",
+    "generated": "2026-12-26 07:31",
     "source": "ikas_api_live"
   }
 }
