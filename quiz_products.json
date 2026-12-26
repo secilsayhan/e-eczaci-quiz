@@ -2682,19 +2682,6 @@
         "stock": 3
       },
       {
-        "name": "Solgar Psyllium Husks 500 mg 200 Kapsül",
-        "slug": "solgar-psyllium-husks-500-mg-200-kapsul",
-        "brand": "Solgar",
-        "price": 1154.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7f5c6ff5-b1df-4a42-ba66-c4070725c4f0/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Bitkisel Takviyeler"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Solgar Quercetin Complex with Ester-C Plus 50 Kapsül",
         "slug": "solgar-quercetin-complex-with-ester-c-plus-50-kapsul",
         "brand": "Solgar",
@@ -4417,18 +4404,6 @@
         "stock": 5
       },
       {
-        "name": "Duobalance Mood Kapsül Probiyotik 30 Adet",
-        "slug": "duobalance-mood-kapsul-probiyotik-30-adet",
-        "brand": "NBT İlaç",
-        "price": 1154.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/88d9b3d0-fad8-4e96-a10c-1b9822dabe96/image_1950.webp",
-        "cats": [
-          "Probiyotik ve Prebiyotik"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Enterogermina Family Probiyotik Mikroorganizma Takviyesi 10x5 ml",
         "slug": "enterogermina-family-probiyotik-mikroorganizma-takviyesi-10x5-ml",
         "brand": "Enterogermina",
@@ -4666,7 +4641,7 @@
         "cats": [
           "Probiyotik ve Prebiyotik"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Solgar Advanced 40+ Acidophilus Probiyotik Mikroorganizma Takviyesi 60 Kapsül",
@@ -4702,7 +4677,7 @@
         "cats": [
           "Probiyotik ve Prebiyotik"
         ],
-        "stock": 6
+        "stock": 5
       },
       {
         "name": "Trubiotic Duo Oral Damla, Probiyotik 8ml",
@@ -16292,19 +16267,6 @@
         "price": 917.9,
         "discount_price": null,
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/6bdf4142-a828-4f46-8b3d-354453e2861b/image_1950.webp",
-        "cats": [
-          "Vitamin ve Takviye",
-          "Bitkisel Takviyeler"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Solgar Psyllium Husks 500 mg 200 Kapsül",
-        "slug": "solgar-psyllium-husks-500-mg-200-kapsul",
-        "brand": "Solgar",
-        "price": 1154.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7f5c6ff5-b1df-4a42-ba66-c4070725c4f0/image_1950.webp",
         "cats": [
           "Vitamin ve Takviye",
           "Bitkisel Takviyeler"
@@ -35163,7 +35125,7 @@
           "Omega 6",
           "Omega 9"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Solgar Omega 3 700 mg EPA DHA Balık Yağı 60 Kapsül",
@@ -39434,7 +39396,7 @@
           "Omega 6",
           "Omega 9"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Beta Glukan": [
@@ -46988,7 +46950,7 @@
           "Omega 6",
           "Omega 9"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Omega 9": [
@@ -47005,7 +46967,7 @@
           "Omega 6",
           "Omega 9"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "B3 Vitamini (Niasin)": [
@@ -48454,9 +48416,9 @@
     ]
   },
   "stats": {
-    "total_products": 3417,
+    "total_products": 3414,
     "total_categories": 504,
-    "generated": "2026-12-26 11:04",
+    "generated": "2026-12-26 15:08",
     "source": "ikas_api_live"
   }
 }
