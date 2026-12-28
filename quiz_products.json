@@ -12901,7 +12901,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -20623,7 +20623,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -20993,7 +20993,7 @@
           "Yüz Güneş Koruma",
           "SPF 50+"
         ],
-        "stock": 5
+        "stock": 4
       },
       {
         "name": "Capicade Sun Krem Leke Tinted SPF 50 50 ml",
@@ -31167,7 +31167,7 @@
           "Tip 1 ve 3 Kolajen",
           "Tablet Kolajen"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Tablet Kolajen": [
@@ -31212,7 +31212,7 @@
           "Tip 1 ve 3 Kolajen",
           "Tablet Kolajen"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Astaksantin": [
@@ -37101,7 +37101,7 @@
           "Tip 1 ve 3 Kolajen",
           "Tablet Kolajen"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Toz Kolajen": [
@@ -41842,7 +41842,7 @@
           "Selenyum",
           "Antioksidanlar"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Orzax Ocean Selenyum 200 mcg Yüksek Doz 60 Tablet",
@@ -44983,7 +44983,7 @@
           "Selenyum",
           "Antioksidanlar"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "Orzax Ocean Selenyum 200 mcg Yüksek Doz 60 Tablet",
@@ -48318,7 +48318,7 @@
   "stats": {
     "total_products": 3407,
     "total_categories": 507,
-    "generated": "2026-12-28 15:09",
+    "generated": "2026-12-28 19:13",
     "source": "ikas_api_live"
   }
 }
