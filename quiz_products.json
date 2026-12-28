@@ -16,19 +16,6 @@
         "stock": 5
       },
       {
-        "name": "Bioderma Sebium Pore Refiner Gözenek Sıkılaştırıcı Bakım 30 ml",
-        "slug": "bioderma-sebium-pore-refiner-gozenek-sikilastirici-bakim",
-        "brand": "Bioderma",
-        "price": 1064.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7ea78f06-6053-40f3-8a9e-662d9a8cf9a7/image_1950.webp",
-        "cats": [
-          "Cilt Bakımı",
-          "Gözenek Sıkılaştırıcı"
-        ],
-        "stock": 4
-      },
-      {
         "name": "CeraVe Akneye Eğilimli Yüz Bakım Jeli 40 ml",
         "slug": "cerave-akneye-egilimli-yuz-bakim-jeli-40-ml",
         "brand": "CeraVe",
@@ -14967,172 +14954,6 @@
         "stock": 14
       }
     ],
-    "Doğal ve Aromaterapi Yağları": [
-      {
-        "name": "BMT S1 Magnezyum Yağı Sprey 100 ml",
-        "slug": "bmt-s1-magnezyum-yagi-sprey-100-ml",
-        "brand": "Biomet",
-        "price": 859.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/427ec028-face-4b71-8842-c3bcc4ffd112/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "Defne Yaprağı Uçucu Yağı Talya 10 ML",
-        "slug": "defne-yapragi-ucucu-yagi-talya-10-ml",
-        "brand": "Talya",
-        "price": 425.18,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/656428dd-6880-457e-8bc9-8aae78af621f/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Aromaterapi Yağları"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Argan Yağı 20 ml Cilt Bakım",
-        "slug": "talya-argan-yagi-20-ml-cilt-bakim",
-        "brand": "Talya",
-        "price": 283.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c90cb178-4372-48f2-8148-983c68e3d17f/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Argan Yağı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Hindistan Cevizi Yağı 20 cc Cilt ve Saç Bakım",
-        "slug": "talya-hindistan-cevizi-yagi-20-cc-cilt-ve-sac-bakim",
-        "brand": "Talya",
-        "price": 230.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/af7821c8-1be2-4b20-aa25-563dee1b56cd/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Nemlendirici Yağ ve Serumlar",
-          "Hindistan Cevizi Yağı",
-          "Saç Bakım Yağları"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Hindistan Cevizi Yağı Katı 150 ml Çok Amaçlı",
-        "slug": "talya-hindistan-cevizi-yagi-kati-150-ml-cok-amacli",
-        "brand": "Talya",
-        "price": 413.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9815b8c5-36f2-49b9-80f0-5aee7cdd0f91/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Nemlendirici Yağ ve Serumlar",
-          "Hindistan Cevizi Yağı",
-          "Saç Bakım Yağları"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Jojoba Yağı 20 ml Cilt Bakım",
-        "slug": "talya-jojoba-yagi-20-ml-cilt-bakim",
-        "brand": "Talya",
-        "price": 272.69,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5b060997-24d6-455f-b584-f256e2928dae/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Saç Bakım Yağları"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Karanfil Yağı 20 ml Ağız Bakım",
-        "slug": "talya-karanfil-yagi-20-ml-agiz-bakim",
-        "brand": "Talya",
-        "price": 373.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b4326f43-2431-49ae-974d-f2d9d1a3c0e4/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Ağız Bakım Yağı",
-          "Ağız ve Diş Bakımı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Kekik Yağı 20 ml",
-        "slug": "talya-kekik-yagi-20-ml-destekleyici",
-        "brand": "Talya",
-        "price": 368.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5d102cff-4eb2-4181-a5c1-a9b66b6ffb96/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Kekik",
-          "Kekik Yağı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Lavanta Yağı 20 cc Rahatlatıcı",
-        "slug": "talya-lavanta-yagi-20-cc-rahatlatici",
-        "brand": "Talya",
-        "price": 267.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/a8f2d0c5-5f09-4871-ab81-bd5490f34bf4/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Lavanta Yağı"
-        ],
-        "stock": 6
-      },
-      {
-        "name": "Talya Nane Yağı 20 cc Ferahlatıcı",
-        "slug": "talya-nane-yagi-20-cc-ferahlatici",
-        "brand": "Talya",
-        "price": 354.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b2ebec4d-24a5-4c4a-92f3-a7e849abd2e5/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Ağız Bakım Yağı",
-          "Nane Yağı"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Tatlı Badem Yağı 20 ml Cilt ve Saç Bakım",
-        "slug": "talya-tatli-badem-yagi-20-ml-cilt-ve-sac-bakim",
-        "brand": "Talya",
-        "price": 197.34,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4744ac84-dffc-409c-b316-9dac57488b80/image_1950.webp",
-        "cats": [
-          "Vücut Yağı",
-          "Doğal ve Aromaterapi Yağları",
-          "Nemlendirici Yağ ve Serumlar",
-          "Saç Bakım Yağları"
-        ],
-        "stock": 1
-      },
-      {
-        "name": "Talya Ylang Ylang Yağı 20 cc",
-        "slug": "talya-ylang-ylang-yagi-20-cc",
-        "brand": "Talya",
-        "price": 634.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/601fea99-e188-444c-aab0-a29f69e09fb7/image_1950.webp",
-        "cats": [
-          "Doğal ve Aromaterapi Yağları",
-          "Ylang Ylang Yağı"
-        ],
-        "stock": 1
-      }
-    ],
     "Bebek Kaşığı": [
       {
         "name": "Babyjem Anne Süt Kaşığı",
@@ -28543,19 +28364,6 @@
         "stock": 2
       },
       {
-        "name": "Bioderma Sebium Pore Refiner Gözenek Sıkılaştırıcı Bakım 30 ml",
-        "slug": "bioderma-sebium-pore-refiner-gozenek-sikilastirici-bakim",
-        "brand": "Bioderma",
-        "price": 1064.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7ea78f06-6053-40f3-8a9e-662d9a8cf9a7/image_1950.webp",
-        "cats": [
-          "Cilt Bakımı",
-          "Gözenek Sıkılaştırıcı"
-        ],
-        "stock": 4
-      },
-      {
         "name": "La Roche Posay Effaclar Sıkılaştırıcı Tonik Yağlı Cilt",
         "slug": "la-roche-posay-effaclar-sikilastirici-tonik-yagli-cilt",
         "brand": "La Roche-Posay",
@@ -37645,6 +37453,160 @@
           "Tip 1 ve 3 Kolajen",
           "Çok Satanlar",
           "Hidrolize Kolajen"
+        ],
+        "stock": 1
+      }
+    ],
+    "Doğal ve Aromaterapi Yağları": [
+      {
+        "name": "Defne Yaprağı Uçucu Yağı Talya 10 ML",
+        "slug": "defne-yapragi-ucucu-yagi-talya-10-ml",
+        "brand": "Talya",
+        "price": 425.18,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/656428dd-6880-457e-8bc9-8aae78af621f/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Aromaterapi Yağları"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Argan Yağı 20 ml Cilt Bakım",
+        "slug": "talya-argan-yagi-20-ml-cilt-bakim",
+        "brand": "Talya",
+        "price": 283.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c90cb178-4372-48f2-8148-983c68e3d17f/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Argan Yağı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Hindistan Cevizi Yağı 20 cc Cilt ve Saç Bakım",
+        "slug": "talya-hindistan-cevizi-yagi-20-cc-cilt-ve-sac-bakim",
+        "brand": "Talya",
+        "price": 230.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/af7821c8-1be2-4b20-aa25-563dee1b56cd/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Nemlendirici Yağ ve Serumlar",
+          "Hindistan Cevizi Yağı",
+          "Saç Bakım Yağları"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Hindistan Cevizi Yağı Katı 150 ml Çok Amaçlı",
+        "slug": "talya-hindistan-cevizi-yagi-kati-150-ml-cok-amacli",
+        "brand": "Talya",
+        "price": 413.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9815b8c5-36f2-49b9-80f0-5aee7cdd0f91/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Nemlendirici Yağ ve Serumlar",
+          "Hindistan Cevizi Yağı",
+          "Saç Bakım Yağları"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Jojoba Yağı 20 ml Cilt Bakım",
+        "slug": "talya-jojoba-yagi-20-ml-cilt-bakim",
+        "brand": "Talya",
+        "price": 272.69,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5b060997-24d6-455f-b584-f256e2928dae/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Saç Bakım Yağları"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Karanfil Yağı 20 ml Ağız Bakım",
+        "slug": "talya-karanfil-yagi-20-ml-agiz-bakim",
+        "brand": "Talya",
+        "price": 373.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b4326f43-2431-49ae-974d-f2d9d1a3c0e4/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Ağız Bakım Yağı",
+          "Ağız ve Diş Bakımı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Kekik Yağı 20 ml",
+        "slug": "talya-kekik-yagi-20-ml-destekleyici",
+        "brand": "Talya",
+        "price": 368.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/5d102cff-4eb2-4181-a5c1-a9b66b6ffb96/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Kekik",
+          "Kekik Yağı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Lavanta Yağı 20 cc Rahatlatıcı",
+        "slug": "talya-lavanta-yagi-20-cc-rahatlatici",
+        "brand": "Talya",
+        "price": 267.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/a8f2d0c5-5f09-4871-ab81-bd5490f34bf4/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Lavanta Yağı"
+        ],
+        "stock": 6
+      },
+      {
+        "name": "Talya Nane Yağı 20 cc Ferahlatıcı",
+        "slug": "talya-nane-yagi-20-cc-ferahlatici",
+        "brand": "Talya",
+        "price": 354.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/b2ebec4d-24a5-4c4a-92f3-a7e849abd2e5/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Ağız Bakım Yağı",
+          "Nane Yağı"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Tatlı Badem Yağı 20 ml Cilt ve Saç Bakım",
+        "slug": "talya-tatli-badem-yagi-20-ml-cilt-ve-sac-bakim",
+        "brand": "Talya",
+        "price": 197.34,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4744ac84-dffc-409c-b316-9dac57488b80/image_1950.webp",
+        "cats": [
+          "Vücut Yağı",
+          "Doğal ve Aromaterapi Yağları",
+          "Nemlendirici Yağ ve Serumlar",
+          "Saç Bakım Yağları"
+        ],
+        "stock": 1
+      },
+      {
+        "name": "Talya Ylang Ylang Yağı 20 cc",
+        "slug": "talya-ylang-ylang-yagi-20-cc",
+        "brand": "Talya",
+        "price": 634.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/601fea99-e188-444c-aab0-a29f69e09fb7/image_1950.webp",
+        "cats": [
+          "Doğal ve Aromaterapi Yağları",
+          "Ylang Ylang Yağı"
         ],
         "stock": 1
       }
@@ -48354,9 +48316,9 @@
     ]
   },
   "stats": {
-    "total_products": 3410,
+    "total_products": 3407,
     "total_categories": 507,
-    "generated": "2026-12-28 11:03",
+    "generated": "2026-12-28 15:09",
     "source": "ikas_api_live"
   }
 }
