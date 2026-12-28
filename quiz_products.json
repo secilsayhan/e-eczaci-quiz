@@ -4565,7 +4565,7 @@
           "Turna Yemişi (Cranberry)",
           "Kadın Probiyotikleri"
         ],
-        "stock": 25
+        "stock": 22
       },
       {
         "name": "NBL Probiotic ATP 20 Saşe",
@@ -6035,18 +6035,6 @@
           "B12 Vitamini"
         ],
         "stock": 2
-      },
-      {
-        "name": "Solgar B12 Vitamini 1000 mcg Dilaltı 100 Tablet",
-        "slug": "solgar-b12-vitamini-1000-mcg-dilalti-100-tablet",
-        "brand": "Solgar",
-        "price": 882.9,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/6cabcc6d-9265-4555-9c71-6e4e9e2e76a8/image_1950.webp",
-        "cats": [
-          "B12 Vitamini"
-        ],
-        "stock": 1
       },
       {
         "name": "Solgar Methylcobalamin (Vitamin B12) 1000 mcg 60 Dilaltı Tablet",
@@ -20045,7 +20033,7 @@
           "Onarıcı",
           "SPF’li"
         ],
-        "stock": 3
+        "stock": 2
       },
       {
         "name": "La Roche Posay Cicaplast Levres Dudak Kremi Onarıcı",
@@ -30234,7 +30222,7 @@
           "Onarıcı",
           "SPF’li"
         ],
-        "stock": 3
+        "stock": 2
       }
     ],
     "Dudak Balmı": [
@@ -30432,18 +30420,6 @@
           "Medikal Ürünler"
         ],
         "stock": 4
-      },
-      {
-        "name": "Suvar Borik Asit 100 gr",
-        "slug": "suvar-borik-asit-100-gr",
-        "brand": "Suvar",
-        "price": 67.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/4d115210-20e0-48e0-b343-3adfcdb9987a/image_1950.webp",
-        "cats": [
-          "Medikal Ürünler"
-        ],
-        "stock": 1
       },
       {
         "name": "Wee Göğüs Adaptörü Silikon 2'li 900",
@@ -32765,7 +32741,7 @@
         "cats": [
           "Magnezyum"
         ],
-        "stock": 13
+        "stock": 12
       },
       {
         "name": "Orzax Ocean Extramag Magnezyum 90 Tablet",
@@ -39434,7 +39410,7 @@
           "Turna Yemişi (Cranberry)",
           "Kadın Probiyotikleri"
         ],
-        "stock": 25
+        "stock": 22
       },
       {
         "name": "Vimesa Kapsül 30 Kapsül",
@@ -42269,7 +42245,7 @@
           "Yeşil Çay Ekstresi",
           "Glukomannan (Konjak)"
         ],
-        "stock": 2
+        "stock": 3
       }
     ],
     "Deve Dikeni (Milk Thistle)": [
@@ -42770,7 +42746,7 @@
           "Turna Yemişi (Cranberry)",
           "Kadın Probiyotikleri"
         ],
-        "stock": 25
+        "stock": 22
       },
       {
         "name": "Nutraxin Herbal Cranberry Tablet Turna Yemişi Takviyesi 60 Tablet",
@@ -45179,7 +45155,7 @@
           "Yeşil Çay Ekstresi",
           "Glukomannan (Konjak)"
         ],
-        "stock": 2
+        "stock": 3
       }
     ],
     "Guarana": [
@@ -45744,7 +45720,7 @@
           "Yeşil Çay Ekstresi",
           "Glukomannan (Konjak)"
         ],
-        "stock": 2
+        "stock": 3
       },
       {
         "name": "Solgar Tonalin CLA Kapsül Konjuge Linoleik Asit Takviyesi 60 Kapsül",
@@ -48364,9 +48340,9 @@
     ]
   },
   "stats": {
-    "total_products": 3411,
+    "total_products": 3409,
     "total_categories": 507,
-    "generated": "2026-12-27 19:00",
+    "generated": "2026-12-28 07:18",
     "source": "ikas_api_live"
   }
 }
