@@ -2961,20 +2961,6 @@
         "stock": 1
       },
       {
-        "name": "Velavit DIM Complex Tablet 30 Tablet",
-        "slug": "velavit-dim-complex-tablet-30-tablet",
-        "brand": "Velavit",
-        "price": 1848.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/e6d006c6-3d77-4317-800d-424334bb9279/image_1950.webp",
-        "cats": [
-          "DIM (Diindolilmetan)",
-          "Vitamin ve Takviye",
-          "Hormonal Denge"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Velavit Glutathione With Liposomal",
         "slug": "velavit-glutathione-with-liposomal",
         "brand": "Velavit",
@@ -41517,7 +41503,6 @@
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/e6d006c6-3d77-4317-800d-424334bb9279/image_1950.webp",
         "cats": [
           "DIM (Diindolilmetan)",
-          "Vitamin ve Takviye",
           "Hormonal Denge"
         ],
         "stock": 1
@@ -41595,7 +41580,6 @@
         "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/e6d006c6-3d77-4317-800d-424334bb9279/image_1950.webp",
         "cats": [
           "DIM (Diindolilmetan)",
-          "Vitamin ve Takviye",
           "Hormonal Denge"
         ],
         "stock": 1
@@ -48574,9 +48558,9 @@
     ]
   },
   "stats": {
-    "total_products": 3425,
+    "total_products": 3424,
     "total_categories": 507,
-    "generated": "2026-12-29 07:03",
+    "generated": "2026-12-29 11:07",
     "source": "ikas_api_live"
   }
 }
