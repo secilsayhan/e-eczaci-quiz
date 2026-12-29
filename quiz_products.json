@@ -21951,20 +21951,6 @@
         "stock": 1
       },
       {
-        "name": "Vichy Dercos Kepek Karşıtı Saç Kremi",
-        "slug": "vichy-dercos-kepek-karsiti-sac-kremi",
-        "brand": "Vichy",
-        "price": 1286.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bbb7c396-2fcc-49d8-8663-16965c8c11c8/image_1950.webp",
-        "cats": [
-          "Kepek Karşıtı",
-          "Saç Bakım Kremleri",
-          "Saç Bakımı"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Vichy Dercos Şampuan 400 ml Collagen Filler 17",
         "slug": "vichy-dercos-sampuan-400-ml-collagen-filler-17",
         "brand": "Vichy",
@@ -26554,20 +26540,6 @@
         "stock": 1
       },
       {
-        "name": "Vichy Dercos Kepek Karşıtı Saç Kremi",
-        "slug": "vichy-dercos-kepek-karsiti-sac-kremi",
-        "brand": "Vichy",
-        "price": 1286.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bbb7c396-2fcc-49d8-8663-16965c8c11c8/image_1950.webp",
-        "cats": [
-          "Kepek Karşıtı",
-          "Saç Bakım Kremleri",
-          "Saç Bakımı"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Vichy Dercos Kuru ve Kepekli Saçlar İçin Şampuan 390 ml",
         "slug": "vichy-dercos-kuru-ve-kepekli-saclar-icin-sampuan-390-ml",
         "brand": "Vichy",
@@ -26578,7 +26550,7 @@
           "Kepek Karşıtı",
           "Kuru ve Hassas Saçlar İçin"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Vichy Dercos Normal ve Yağlı Saçlar İçin Kepek Şampuanı 390 ml",
@@ -28848,7 +28820,7 @@
           "Kepek Karşıtı",
           "Kuru ve Hassas Saçlar İçin"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Biotin (B7 Vitamini)": [
@@ -31885,20 +31857,6 @@
           "Saç Bakım Kremleri"
         ],
         "stock": 2
-      },
-      {
-        "name": "Vichy Dercos Kepek Karşıtı Saç Kremi",
-        "slug": "vichy-dercos-kepek-karsiti-sac-kremi",
-        "brand": "Vichy",
-        "price": 1286.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/bbb7c396-2fcc-49d8-8663-16965c8c11c8/image_1950.webp",
-        "cats": [
-          "Kepek Karşıtı",
-          "Saç Bakım Kremleri",
-          "Saç Bakımı"
-        ],
-        "stock": 1
       }
     ],
     "Göz Şampuanı": [
@@ -48558,9 +48516,9 @@
     ]
   },
   "stats": {
-    "total_products": 3424,
+    "total_products": 3421,
     "total_categories": 507,
-    "generated": "2026-12-29 11:07",
+    "generated": "2026-12-29 15:10",
     "source": "ikas_api_live"
   }
 }
