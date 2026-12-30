@@ -22316,18 +22316,6 @@
       },
       {
         "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
-        "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml",
-        "brand": "Vichy",
-        "price": 1914.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c6a1836b-58a7-48e3-8a56-30713daa1f28/image_1950.webp",
-        "cats": [
-          "Dökülme Karşıtı"
-        ],
-        "stock": 14
-      },
-      {
-        "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
         "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml-2",
         "brand": "Vichy",
         "price": 1849.9,
@@ -22337,6 +22325,18 @@
           "Dökülme Karşıtı"
         ],
         "stock": 5
+      },
+      {
+        "name": "Vichy Dercos Dökülme Karşıtı Şampuan 400 ml",
+        "slug": "vichy-dercos-dokulme-karsiti-sampuan-400-ml",
+        "brand": "Vichy",
+        "price": 1914.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c6a1836b-58a7-48e3-8a56-30713daa1f28/image_1950.webp",
+        "cats": [
+          "Dökülme Karşıtı"
+        ],
+        "stock": 14
       },
       {
         "name": "Vichy Dercos Neogenic Saç Yoğunlaştırıcı Şampuan 400 ml",
@@ -48476,7 +48476,7 @@
   "stats": {
     "total_products": 3418,
     "total_categories": 507,
-    "generated": "2026-12-30 07:21",
+    "generated": "2026-12-30 11:00",
     "source": "ikas_api_live"
   }
 }
