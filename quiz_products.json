@@ -1565,7 +1565,7 @@
           "Çinko",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "New Life CoenzQH Yumuşak Jelatin Kapsül 30 Kapsül",
@@ -3614,7 +3614,7 @@
           "Çinko",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Ocean Osteofine Tablet, Kalsiyum, Magnezyum, Çinko ve D Vitamini, 60 Tablet",
@@ -3642,7 +3642,7 @@
           "Pikolinat (Picolinate)",
           "Çinko"
         ],
-        "stock": 37
+        "stock": 35
       },
       {
         "name": "Orzax Ocean Picozinc Çinko Takviyesi Yüksek Emilim 30 Tablet",
@@ -4927,7 +4927,7 @@
           "Çinko",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Newday Magnezyum Bisglisinat 60 Kapsül",
@@ -7987,7 +7987,7 @@
           "Çinko",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Nutraxin Artroflex Hya-c-ii Tablet, Glukozamin, Kondroitin, Msm, Kolajen, C Vitamini ve Hiyaluronik Asit İçeren Takviye Edici Gıda 90 Tablet",
@@ -8705,20 +8705,6 @@
         "stock": 2
       },
       {
-        "name": "FE Törpü Nasır Ayak Bakım",
-        "slug": "fe-torpu-nasir-ayak-bakim",
-        "brand": "FE",
-        "price": 243.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f2b9827f-2597-4f4c-ae46-62139f71d752/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Ayak Bakımı",
-          "Nasır Törpüsü"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Koza Sabun Kükürtlü 100 gr",
         "slug": "koza-sabun-kukurtlu-100-gr",
         "brand": "Koza",
@@ -8935,7 +8921,7 @@
           "Topuk Çatlak Kremi",
           "Vücut Bakımı"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Nurs Alabalık Yağ Özlü Krem 100 ml",
@@ -9314,7 +9300,7 @@
           "Dudak Kremi",
           "El Kremi"
         ],
-        "stock": 3
+        "stock": 1
       },
       {
         "name": "Orzax SHINIQ Nourishing & Protecting El ve Tırnak Kremi",
@@ -10326,7 +10312,7 @@
         "cats": [
           "İlaç Kutusu ve Aksesuarlar"
         ],
-        "stock": 4
+        "stock": 2
       },
       {
         "name": "Dr Plus İlaç Kesme ve Ezme Bardağı",
@@ -15557,7 +15543,7 @@
         "cats": [
           "Propolis"
         ],
-        "stock": 2
+        "stock": 1
       },
       {
         "name": "Youplus Pro Vit C Zn Propolis Efervesan Tablet 15 Tablet",
@@ -16717,7 +16703,7 @@
           "Çinko",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "New Life Mena K2+D3 Yumuşak Jelatin Kapsül 30 Kapsül",
@@ -20049,7 +20035,7 @@
           "Dudak Kremi",
           "El Kremi"
         ],
-        "stock": 3
+        "stock": 1
       },
       {
         "name": "Nivea Lip Strawberry Çilek Aromalı Dudak Bakım Kremi 4.8 gr",
@@ -30008,7 +29994,7 @@
           "Çinko",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "New Life Mena K2+D3 Yumuşak Jelatin Kapsül 30 Kapsül",
@@ -31966,7 +31952,7 @@
           "Topuk Çatlak Kremi",
           "Vücut Bakımı"
         ],
-        "stock": 2
+        "stock": 1
       }
     ],
     "Tırnak Kremi": [
@@ -33855,20 +33841,6 @@
           "Ayak Bakımı"
         ],
         "stock": 2
-      },
-      {
-        "name": "FE Törpü Nasır Ayak Bakım",
-        "slug": "fe-torpu-nasir-ayak-bakim",
-        "brand": "FE",
-        "price": 243.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f2b9827f-2597-4f4c-ae46-62139f71d752/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Ayak Bakımı",
-          "Nasır Törpüsü"
-        ],
-        "stock": 1
       }
     ],
     "Hassas Saç Derisi": [
@@ -40229,22 +40201,6 @@
         "stock": 1
       }
     ],
-    "Nasır Törpüsü": [
-      {
-        "name": "FE Törpü Nasır Ayak Bakım",
-        "slug": "fe-torpu-nasir-ayak-bakim",
-        "brand": "FE",
-        "price": 243.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/f2b9827f-2597-4f4c-ae46-62139f71d752/image_1950.webp",
-        "cats": [
-          "Vücut Bakımı",
-          "Ayak Bakımı",
-          "Nasır Törpüsü"
-        ],
-        "stock": 1
-      }
-    ],
     "Tırnak Törpüsü": [
       {
         "name": "FE Törpü Tırnak Büyük Boy",
@@ -42479,7 +42435,7 @@
         "cats": [
           "Deve Dikeni (Milk Thistle)"
         ],
-        "stock": 5
+        "stock": 3
       },
       {
         "name": "Venatura Silimarin Devedikeni Kapsül Devedikeni İçeren Takviye Edici Gıda 60 Kapsül",
@@ -45102,7 +45058,7 @@
           "Çinko",
           "Vitaminler"
         ],
-        "stock": 6
+        "stock": 4
       },
       {
         "name": "Orzax Ocean Selenyum 100 mcg 30 Tablet",
@@ -45628,7 +45584,7 @@
           "Pikolinat (Picolinate)",
           "Çinko"
         ],
-        "stock": 37
+        "stock": 35
       },
       {
         "name": "Orzax Ocean Picozinc Çinko Takviyesi Yüksek Emilim 30 Tablet",
@@ -48448,9 +48404,9 @@
     ]
   },
   "stats": {
-    "total_products": 3416,
-    "total_categories": 507,
-    "generated": "2026-12-30 15:07",
+    "total_products": 3413,
+    "total_categories": 506,
+    "generated": "2026-12-30 19:15",
     "source": "ikas_api_live"
   }
 }
