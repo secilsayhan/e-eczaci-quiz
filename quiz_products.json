@@ -5373,36 +5373,6 @@
         "stock": 4
       }
     ],
-    "Anal ve Rektal Sağlık": [
-      {
-        "name": "Anuflex Pomad 30 gr",
-        "slug": "anuflex-pomad-30-gr",
-        "brand": "Anuflex",
-        "price": 1070.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/efb4b7ff-cbe8-42c8-961d-66838ec17629/image_1950.webp",
-        "cats": [
-          "Anal ve Rektal Sağlık",
-          "Hemoroid Kremi"
-        ],
-        "stock": 30
-      }
-    ],
-    "Hemoroid Kremi": [
-      {
-        "name": "Anuflex Pomad 30 gr",
-        "slug": "anuflex-pomad-30-gr",
-        "brand": "Anuflex",
-        "price": 1070.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/efb4b7ff-cbe8-42c8-961d-66838ec17629/image_1950.webp",
-        "cats": [
-          "Anal ve Rektal Sağlık",
-          "Hemoroid Kremi"
-        ],
-        "stock": 30
-      }
-    ],
     "Anne ve Bebek": [
       {
         "name": "Aptamil Pronutra 1 Toz, Başlangıç Sütü Formülü, 350 g",
@@ -8113,7 +8083,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 12
+        "stock": 7
       },
       {
         "name": "Ocean Vitamin C-SR 30 Tablet",
@@ -16446,7 +16416,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 116
+        "stock": 115
       },
       {
         "name": "Orzax Ocean D3K2 Sprey 30 ml",
@@ -16943,7 +16913,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 116
+        "stock": 115
       },
       {
         "name": "Orzax Ocean D3K2 Damla 20 ml",
@@ -20419,7 +20389,7 @@
           "C Vitamini",
           "Demir"
         ],
-        "stock": 12
+        "stock": 7
       },
       {
         "name": "Orzax Ocean Gummies Iron Demir 60 Adet",
@@ -30828,7 +30798,7 @@
           "Magnezyum",
           "Çok Satanlar"
         ],
-        "stock": 10
+        "stock": 8
       },
       {
         "name": "Nutraxin Vitals B12 Sublingual 60 Tablet",
@@ -30993,7 +30963,7 @@
           "D Vitamini",
           "Çok Satanlar"
         ],
-        "stock": 116
+        "stock": 115
       },
       {
         "name": "Orzax Ocean Extramag Magnezyum 90 Tablet",
@@ -32573,7 +32543,7 @@
           "Magnezyum",
           "Çok Satanlar"
         ],
-        "stock": 10
+        "stock": 8
       },
       {
         "name": "Nutraxin Vitals Daily Magnesium Tablet D3 Vitamini K2 Vitamini Magnezyum ve Vitamin B6 İçeren Takviye Edici Gıda 60 Tablet",
@@ -42015,7 +41985,7 @@
           "Selenyum",
           "Antioksidanlar"
         ],
-        "stock": 14
+        "stock": 13
       },
       {
         "name": "Orzax Ocean Selenyum 200 mcg Yüksek Doz 60 Tablet",
@@ -45167,7 +45137,7 @@
           "Selenyum",
           "Antioksidanlar"
         ],
-        "stock": 14
+        "stock": 13
       },
       {
         "name": "Orzax Ocean Selenyum 200 mcg Yüksek Doz 60 Tablet",
@@ -48500,9 +48470,9 @@
     ]
   },
   "stats": {
-    "total_products": 3420,
-    "total_categories": 508,
-    "generated": "2026-12-31 07:11",
+    "total_products": 3418,
+    "total_categories": 506,
+    "generated": "2026-12-31 11:28",
     "source": "ikas_api_live"
   }
 }
