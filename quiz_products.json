@@ -4508,7 +4508,7 @@
           "Çocuk Vitaminleri",
           "Probiyotik"
         ],
-        "stock": 12
+        "stock": 14
       },
       {
         "name": "Enterogermina Kids Probiyotik Mikroorganizma Takviyesi 20x5 ml (Ekonomik Boy)",
@@ -7220,7 +7220,7 @@
           "Çocuk Vitaminleri",
           "Probiyotik"
         ],
-        "stock": 12
+        "stock": 14
       },
       {
         "name": "Enterogermina Kids Probiyotik Mikroorganizma Takviyesi 20x5 ml (Ekonomik Boy)",
@@ -15175,7 +15175,7 @@
           "Çocuk Vitaminleri",
           "Probiyotik"
         ],
-        "stock": 12
+        "stock": 14
       },
       {
         "name": "Enterogermina Kids Probiyotik Mikroorganizma Takviyesi 20x5 ml (Ekonomik Boy)",
@@ -15700,7 +15700,7 @@
         "stock": 2
       },
       {
-        "name": "HHS A1 Bitkisel 30 Kapsül - Yeni Formül",
+        "name": "HHS A Plus Bitkisel 30 Kapsül - Yeni Formül",
         "slug": "hhs-a1-bitkisel-30-kapsul",
         "brand": "HHS",
         "price": 1316.0,
@@ -25183,19 +25183,6 @@
         "stock": 2
       },
       {
-        "name": "Bioderma Sensibio Gel Mousse 500 ml",
-        "slug": "bioderma-sensibio-gel-mousse-500-ml",
-        "brand": "Bioderma",
-        "price": 1649.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d61d78b4-e174-4f36-a28c-02738ea70af2/image_1950.webp",
-        "cats": [
-          "Temizleyiciler",
-          "Temizleme Köpüğü"
-        ],
-        "stock": 13
-      },
-      {
         "name": "Bioderma Sensibio H2O 500 ml",
         "slug": "bioderma-sensibio-h2o-500-ml",
         "brand": "Bioderma",
@@ -27896,19 +27883,6 @@
           "Temizleyici"
         ],
         "stock": 24
-      },
-      {
-        "name": "Bioderma Sensibio Gel Mousse 500 ml",
-        "slug": "bioderma-sensibio-gel-mousse-500-ml",
-        "brand": "Bioderma",
-        "price": 1649.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/d61d78b4-e174-4f36-a28c-02738ea70af2/image_1950.webp",
-        "cats": [
-          "Temizleyiciler",
-          "Temizleme Köpüğü"
-        ],
-        "stock": 13
       },
       {
         "name": "CeraVe Köpüren Temizleyici 236 ml",
@@ -30647,7 +30621,7 @@
         "stock": 31
       },
       {
-        "name": "HHS A1 Bitkisel 30 Kapsül - Yeni Formül",
+        "name": "HHS A Plus Bitkisel 30 Kapsül - Yeni Formül",
         "slug": "hhs-a1-bitkisel-30-kapsul",
         "brand": "HHS",
         "price": 1316.0,
@@ -35928,7 +35902,7 @@
           "Çocuk Vitaminleri",
           "Probiyotik"
         ],
-        "stock": 12
+        "stock": 14
       },
       {
         "name": "Enterogermina Kids Probiyotik Mikroorganizma Takviyesi 20x5 ml (Ekonomik Boy)",
@@ -42288,34 +42262,6 @@
         "stock": 1
       }
     ],
-    "Glukomannan (Konjak)": [
-      {
-        "name": "GoodDay Glukomannan Max Saşe Konjak Glukomannan ve Vitamin Kompleksi 30 Saşe",
-        "slug": "goodday-glukomannan-max-sase-konjak-glukomannan-ve-vitamin-kompleksi",
-        "brand": "Goodday",
-        "price": 1424.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/7b4d38d1-f6ec-43f8-ab8b-69e1d3343ba0/image_1950.webp",
-        "cats": [
-          "Glukomannan (Konjak)"
-        ],
-        "stock": 3
-      },
-      {
-        "name": "Orzax Ocean Formera Glukomannan ve CLA İçeren Takviye Edici Gıda Seti 60 Kapsül + 30 Tüp",
-        "slug": "orzax-ocean-formera-takviye-edici-gida-seti-60-kapsul-30-tup",
-        "brand": "Orzax",
-        "price": 1523.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c2303d71-5c45-4ddd-8843-fc726a0db537/image_1950.webp",
-        "cats": [
-          "CLA (Konjuge Linoleik Asit)",
-          "Yeşil Çay Ekstresi",
-          "Glukomannan (Konjak)"
-        ],
-        "stock": 2
-      }
-    ],
     "Deve Dikeni (Milk Thistle)": [
       {
         "name": "GoodDay Lipozomal Berberis Tablet Lipozomal Milk Thistle ve Enginar 30 Tablet",
@@ -45811,6 +45757,22 @@
         "stock": 1
       }
     ],
+    "Glukomannan (Konjak)": [
+      {
+        "name": "Orzax Ocean Formera Glukomannan ve CLA İçeren Takviye Edici Gıda Seti 60 Kapsül + 30 Tüp",
+        "slug": "orzax-ocean-formera-takviye-edici-gida-seti-60-kapsul-30-tup",
+        "brand": "Orzax",
+        "price": 1523.0,
+        "discount_price": null,
+        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/c2303d71-5c45-4ddd-8843-fc726a0db537/image_1950.webp",
+        "cats": [
+          "CLA (Konjuge Linoleik Asit)",
+          "Yeşil Çay Ekstresi",
+          "Glukomannan (Konjak)"
+        ],
+        "stock": 2
+      }
+    ],
     "Regl Dönemi": [
       {
         "name": "Orzax Ocean Polysitol Miyoinositol D-Kiroinositol Takviye 30 Saşe",
@@ -47731,18 +47693,6 @@
         "stock": 1
       },
       {
-        "name": "Vichy Liftactiv Collagen Specialist 50 ml",
-        "slug": "vichy-liftactiv-collagen-specialist-50-ml",
-        "brand": "Vichy",
-        "price": 3180.0,
-        "discount_price": null,
-        "image": "https://cdn.myikas.com/images/731a8afd-47a0-4440-9360-8a473c9a4f9e/9615fa64-acb3-4028-8483-a63160045f23/image_1950.webp",
-        "cats": [
-          "Gündüz Kremi"
-        ],
-        "stock": 1
-      },
-      {
         "name": "Vichy Liftactiv Supreme Normal ve Karma Ciltler İçin Bakım Kremi",
         "slug": "vichy-liftactiv-supreme-normal-ve-karma-ciltler-icin-bakim-kremi",
         "brand": "Vichy",
@@ -48418,9 +48368,9 @@
     ]
   },
   "stats": {
-    "total_products": 3414,
+    "total_products": 3410,
     "total_categories": 506,
-    "generated": "2027-01-02 07:00",
+    "generated": "2027-01-02 11:00",
     "source": "ikas_api_live"
   }
 }
